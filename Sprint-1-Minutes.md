@@ -1,3 +1,3 @@
 ## Quick Links
 
-- [Minutes 25-02-10 (Sprint Planning)](https://github.com/COMP2913-24-25/comp2913-team17/wiki/x)
+- [Minutes 25-02-10 (Sprint Planning 1)](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Minutes-25%E2%80%9002%E2%80%9010-(Sprint-1-Planning-1))

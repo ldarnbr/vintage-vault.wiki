@@ -1,4 +1,4 @@
-This guide will walk you through the process of working collaboratively on GitHub on this project.
+This guide will walk you through the process of working collaboratively using GitHub for this project.
 
 ## 1. Finding Your Task
 

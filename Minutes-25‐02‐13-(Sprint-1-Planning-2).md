@@ -53,6 +53,7 @@ Minutes approved.
 
 ### 4. Discussion of Progress  
 
+- Ensured everyone joined the GitHub repo
 - Discussed our respective Belbin roles and Nadia's mitigation strategies for team weaknesses and documented this in the GitHub Wiki [(Team > Belbin Roles)](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Belbin-Roles)
 - Came up with BidRelic as a potential site name, may need further refinement
 - Went over and modified Zak's UI design guide, to be added to the GitHub Wiki [(Design > Mockups and Wireframes)](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Mockups-and-Wireframes)

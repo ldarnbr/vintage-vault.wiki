@@ -2,7 +2,6 @@
 
 ### [Project Overview](./Project-Overview)
   * [Project Outline](./Project-Outline)
-  * [Features](./Features)
   * [Product Backlog Timeline](./Product-Backlog-Timeline)
 
 ### [Team](./Team-Information)

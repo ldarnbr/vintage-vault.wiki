@@ -1,1 +1,12 @@
-TODO
+- **Backend:** [Flask](https://flask.palletsprojects.com/en/stable/)
+- **Database:** [SQLite](https://www.sqlite.org/)
+- **Deployment:** ??? (Render, Fly, PythonAnywhere?)
+- **IDE:** [Visual Studio Code](https://code.visualstudio.com/)
+- **Image Storage:** ??? (Amazon S3?)
+- **JS Manipulation:** [jQuery](https://api.jquery.com/)
+- **ORM:** [SQLAlchemy](https://www.sqlalchemy.org/)
+- **Payment API**: [Stripe](https://docs.stripe.com/api)
+- **Styling:** ???
+- **Testing:** [PyTest](https://docs.pytest.org/en/stable/)
+- **Version Control:** [GitHub Desktop](https://desktop.github.com/download/)
+

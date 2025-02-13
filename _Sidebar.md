@@ -6,7 +6,7 @@
 
 ### [Team](./Team-Information)
   * [Team Members](./Team-Members)
-  * [Belbin Analysis](./Belbin-Roles)
+  * [Belbin Roles](./Belbin-Roles)
   * [Group Reflection](./Group-Reflection)
 
 ### [Development](./Development)

@@ -105,7 +105,7 @@ Before requesting review, update the Wiki with any relevant changes:
 
 ## 8. Review Process
 
-1. Alert @jkhwarazmi through Teams/WhatsApp for review
+1. Alert @ldarnbr through Teams/WhatsApp for review
 2. Address any feedback or requested changes
 3. Once approved and merged:
    - Close the related issue in the GitHub issue tracker

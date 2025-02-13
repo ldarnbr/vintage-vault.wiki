@@ -1,1 +1,1 @@
-Welcome to the COMP2913 Software Engineering Project Wiki for Team 17.
+Welcome to Team 17's Wiki for the COMP2913 Software Engineering Project. Use the sidebar to the right to navigate.

@@ -66,7 +66,7 @@ For JavaScipt, the JSDoc format should be adopted (see more information here htt
  */
 
  function calcSellerPayout(priceSold, sellingRate) {
-    return priceSold * (1 - (sellingRate / 100))
+    return priceSold * (1 - (sellingRate / 100));
  }
 ```
 
@@ -257,13 +257,13 @@ Example
 ```javascript
 // Acceptable
  function calcSellerPayout(priceSold, sellingRate) {
-    return priceSold * (1 - (sellingRate / 100))
+    return priceSold * (1 - (sellingRate / 100));
  }
 
 // Unacceptable
  function calcSellerPayout(priceSold, sellingRate) {
 
-    return priceSold * (1 - (sellingRate / 100))
+    return priceSold * (1 - (sellingRate / 100));
 
  }
 ```

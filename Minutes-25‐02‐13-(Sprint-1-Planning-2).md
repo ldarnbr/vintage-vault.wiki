@@ -63,6 +63,8 @@ Minutes approved.
 - Went over and modified Muhammad's Flask project setup, to be added to the main branch of the repository so we can begin work
 - Discussed Test-Driven-Development and coding best practices including using jQuery and unit testing 
 - Went over and modified Yusuf's database schema, to be added to the GitHub Wiki [(Technical Documentation > Database Design)](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Database-Design)
+- Discussed issues of image storing including using BLOBs, storing files using local file paths or using external providers like Amazon S3 buckets
+- Discussed how card information should be stored when using an external payment API like Stripe
 - Discussed GitHub workflow documented in the project Wiki [(Development > Git Workflow)](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Git-Workflow) and examined project [Kanban board](https://github.com/orgs/COMP2913-24-25/projects/62), [issue labels](https://github.com/COMP2913-24-25/comp2913-team17/labels) and [milestones](https://github.com/COMP2913-24-25/comp2913-team17/milestones)
 - Assigned sprint 1 tasks to individuals in the GitHub project based on availability over the coming week:
   - Yusuf: ID1, ID20, ID28

@@ -30,7 +30,6 @@
 ### [Testing](./Testing)
   * [Functional Tests](./Functional-Tests)
   * [Non-Functional Tests](./Non-Functional-Tests)
-  * [Database Tests](./Database-Tests)
 
 ### [Sprint Records](./Sprint-Records)
   * [Sprint 1](./Sprint-1)

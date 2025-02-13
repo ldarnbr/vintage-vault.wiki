@@ -35,6 +35,7 @@
   * [Sprint 1](./Sprint-1)
     * [Minutes](./Sprint-1-Minutes)
     * [End of Sprint Backlog](./End-of-Sprint-1-Backlog)
+  * [Sprint Breakdown](./Sprint-Breakdown)
 
 ### [User Documentation](./User-Documentation)
   * [Installation Guide](./Installation-Guide)

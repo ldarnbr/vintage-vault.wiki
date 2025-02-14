@@ -4,7 +4,8 @@ This guide will walk you through the process of working collaboratively using Gi
 
 1. Navigate to the project's Kanban board in GitHub
 2. Look for issues assigned to you
-3. Click "Open in new tab" on your assigned issue to view the full details
+3. Click "Open in new tab" on your assigned issue to view the full details.
+4. When you begin working on an issue, move it to the 'In Progress' section of the Kanban board
 
 ## 2. Creating Your Working Branch
 
@@ -93,6 +94,7 @@ When your task is complete:
    - Detailed description
    - Reference the issue number using #
    - List any testing performed
+4. Move the task to 'In Review' on the project Kanban board
 
 ## 7. Updating Documentation
 
@@ -114,6 +116,7 @@ Before requesting review, update the Wiki with any relevant changes:
      - Start date
      - End date
      - Duration (end date - start date)
+   - Move the task to 'Done' on the project Kanban board
    - Begin work on your next task as above
 
 **Note:** Ideally, I'll add automated regression testing via a GitHub action when the Flask app has been set up.

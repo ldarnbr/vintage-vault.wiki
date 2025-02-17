@@ -24,12 +24,11 @@
     - [Variable Names](#variable-names)
 
 ## 1. Introduction
-This document defines the coding standards of ***Group 17*** for the COMP2913 Software Engineering Group Project. It adresses formatting standards from both aesthetic and functional perspectives for the following languages: HTML, CSS, JavaScript and Python. To ensure consistency and maintainability of the source code, this guide should be adhered to throughout the project.
+This document defines the coding standards of ***Group 17*** for the COMP2913 Software Engineering Group Project. It addresses formatting standards from both aesthetic and functional perspectives for the following languages: HTML, CSS, JavaScript and Python. To ensure consistency and maintainability of the source code, this guide should be adhered to throughout the project.
 ## 2. General Guidelines
 
 ### Line length
-Line lengths should be no more than 79 characters to comply with PEP-8 standards, but may exceed to a maximum of 120 characters if handling expressions difficult to escape 
-(e.g. Regex or long URL's)
+Line lengths will ideally be no more than 79 characters to comply with PEP-8 standards, but may exceed to a maximum of 120 characters if handling expressions difficult to escape (e.g. Regex or long URL's).
 
 ### Comments
 Commenting is essential in ensuring the readability of code. Comments must focus on the 'why' of the code as opposed to the `what`.
@@ -47,16 +46,16 @@ They should not be used on every line to explain code which is already simple to
 
 - **Concise Comments**: Comments should not be unnecessarily long
 
-- **Commented-out Code**: Any code commented out should be removed before commiting
+- **Commented-out Code**: Any code commented out should be removed before committing _unless_ there is an express reason it should remain (e.g. structure for later features)
 
 - **Long Comments**: Multi-line comments should be included in comment blocks rather than multiple
 in line comments e.g. ```/* */ vs //```
 
-#### Method Documentation
+#### Function Documentation
 
-Functions, Methods and Classes should have a comment block to explain its function, parameters and the return value(s).
+Functions, Methods and Classes should have a comment block to explain their purpose, parameters and the return value(s).
 
-For JavaScipt, the JSDoc format should be adopted (see more information here https://jsdoc.app/about-getting-started):
+For JavaScript, the JSDoc format should be adopted (see more information here https://jsdoc.app/about-getting-started):
 ```javascript
 /**
  * Calculates the seller payment after selling fees deducted.
@@ -65,9 +64,9 @@ For JavaScipt, the JSDoc format should be adopted (see more information here htt
  * @returns {number} The total payout to the seller after fees in GBP.
  */
 
- function calcSellerPayout(priceSold, sellingRate) {
-    return priceSold * (1 - (sellingRate / 100));
- }
+function calcSellerPayout(priceSold, sellingRate) {
+  return priceSold * (1 - (sellingRate / 100));
+}
 ```
 
 For Python, the docstring format should be adopted (more on this can be found at https://www.geeksforgeeks.org/python-docstrings/)
@@ -136,7 +135,7 @@ obselete dependencies.
 Reviewed-by: username
 ```
 
-More information on conventional commits and it's associated benefits on the official website:
+More information on conventional commits and associated benefits on the official website:
 https://www.conventionalcommits.org/en/v1.0.0/#summary
 
 
@@ -144,14 +143,13 @@ https://www.conventionalcommits.org/en/v1.0.0/#summary
 Single quotes should be used for strings, with double quotes used when necessary to escape characters within the string.
 
 ### Spacing
-- **Indentation**: Use 2 spaces for indentation, not tabs
+- **Indentation**: In Python use 4 spaces for indentation, otherwise use 2 spaces
 - No spaces before any ```,``` or ```;```
 - Space must not proceed ```:``` when used for object naming
 - Ternary operators should be surrounded by spaces, e.g. ```condition ? True : False;```
 - Unary operators (e.g. ```++ -- !```) should not have following whitespace
 - Lines must not have trailing whitespace
 - The end of each file should have a new line
-
 
 ## 3. HTML
 ### Structure
@@ -184,7 +182,6 @@ content is fully loaded before any scripts interact with the page.
 
 - Do not use spaces around equals signs.
 
-
 <br>
 
 More HTML guidelines that are comptaible with this project can be found at https://www.w3schools.com/html/html5_syntax.asp
@@ -209,11 +206,11 @@ Example:
 h1,
 h2,
 h3 {
-    /* Styles here */
+  /* Styles here */
 }
 ```
 
-### Naming and Targetting
+### Naming and Targeting
 - All class names are lowercase and should be as concise as possible.
 
 - Multi-word classes should be separated using hyphens e.g. ```.title-container```
@@ -226,7 +223,7 @@ directly.
 ## 5. JavaScript
 ### Functions and naming
 - Use camelCase for variable and function names e.g. ```calcPayout```
-- Arrow functions should be used to shorten code when appropriate (see https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
+- Arrow functions should be used to shorten code when appropriate (see https://developer.mozilla.org/enUS/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
 
 
 ### Formatting
@@ -241,11 +238,11 @@ directly.
 Example
 ```javascript
 const exampleArray = [
-    "a",
-    "b",
-    "c",
-    "d",
-    "e" 
+  "a",
+  "b",
+  "c",
+  "d",
+  "e" 
 ];
 ```
 
@@ -256,16 +253,16 @@ const exampleArray = [
 Example
 ```javascript
 // Acceptable
- function calcSellerPayout(priceSold, sellingRate) {
-    return priceSold * (1 - (sellingRate / 100));
- }
+function calcSellerPayout(priceSold, sellingRate) {
+  return priceSold * (1 - (sellingRate / 100));
+}
 
 // Unacceptable
- function calcSellerPayout(priceSold, sellingRate) {
+function calcSellerPayout(priceSold, sellingRate) {
 
-    return priceSold * (1 - (sellingRate / 100));
+  return priceSold * (1 - (sellingRate / 100));
 
- }
+}
 ```
 
 - Block comments must start with a * and be in line with the asterisk on the previous line.
@@ -294,7 +291,7 @@ Generally, this guide follows formatting methods/principles appropriate for ES6 
 
 ## 6. Python
 ### PEP 8 Standards
-- Line length should be no more than 79 characters.
+- Ideal line length should be no more than 79 characters.
 
 - Surround function and class definitions with two blank lines.
 

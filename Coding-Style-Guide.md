@@ -176,7 +176,7 @@ content is fully loaded before any scripts interact with the page.
 
 - Attribute values should be contained in double quotes e.g. ```<div class="container">```
 
-- The root ```<html>``` element must contain the lang attribute: ```<html lang="en-gb">```
+- The root ```<html>``` element must contain the lang attribute: ```<html lang="en">```
 
 - Provide alt attributes for all images for screen readers. e.g. ```<img src="example.jpg" alt="example image">```
 

@@ -299,7 +299,7 @@ Generally, this guide follows formatting methods/principles appropriate for ES6 
 
 Example
 
-```JQuery
+```javascript
 // Acceptable event targeting
 $('#element').on('hover', function() {});
 
@@ -313,7 +313,7 @@ $('#element').hover(function() {});
 
 Example
 
-```JQuery
+```javascript
 // When using JQuery
 $('#element').css('width', '15px');
 
@@ -325,7 +325,7 @@ document.getElementById('element').style.width = '15px';
 
 Example
 
-```JQuery
+```javascript
 // Using ajax
 $.ajax({
   url: '/url',

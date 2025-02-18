@@ -19,7 +19,10 @@
     - [Functions and Naming](#functions-and-naming)
     - [Formatting](#formatting-2)
     - [Variable Declarations](#variable-declarations)
-- [6. Python](#6-python)
+- [6. JQuery](#6-jquery)
+    - 
+    - 
+- [7. Python](#6-python)
     - [PEP 8 Standards](#pep-8-standards)
     - [Variable Names](#variable-names)
 
@@ -289,7 +292,54 @@ Example
 
 Generally, this guide follows formatting methods/principles appropriate for ES6 JavaScript, for more details see https://www.w3schools.com/js/js_es6.asp
 
-## 6. Python
+## 6. JQuery
+- Avoid executing code before the DOM has loaded by using ```$(document).ready(<your function>)```.
+
+- Handle events by explicitly declaring their type with ```.on()```
+
+Example
+
+```JQuery
+// Acceptable event targeting
+$('#element').on('hover', function() {});
+
+// Avoid
+$('#element').hover(function() {});
+```
+
+- Use the ```$``` identifier instead of ```jQuery()```.
+
+- If JQuery is used, prioritise JQuery targeting over native JavaScript.
+
+Example
+
+```JQuery
+// When using JQuery
+$('#element').css('width', '15px');
+
+// Avoid
+document.getElementById('element').style.width = '15px';
+```
+
+- Use ```$.ajax()``` where possible instead of ```$.get()``` and ```$.post()```.
+
+Example
+
+```JQuery
+// Using ajax
+$.ajax({
+  url: '/url',
+  method: 'GET',
+  success: function(response) {}
+});
+
+// Avoid
+$.get('/url', function(response) {});
+```
+
+Helpful resources for JQuery syntax can be found at: https://www.w3schools.com/Jquery/jquery_syntax.asp
+
+## 7. Python
 ### PEP 8 Standards
 - Ideal line length should be no more than 79 characters.
 

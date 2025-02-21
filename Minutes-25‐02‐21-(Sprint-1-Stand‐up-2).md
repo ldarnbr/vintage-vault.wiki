@@ -6,7 +6,7 @@
 
 - **Date:** 21/02/2025
 - **Start Time:** 15:00
-- **End Time:** 15:30
+- **End Time:** 15:15
 - **Location:** Conference Auditorium
 
 **Present:** Zakwan Malik, Nadia Rahman, Yusuf Khan, Muhammad Nabil, Laurence Darnbrough-Brown, Jamil Khwarazmi  
@@ -40,12 +40,13 @@ Minutes approved.
 
 | Date | Action | Who | When | Status |
 |------|--------|-----|------|--------|
-| 13/02/25 | Upload the database to the main branch and modify the Wiki with the ERD | Yusuf | 23/02/25  | Ongoing |
-| 13/02/25 | Modify wireframes based on session feedback and upload designs to the Wiki | Zak | 23/02/25  | Ongoing |
+| 13/02/25 | Modify wireframes based on session feedback and upload designs to the Wiki | Zak | 23/02/25  | Complete |
+| 13/02/25 | Work on ID9 | Muhammad | 23/02/25  | Complete |
+| 13/02/25 | Modify the Wiki with the ERD | Yusuf | 23/02/25  | Ongoing |
 | 13/02/25 | Find more candidate designs, look at other sites and produce a 'mood board' of potential styles to emulate, potentially create some template HTML pages | Zak | 23/02/25  | Ongoing |
 | 13/02/25 | Work on ID1, ID20, ID28 | Yusuf | 23/02/25  | Ongoing |
 | 13/02/25 | Work on ID4, ID5, ID11 | Laurence | 23/02/25  | Ongoing |
-| 13/02/25 | Work on ID8, ID9, ID10 | Muhammad | 23/02/25  | Ongoing |
+| 13/02/25 | Work on ID8, ID10 | Muhammad | 23/02/25  | Ongoing |
 | 13/02/25 | Work on ID13, ID24 | Jamil | 23/02/25  | Ongoing |
 | 13/02/25 | Integrate automated unit testing on pull requests with GitHub actions | Jamil | 23/02/25  | Ongoing |
 | 13/02/25 | Work on ID29 | Nadia | 23/02/25  | Ongoing |
@@ -55,17 +56,22 @@ Minutes approved.
 
 ### 4. Discussion of Progress  
 
-- 
+- Muhammad has submitted a pull request for ID9 and begun work on ID8 and ID10, Laurence will need to approve this
+- Must emphasise that members should continually be updating relevant documentation in the [Wiki](https://github.com/COMP2913-24-25/comp2913-team17/wiki) as they update the app
+- Zak has completed changes to the wireframes and will upload now, will finish gathering UI designs by EOD
+- Other members were pre-occupied with AI assignment, will aim to complete tasks by the sprint deadline
+- Briefly discussed Sprint 1 demo - originally scheduled for Tuesday, had to be moved to Monday 16:35 due to team member unavailability
 
 ---
 
 ### 5. Risks and Issues  
 
-- Only 1 task has been completed thus far, unlikely to complete all sprint tasks by the end of the sprint
-- Already had to extend internal task deadlines, task workload estimation may not be accurate
-- Merge conflicts will become more common as people begin to work on separate tasks
-- Not everyone will be available in person over the coming week
-- We have not decided on a concrete project UI yet
+- Only 2 tasks has been completed thus far, unlikely to complete all sprint tasks by the end of the sprint
+- Demo is on Monday and the application is lacking many features
+- Documentation and testing is somewhat inconsistent
+- Have yet to consider deployment strategies beyond the local environment, SQLite may not be an appropriate database solution
+- Merge conflicts are already becoming more common
+- We have not decided on a concrete project UI yet or a website name
 
 ---
 
@@ -73,12 +79,11 @@ Minutes approved.
 
 | Date | Action | Who | When | Status |
 |------|--------|-----|------|--------|
-| 13/02/25 | Upload the database to the main branch and modify the Wiki with the ERD | Yusuf | 23/02/25  | Ongoing |
-| 13/02/25 | Modify wireframes based on session feedback and upload designs to the Wiki | Zak | 23/02/25  | Ongoing |
+| 13/02/25 | Modify the Wiki with the ERD | Yusuf | 23/02/25  | Ongoing |
 | 13/02/25 | Find more candidate designs, look at other sites and produce a 'mood board' of potential styles to emulate, potentially create some template HTML pages | Zak | 23/02/25  | Ongoing |
 | 13/02/25 | Work on ID1, ID20, ID28 | Yusuf | 23/02/25  | Ongoing |
 | 13/02/25 | Work on ID4, ID5, ID11 | Laurence | 23/02/25  | Ongoing |
-| 13/02/25 | Work on ID8, ID9, ID10 | Muhammad | 23/02/25  | Ongoing |
+| 13/02/25 | Work on ID8, ID10 | Muhammad | 23/02/25  | Ongoing |
 | 13/02/25 | Work on ID13, ID24 | Jamil | 23/02/25  | Ongoing |
 | 13/02/25 | Integrate automated unit testing on pull requests with GitHub actions | Jamil | 23/02/25  | Ongoing |
 | 13/02/25 | Work on ID29 | Nadia | 23/02/25  | Ongoing |

@@ -1,1 +1,0 @@
-A record of tasks remaining/completed by the end of sprint 1

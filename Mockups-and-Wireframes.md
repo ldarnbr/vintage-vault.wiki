@@ -1,4 +1,3 @@
-TODO
 
 ![Homepage wireframe](https://imgur.com/dcYfhLF.jpeg)
 

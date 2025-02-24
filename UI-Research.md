@@ -1,3 +1,3 @@
 # UI Research
 
- ![Homepage wireframe](https://imgur.com/muChlEd)
+ ![Homepage wireframe](https://imgur.com/muChlEd.jpeg)

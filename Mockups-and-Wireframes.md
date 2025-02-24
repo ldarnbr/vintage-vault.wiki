@@ -4,6 +4,10 @@
 
 The Homepage features the brand logo and the brand name at the top, with a prominent search bar included for easy user navigation. The user options to log in or register are displayed clearly along the navigation header with various sections like auctions, notifications, contact us
 
+![Homepage wireframe](https://imgur.com/okWv2bM.jpeg)
+
+This is a mockup template for the home page, demonstrating a more accurate, less abstracted version of the home page. It includes all key elements from the wireframe and provides a clear, structured overview of the auction items, making it easy for users to engage with the content and navigate the app efficiently.
+
 ![Homepage wireframe](https://imgur.com/4D0eoZF.jpeg)
 
 The login page features simple fields for email and passworid for a user login, with altnerantive option to login via gogle. New users can register directly on this page which also include footer links to FAQs, About etc

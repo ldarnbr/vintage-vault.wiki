@@ -1,6 +1,6 @@
 TODO
 
-![Homepage wireframe] https://imgur.com/dcYfhLF.jpeg
+![Homepage wireframe](https://imgur.com/dcYfhLF.jpeg)
 
 ![Homepage wireframe] https://imgur.com/4D0eoZF.jpeg
 

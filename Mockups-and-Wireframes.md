@@ -1,22 +1,22 @@
 TODO
 
-https://imgur.com/dcYfhLF
+![Homepage wireframe] https://imgur.com/dcYfhLF.jpeg
 
-https://imgur.com/4D0eoZF
+![Homepage wireframe] https://imgur.com/4D0eoZF.jpeg
 
-https://imgur.com/CtxI5pO
+![Homepage wireframe] https://imgur.com/CtxI5pO.jpeg
 
-https://imgur.com/50nWJG8
+![Homepage wireframe] https://imgur.com/50nWJG8.jpeg
 
-https://imgur.com/Xf3TdQx
+![Homepage wireframe] https://imgur.com/Xf3TdQx.jpeg
 
-https://imgur.com/zYGe1vP
+![Homepage wireframe] https://imgur.com/zYGe1vP.jpeg
 
-https://imgur.com/m9WPymG
+![Homepage wireframe] https://imgur.com/m9WPymG.jpeg
 
-https://imgur.com/H9P9TE2
+![Homepage wireframe] https://imgur.com/H9P9TE2.jpeg
 
-https://imgur.com/2h8ASNj
+![Homepage wireframe] https://imgur.com/2h8ASNj.jpeg
 
-https://imgur.com/aXczWKC
+![Homepage wireframe] https://imgur.com/aXczWKC.jpeg
 

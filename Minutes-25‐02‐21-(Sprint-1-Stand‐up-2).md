@@ -61,6 +61,7 @@ Minutes approved.
 - Zak has completed changes to the wireframes and will upload now, will finish gathering UI designs by EOD
 - Other members were pre-occupied with AI assignment, will aim to complete tasks by the sprint deadline
 - Briefly discussed Sprint 1 demo - originally scheduled for Tuesday, had to be moved to Monday 16:35 due to team member unavailability
+- Moved sprint 1 retrospective to Monday 15:00, before the sprint 1 demo
 
 ---
 
@@ -99,9 +100,9 @@ None.
 
 ### 8. Date and Time of Next Meeting  
 
-- **Date:** 23/02/2025  
-- **Time:** 14:30
-- **Location:** Microsoft Teams
+- **Date:** 24/02/2025  
+- **Time:** 15:00
+- **Location:** Laidlaw Library
 
 ---
 

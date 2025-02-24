@@ -1,4 +1,4 @@
-# Wireframes and Mockups
+# Mockups and Wireframes
 
 ![Homepage wireframe](https://imgur.com/dcYfhLF.jpeg)
 

@@ -54,12 +54,25 @@ Minutes approved.
 
 ### 4. Discussion of Progress  
 
-- Demoed existing application features prior to our sprint 1 demo
-- Decide on name
-- Add sprint retro comments:
+- Demonstrated existing application features prior to our sprint 1 demo
+- Reviewed sprint 1 as follows:
   - What worked well this sprint?
-  - What didn't work well?
-  - What we would change?
+    - Good project set up, including the [Wiki](https://github.com/COMP2913-24-25/comp2913-team17/wiki). Our initial meetings were paramount in ensuring we were all on the same page and the project skeleton was well made
+    - Enough of the application now exists that most remaining parts can be worked on in parallel
+    - Good communication among team members through team meetings as well as the team Whatsapp chat
+  - What didn't work well this sprint?
+    - A lot of tasks were dependant on others at the beginning, meant some people couldn't make progress
+    - Varying ability levels with Git, Github and Flask in general that still haven't really been resolved
+    - Not all tasks were completed this sprint due to team member project setup difficulties and unavailability, inter-task dependencies, and the initial project setup taking 1 week
+    - Inconsistent meeting schedule due to team member unavailability
+    - Some team meetings went on too long and were therefore not as productive as they could have been 
+  - What would we change for the next sprint?
+    - Get all tasks done early and on time, every person should try and have a task done before every meeting
+    - Ensure the project is consistently documented in the [Wiki](https://github.com/COMP2913-24-25/comp2913-team17/wiki)
+    - Ensure thorough and consistent testing of the project
+    - Try and utilise pair programming to get everyone on the same level
+    - Try and have shorter but more frequent meetings to facilitate better communication
+- Zak volunteered to be scrum master for sprint 2
 - Organised meeting tomorrow to assign sprint 2 tasks and go over any remaining sprint 1 tasks
 
 ---
@@ -97,7 +110,7 @@ None.
 ### 8. Date and Time of Next Meeting  
 
 - **Date:** 25/02/2025  
-- **Time:** 18:00
+- **Time:** 21:00
 - **Location:** Microsoft Teams
 
 ---

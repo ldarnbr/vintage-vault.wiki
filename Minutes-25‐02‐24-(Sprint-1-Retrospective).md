@@ -54,7 +54,7 @@ Minutes approved.
 
 ### 4. Discussion of Progress  
 
-- Demonstrated existing application features prior to our sprint 1 demo
+- Demonstrated existing application features prior to our sprint 1 demo and created a [GitHub release](https://github.com/COMP2913-24-25/comp2913-team17/releases/tag/v0.1.0-sprint.1)
 - Reviewed sprint 1 as follows:
   - What worked well this sprint?
     - Good project set up, including the [Wiki](https://github.com/COMP2913-24-25/comp2913-team17/wiki). Our initial meetings were paramount in ensuring we were all on the same page and the project skeleton was well made

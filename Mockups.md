@@ -31,6 +31,12 @@ User dashboard with more user options to navigate the site easier
 
 ![Homepage wireframe](https://imgur.com/eTBKDOl.jpeg)
 
+Item listing page. Bids can be placed if logged in, bid history can be viewed, more pictures can be viewed, item description can be read
+
 ![Homepage wireframe](https://imgur.com/c2HwFs6.jpeg)
 
+Sign in page alognside google sign in option
+
 ![Homepage wireframe](https://imgur.com/ohH7DYZ.jpeg)
+
+Registration page if user does not have an account, as well as an option o reroute the user to the log in page if they do

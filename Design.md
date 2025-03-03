@@ -1,4 +1,5 @@
 ## Quick Links
 
 - [UI Research](https://github.com/COMP2913-24-25/comp2913-team17/wiki/UI-Research)
-- [Mockups and Wireframes](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Mockups-and-Wireframes)
+- [Wireframes](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Wireframes)
+- [Mockups](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Mockups)

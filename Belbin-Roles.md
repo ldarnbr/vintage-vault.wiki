@@ -6,7 +6,7 @@
 ### Jamil Khwarazmi (Completer/Finisher)
 
 - **Strength:** Committed to completing tasks thoroughly
-- **Weakness**: Can focus too much about small details
+- **Weakness**: Can focus too much on small details
 
 ### Laurence Darnbrough-Brown (Company Worker)
 

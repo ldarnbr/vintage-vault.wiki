@@ -80,7 +80,7 @@ Minutes approved.
 
 - All tasks may not be completed by the end of the project
 - Categories cannot be selected on auction creation
-- Cannot add multiple images to an auction, the model will need to be modified to incorporate this. Also cannot add images to authentication messages yet
+- Cannot add multiple images to an auction, the model will need to be modified to incorporate this
 - Documentation and testing is somewhat inconsistent
 - Have yet to consider deployment strategies beyond the local environment, SQLite may not be an appropriate database solution
 - Merge conflicts are becoming more common

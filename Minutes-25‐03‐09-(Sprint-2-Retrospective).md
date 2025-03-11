@@ -72,6 +72,7 @@ Minutes approved.
   - Should users, managers, or experts be able to delete an item or edit its details if no bids have been placed?
   - Do we require delivery address on payment and, if so, should this information be sent to the sender? Should a sender be able to mark an item as posted once delivery information has been received?
   - What counts as AI expert assignment? Could it be as simple as ordering experts by availability and area of expertise and recommending the top person based on that?
+  - Should the manager revenue summary include all completed auctions or only auctions that have actually been paid for?
 - Reviewed sprint 2 as follows:
   - What worked well this sprint?
     - Shorter, more productive meetings than the last sprint on average

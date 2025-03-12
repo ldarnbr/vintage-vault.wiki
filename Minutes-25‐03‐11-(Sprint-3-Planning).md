@@ -9,8 +9,8 @@
 - **End Time:** 14:30
 - **Location:** Laidlaw Library
 
-**Present:** Zakwan Malik, Nadia Rahman, Yusuf Khan, Muhammad Nabil, Laurence Darnbrough-Brown, Jamil Khwarazmi  
-**Absent with Apologies:** None   
+**Present:** Zakwan Malik, Nadia Rahman, Yusuf Khan, Muhammad Nabil, Jamil Khwarazmi  
+**Absent with Apologies:** Laurence Darnbrough-Brown   
 **Absent without Apologies:** None  
 **Scrum Master/Chair:** Yusuf Khan   
 **Minutes Taker:** Jamil Khwarazmi
@@ -40,30 +40,31 @@ Minutes approved.
 
 | Date | Action | Who | When | Status |
 |------|--------|-----|------|--------|
-| 25/02/25 | Work on ID15 | Nadia | 09/03/25  | Ongoing |
-| 25/02/25 | Work on ID7 | Yusuf | 09/03/25  | Ongoing |
-| 07/03/25 | Work on ID32 | Laurence | 09/03/25  | Ongoing |
+| 25/02/25 | Work on ID15 | Nadia | 09/03/25  | Complete |
+| 25/02/25 | Work on ID7 | Yusuf | 09/03/25  | Complete |
+| 07/03/25 | Work on ID32 | Laurence | 09/03/25  | Complete |
 
 ---
 
 ### 4. Discussion of Progress  
 
 - Demonstrated updated progress since last meeting:
-  - ID8: Emails are now sent for important notifications
-- Reviewed the application prior to our demo and created a [GitHub release]()
-- Assigned sprint 3 tasks as follows:
-  -
-- Organised next meeting for ???
+  - ID15: Manager can filter expert schedules by expertise
+  - ID7: Buyers can now pay for items
+  - ID32: Multiple images can now be uploaded per item
+- Discovered a [bug](https://github.com/COMP2913-24-25/comp2913-team17/issues/84) in the payment system
+- Reviewed the application prior to our demo and created a [GitHub release](https://github.com/COMP2913-24-25/comp2913-team17/releases/tag/v0.2.0-sprint.2)
+- Reviewed Zak's updated site design based on the [sprint 2 mockups](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Mockups), but decided against using it for aesthetic and accessibility reasons
+- Decided to each create a newly styled homepage for Friday in our own branches, the best elements of each design can be combined to create a final style guide for the website that the other pages can then be styled using
+- Will assign remaining tasks including page redesigns on Friday as well as modifying our implementation to include feedback from the sprint 2 demo
 
 ---
 
 ### 5. Risks and Issues  
 
 - All tasks may not be completed by the end of the project
-- Cannot add multiple images to an auction, the model will need to be modified to incorporate this
 - Documentation and testing is somewhat inconsistent
 - Have yet to consider deployment strategies beyond the local environment, SQLite may not be an appropriate database solution
-- Merge conflicts are becoming more common
 - We have not decided on a concrete project UI yet
 - Have not assigned tasks for sprint 3 yet
 
@@ -73,9 +74,7 @@ Minutes approved.
 
 | Date | Action | Who | When | Status |
 |------|--------|-----|------|--------|
-| 25/02/25 | Work on ID15 | Nadia | 09/03/25  | Ongoing |
-| 25/02/25 | Work on ID7 | Yusuf | 09/03/25  | Ongoing |
-| 07/03/25 | Work on ID32 | Laurence | 09/03/25  | Ongoing |
+| 11/03/25 | Redesign the homepage | Everyone | 14/03/25  | Ongoing |
 
 ---
 
@@ -87,9 +86,9 @@ None.
 
 ### 8. Date and Time of Next Meeting  
 
-- **Date:** ???
-- **Time:** ???
-- **Location:** ???
+- **Date:** 14/03/25
+- **Time:** 15:00
+- **Location:** Conference Auditorium
 
 ---
 

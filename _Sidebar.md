@@ -27,6 +27,7 @@
   * [UI Research](./UI-Research)
   * [Wireframes](./Wireframes)
   * [Mockups](./Mockups)
+  * [Design Candidates](./Design-Candidates)
 
 ### [Testing](./Testing)
   * [Functional Tests](./Functional-Tests)

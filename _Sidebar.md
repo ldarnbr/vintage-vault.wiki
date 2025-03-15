@@ -31,7 +31,6 @@
 
 ### [Security](./Security)
    * [Account Security Review](./Account-Security-Review)
-   * [Bandit](./Bandit)
 
 ### [Testing](./Testing)
   * [Functional Tests](./Functional-Tests)

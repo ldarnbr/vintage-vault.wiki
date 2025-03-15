@@ -29,6 +29,10 @@
   * [Mockups](./Mockups)
   * [Design Candidates](./Design-Candidates)
 
+### [Security](./Security)
+   * [Account Security Review](./Account-Security-Review)
+   * [Bandit](./Bandit)
+
 ### [Testing](./Testing)
   * [Functional Tests](./Functional-Tests)
   * [Non-Functional Tests](./Non-Functional-Tests)

@@ -58,7 +58,7 @@ TO DO LIST - Work in Progress
 - Multiple instances of `console.log('Error:', error)` are used without proper error handling mechanisms.
 - This approach could expose sensitive information in the browser console.
 
-# Areas for Improvement
+# Things can be improve
 
 ### 1. **Password Reset Functionality**  
    - The absence of a password reset option limits account recovery capabilities. Implementing this feature is essential for a seamless user experience.
@@ -79,13 +79,6 @@ TO DO LIST - Work in Progress
    - The `bandit.yaml` file excludes tests and virtual environments from security scans.  
    - Properly skips B311 warnings regarding pseudo-random generators when used for non-security purposes.
 
-
-### Recommended Steps
-- Implement account lockout after multiple failed login attempts.  
-- Add password reset functionality.  
-- Introduce 2FA for Manager accounts.  
-- Implement rate limiting for login attempts.  
-- Review AWS S3 permissions in `s3_utils.py` to ensure least-privilege principles.  
 
 ---
 

@@ -1,8 +1,8 @@
-# TO DO LIST - Work in Progress
+TO DO LIST - Work in Progress
 
-## Account Security Review
+# Account Security Review
 
-### Comprehensive Security Analysis
+## Comprehensive Security Analysis
 
 1. **Password Storage & Management**
    - **Password Hashing**: Passwords are securely hashed using Werkzeug's `generate_password_hash` with PBKDF2:
@@ -41,16 +41,44 @@
      if current_user.role != 3:
          return jsonify({'error': 'Unauthorised'}), 403
      ```
+# Security Vulnerabilities
 
-### Areas for Improvement
-a. **Password Reset Function**: A password reset functionality is missing, which is vital for account recovery.  
-b. **Account Lockout**: No mechanism exists to prevent brute force attacks through repeated login attempts.  
-c. **Rate Limiting**: Authentication endpoints lack rate-limiting measures.  
-d. **Multi-Factor Authentication (MFA)**: Particularly for Manager accounts, MFA would enhance security.  
-e. **Data Encryption**: Ensure sensitive user data (beyond passwords) is encrypted at rest.  
-f. **Bandit Issues**:  
-   - The `bandit.yaml` configuration excludes tests and the virtual environment from security scanning.  
-   - The application correctly skips B311 warnings about pseudo-random generators when used for non-security purposes.
+### 1. Brute Force Protection
+- There is no limit on the number of failed login attempts, leaving the system vulnerable to password guessing attacks.
+
+### 2. Session Management
+- No session timeout configuration has been implemented.
+- Sessions are not invalidated following a password change, creating potential security risks.
+
+### 3. Role Elevation Verification
+- Manager role assignments rely solely on client-side confirmation.
+- Additional verification on the server-side is required to ensure secure role elevation.
+
+### 4. JavaScript Error Handling
+- Multiple instances of `console.log('Error:', error)` are used without proper error handling mechanisms.
+- This approach could expose sensitive information in the browser console.
+
+# Areas for Improvement
+
+### 1. **Password Reset Functionality**  
+   - The absence of a password reset option limits account recovery capabilities. Implementing this feature is essential for a seamless user experience.
+
+### 2. **Brute Force Protection**  
+   - The system currently lacks a mechanism to lock accounts after multiple failed login attempts, leaving it vulnerable to brute force attacks.
+
+### 3. **Rate Limiting**  
+   - Authentication endpoints do not implement rate limiting, increasing the risk of automated attacks.
+
+### 4. **Multi-Factor Authentication (MFA)**  
+   - Adding MFA, particularly for Manager accounts, would significantly bolster security measures.
+
+5. **Data Encryption**  
+   - Sensitive user data (beyond passwords) should be encrypted while at rest to enhance data protection.
+
+6. **Bandit Configuration**  
+   - The `bandit.yaml` file excludes tests and virtual environments from security scans.  
+   - Properly skips B311 warnings regarding pseudo-random generators when used for non-security purposes.
+
 
 ### Recommended Steps
 - Implement account lockout after multiple failed login attempts.  

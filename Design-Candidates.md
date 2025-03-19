@@ -1,9 +1,31 @@
+# Design Candidates
+
+During sprint 3, we focused on transforming the site's visual design to enhance appeal, user experience, and accessibility. To determine the best aesthetic approach, team members created their own version of the homepage with their preferred styling, which you can see showcased below. After careful consideration, we decided to move forward with a design that blends the best elements from Jamil and Muhammad's concepts.
+
 TODO
 
 ADD YOUR IMAGE
 ADD A WRITTEN JUSTIFICATION
 
-## 1) Muhammad Nabil bin Muhammad Saiful Wong
+## 1. Jamil Khwarazmi
+
+![image](https://github.com/user-attachments/assets/7a1177e0-e34b-40e9-a6c2-9cdf029d6e59)
+
+## Justification
+
+### a) Brutalist Aesthetic
+The design embraces the previously explored brutalist principles through bold typography with stark colour contrasts. The layout features clean lines and minimal decoration, allowing content to command attention while using softer edges on auction tags as deliberate visual relief.
+
+### b) Animated Hero
+The hero section incorporates a typing animation effect that dynamically showcases various auction categories, transforming a static homepage into an interactive experience. This animation, along with subtle entrance animations for page elements during initial loading, creates visual interest and guides the user's attention to key information without overwhelming the interface.
+
+### c) Iconography
+Strategic placement of icons throughout the interface creates visual anchors that enhance navigation and functionality recognition. The authentication status indicators, category tags, and search functionality all benefit from distinctive icons that reduce cognitive load and provide instant visual cues about content status and interaction options.
+
+### d) Storytelling Focus
+The interface emphasises the narrative value of auctioned items through the hero tagline. This storytelling approach elevates the transaction from mere purchasing to cultural participation, creating emotional connections that enhance user engagement and perceived value.
+
+## 2. Muhammad Nabil bin Muhammad Saiful Wong
 
 ![Image](https://github.com/user-attachments/assets/9236eabb-3bc1-4ba8-b3fa-f98d80603fe7)
 
@@ -16,7 +38,7 @@ This theme reflects a sophisticated and modern aesthetic. It combines elegance w
 A slideshow enhances visual engagement by showcasing key elements, announcements, or products in an interactive way. It provides an opportunity to feature content effectively and grab the audience's attention.
 
 ### c) About Us Section
-The "About Us" section is critical for introducing the individual or organization behind the project. It builds trust by sharing the mission, vision, and story, creating a personal connection with the audience.
+The "About Us" section is critical for introducing the organisation behind the project. It builds trust by sharing the mission, vision, and story, creating a personal connection with the audience.
 
 ### d) Footer
 The footer serves as a section for additional resources and information, such as contact details, social media links, and site navigation. It ensures accessibility and supports user convenience.
@@ -24,25 +46,21 @@ The footer serves as a section for additional resources and information, such as
 ### e) Top Contact Bar
 A top contact bar provides immediate access to essential contact information, ensuring users can quickly reach out. This feature is valuable for fostering communication and improving user experience.
 
-## 2) Nadia Rahman
+## 3. Nadia Rahman
 
 ![Image](https://github.com/user-attachments/assets/3fab440a-c6b7-42e8-a422-46c4b7120c6a)
-![Image](https://github.com/user-attachments/assets/6125badd-8edf-4f33-ab51-69a93f1743fe)
 
 ## Justification
 
 ### a) Cool-Toned Vintage Theme
-This design is inspired by traditional antique aesthetics, utilizing a cool-toned brown color scheme that enhances the nostalgic and luxurious feel of the platform. The muted earthy palette creates a sense of warmth and trust, appealing to collectors and vintage enthusiasts.
+This design is inspired by traditional antique aesthetics, utilising a cool-toned brown colour scheme that enhances the nostalgic and luxurious feel of the platform. The muted earthy palette creates a sense of warmth and trust, appealing to collectors and vintage enthusiasts.
 
 ### b) Elegant Typography
 The interface features sophisticated, old-style typography, reminiscent of vintage auction houses and historical marketplaces. This font choice adds character while maintaining readability.
 
 ### c) Improved Homepage Structure
-The homepage layout has been designed to prioritize user experience, featuring an intuitive search bar, categorized auction listings, and a call-to-action section. The elements are structured for easy navigation and seamless interaction.
+The homepage layout has been designed to prioritise user experience, featuring an intuitive search bar, categorised auction listings, and a call-to-action section. The elements are structured for easy navigation and seamless interaction.
 
 ### d) Subtle Visual Enhancements
 The design includes bordered sections, soft gradients, and vintage-inspired accents to subtly highlight key features without overwhelming the user. These touches reinforce the theme while keeping the interface clean and functional.
-
-### e) Balanced UI/UX Approach
-By merging aesthetic appeal with usability, this design offers a unique yet practical alternative to the standard modern layouts, emphasizing authenticity and storytelling through visuals.
 

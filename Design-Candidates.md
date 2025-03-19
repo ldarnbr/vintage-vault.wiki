@@ -23,3 +23,26 @@ The footer serves as a section for additional resources and information, such as
 
 ### e) Top Contact Bar
 A top contact bar provides immediate access to essential contact information, ensuring users can quickly reach out. This feature is valuable for fostering communication and improving user experience.
+
+## 2) Nadia Rahman
+
+![Image](https://github.com/user-attachments/assets/3fab440a-c6b7-42e8-a422-46c4b7120c6a)
+![Image](https://github.com/user-attachments/assets/6125badd-8edf-4f33-ab51-69a93f1743fe)
+
+## Justification
+
+### a) Cool-Toned Vintage Theme
+This design is inspired by traditional antique aesthetics, utilizing a **cool-toned brown color scheme** that enhances the nostalgic and luxurious feel of the platform. The muted earthy palette creates a sense of warmth and trust, appealing to collectors and vintage enthusiasts.
+
+### b) Elegant Typography
+The interface features **sophisticated, old-style typography**, reminiscent of vintage auction houses and historical marketplaces. This font choice adds character while maintaining readability.
+
+### c) Improved Homepage Structure
+The homepage layout has been designed to **prioritize user experience**, featuring an intuitive **search bar, categorized auction listings, and a call-to-action section**. The elements are structured for easy navigation and seamless interaction.
+
+### d) Subtle Visual Enhancements
+The design includes **bordered sections, soft gradients, and vintage-inspired accents** to subtly highlight key features without overwhelming the user. These touches reinforce the theme while keeping the interface clean and functional.
+
+### e) Balanced UI/UX Approach
+By merging **aesthetic appeal with usability**, this design offers a unique yet practical alternative to the standard modern layouts, emphasizing authenticity and storytelling through visuals.
+

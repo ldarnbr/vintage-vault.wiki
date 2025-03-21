@@ -35,6 +35,7 @@
 ### [Testing](./Testing)
   * [Functional Tests](./Functional-Tests)
   * [Non-Functional Tests](./Non-Functional-Tests)
+  * [User Feedback](./User-Feedback)
 
 ### [Sprint Records](./Sprint-Records)
   * [Sprint 1](./Sprint-1)

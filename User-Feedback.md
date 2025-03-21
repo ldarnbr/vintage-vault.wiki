@@ -1,3 +1,5 @@
+During sprint 3, we decided to gather external feedback to evaluate the user interface and gauge the effectiveness of the platform.
+
 ## Quick Links
 
 - [Feedback Form](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Feedback-Form)

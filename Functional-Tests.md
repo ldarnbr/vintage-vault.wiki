@@ -71,7 +71,7 @@
 - Not Started
 - In Progress
 - Passed
-- Failed
+- Failed (if a test fails, create an issue for it and explicitly link to it like this: [Failed](https://github.com/COMP2913-24-25/comp2913-team17/issues/73). We can have multiple tests link to the same issue if they're closely related, but each should get their own link to the same issue)
 - Pending Retest
 
 ## ID1: Support user accounts and user login

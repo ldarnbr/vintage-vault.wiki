@@ -122,7 +122,7 @@ This document outlines the UI/UX, spelling, accessibility, and responsive design
 | Privacy Policy | | | | | |
 | 404 | | | | | |
 
-### Tester 2: MacBook Pro (Safari)
+### Tester 2: iPad Air (Safari)
 
 | Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found |
 |------|-------|------------------|-------------------|---------------|--------------|
@@ -144,73 +144,7 @@ This document outlines the UI/UX, spelling, accessibility, and responsive design
 | Privacy Policy | | | | | |
 | 404 | | | | | |
 
-### Tester 3: iPad Air (Safari)
-
-| Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found |
-|------|-------|------------------|-------------------|---------------|--------------|
-| Home | | | | | |
-| Item Page | | | | | |
-| Login | | | | | |
-| Register | | | | | |
-| User Dashboard | | | | | |
-| User Settings | | | | | |
-| Auction Creation | | | | | |
-| Expert Dashboard | | | | | |
-| Item Authentication | | | | | |
-| Expert Availability | | | | | |
-| Manager Dashboard | | | | | |
-| Manager Expert View | | | | | |
-| About Us | | | | | |
-| FAQ | | | | | |
-| Terms & Conditions | | | | | |
-| Privacy Policy | | | | | |
-| 404 | | | | | |
-
-### Tester 4: iPhone 13 Pro (Safari)
-
-| Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found |
-|------|-------|------------------|-------------------|---------------|--------------|
-| Home | | | | | |
-| Item Page | | | | | |
-| Login | | | | | |
-| Register | | | | | |
-| User Dashboard | | | | | |
-| User Settings | | | | | |
-| Auction Creation | | | | | |
-| Expert Dashboard | | | | | |
-| Item Authentication | | | | | |
-| Expert Availability | | | | | |
-| Manager Dashboard | | | | | |
-| Manager Expert View | | | | | |
-| About Us | | | | | |
-| FAQ | | | | | |
-| Terms & Conditions | | | | | |
-| Privacy Policy | | | | | |
-| 404 | | | | | |
-
-### Tester 5: Google Pixel 6 (Chrome)
-
-| Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found |
-|------|-------|------------------|-------------------|---------------|--------------|
-| Home | | | | | |
-| Item Page | | | | | |
-| Login | | | | | |
-| Register | | | | | |
-| User Dashboard | | | | | |
-| User Settings | | | | | |
-| Auction Creation | | | | | |
-| Expert Dashboard | | | | | |
-| Item Authentication | | | | | |
-| Expert Availability | | | | | |
-| Manager Dashboard | | | | | |
-| Manager Expert View | | | | | |
-| About Us | | | | | |
-| FAQ | | | | | |
-| Terms & Conditions | | | | | |
-| Privacy Policy | | | | | |
-| 404 | | | | | |
-
-### Tester 6: Samsung Galaxy Tab S7 (Chrome)
+### Tester 3: iPhone 13 Pro (Safari)
 
 | Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found |
 |------|-------|------------------|-------------------|---------------|--------------|

@@ -64,3 +64,17 @@ The homepage layout has been designed to prioritise user experience, featuring a
 ### d) Subtle Visual Enhancements
 The design includes bordered sections, soft gradients, and vintage-inspired accents to subtly highlight key features without overwhelming the user. These touches reinforce the theme while keeping the interface clean and functional.
 
+## 4. Yusuf Khan
+
+![image](https://github.com/user-attachments/assets/148cc61d-f5f5-42fe-aa86-fbce686a0210)
+
+## Justification
+
+### a) Minimalistic Aesthetic
+This design embraces simplicity. The layout has clean colours and contrast. The page gets straight to the point and looks professional. Great inspiration was taken from the eBay and Amazon designs.
+
+### b) Reduced Structure
+The homepage layout has had unnecessary elements removed in the name of the minimalistic aesthetic. This is to simplify the functionality so users won't have any trouble figuring out the page.
+
+### c) White and Black Theme
+The theme emphasises the minimalism we were aiming for. The colours are inoffensive and give instant clarity so the user can distinguish what is what.

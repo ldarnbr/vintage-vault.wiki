@@ -2,11 +2,6 @@
 
 During sprint 3, we focused on transforming the site's visual design to enhance appeal, user experience, and accessibility. To determine the best aesthetic approach, team members created their own version of the homepage with their preferred styling, which you can see showcased below. After careful consideration, we decided to move forward with a design that blends the best elements from Jamil and Muhammad's concepts.
 
-TODO
-
-ADD YOUR IMAGE
-ADD A WRITTEN JUSTIFICATION
-
 ## 1. Jamil Khwarazmi
 
 ![image](https://github.com/user-attachments/assets/7a1177e0-e34b-40e9-a6c2-9cdf029d6e59)
@@ -46,7 +41,25 @@ The footer serves as a section for additional resources and information, such as
 ### e) Top Contact Bar
 A top contact bar provides immediate access to essential contact information, ensuring users can quickly reach out. This feature is valuable for fostering communication and improving user experience.
 
-## 3. Nadia Rahman
+### 3. Zakwan Malik
+
+![image](https://imgur.com/DLoS7pW.jpg)
+
+## Justification
+
+### a) Elegant Warm Colour Palette
+This design pairs soft creams/beiges with light browns and hints of gold, to provide an elegant yet vintage ambiance. The colour palette is warm and cozy, but also symbolic of of aged parchment and antique frames, to enhance the 'vintage' aesthetics of the site.
+
+### b) Interactive & Responsive Touch
+Subtle hover animations and responsive design elements add life into user interactions. Buttons and product cards respond gently when hovered or tapped, adding to the delicate, antique aesthetic without overwhelming the experience. This dynamic feature would make users potentially want to use and explore the site more.
+
+### c) Brutalist Design Nuances
+Drawing on brutalist design principles, the page uses minimal elements with bold typography. Blocks of content have sharp outlines, and plenty of whitespace places attention on auction items. The design avoids unnecessary ornamentation, reinforcing clarity and highlighting key information at a glance.
+
+### d) Simple, Uncongested UI
+Concise layouts and well-spaced cards mean every page remains visually clean. User navigation is simple; essential functions—like search, notifications, and account actions—presented in an uncluttered top bar. Ensures focus remains on the discovering and bidding aspect of the platform
+
+## 4. Nadia Rahman
 
 ![Image](https://github.com/user-attachments/assets/3fab440a-c6b7-42e8-a422-46c4b7120c6a)
 
@@ -64,7 +77,7 @@ The homepage layout has been designed to prioritise user experience, featuring a
 ### d) Subtle Visual Enhancements
 The design includes bordered sections, soft gradients, and vintage-inspired accents to subtly highlight key features without overwhelming the user. These touches reinforce the theme while keeping the interface clean and functional.
 
-## 4. Yusuf Khan
+## 5. Yusuf Khan
 
 ![image](https://github.com/user-attachments/assets/148cc61d-f5f5-42fe-aa86-fbce686a0210)
 
@@ -78,21 +91,3 @@ The homepage layout has had unnecessary elements removed in the name of the mini
 
 ### c) White and Black Theme
 The theme emphasises the minimalism we were aiming for. The colours are inoffensive and give instant clarity so the user can distinguish what is what.
-
-## 1. Zakwan Malik
-
-![image](https://imgur.com/DLoS7pW.jpg)
-
-## Justification
-
-### a) Elegant Warm Colour Palette
-This design pairs soft creams/beiges with light browns and hints of gold, to provide an elegant yet vintage ambiance. The colour palette is warm and cozy, but also symbolic of of aged parchment and antique frames, to enhance the 'vintage' aesthetics of the site.
-
-### b) Interactive & Responsive Touch
-Subtle hover animations and responsive design elements add life into user interactions. Buttons and product cards respond gently when hovered or tapped, adding to the delicate, antique aesthetic without overwhelming the experience. This dynamic feature would make users potentially want to use and explore the site more.
-
-### c) Brutalist Design Nuances
-Drawing on brutalist design principles, the page uses minimal elements with bold typography. Blocks of content have sharp outlines, and plenty of whitespace places attention on auction items. The design avoids unnecessary ornamentation, reinforcing clarity and highlighting key information at a glance.
-
-### d) Simple, Uncongested UI
-Concise layouts and well-spaced cards mean every page remains visually clean. User navigation is simple; essential functions—like search, notifications, and account actions—presented in an uncluttered top bar. Ensures focus remains on the discovering and bidding aspect of the platform

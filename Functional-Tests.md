@@ -1,5 +1,61 @@
 # Functional Requirements Testing Tables
 
+## Overview
+
+This document provides instructions for conducting functional testing of the auction platform. Functional testing focuses on verifying that each feature operates according to its requirements. Each tester is assigned specific functional requirements to test thoroughly.
+
+## How to Complete the Testing Tables
+
+### Table Structure
+Each functional requirement has its own testing table with the following columns - see ID4 for a sample table:
+- **Method**: Name of the test case
+- **Description**: Steps to execute the test
+- **Expected Outcome**: What should happen if the system is working correctly
+- **Test Date**: When the test was performed
+- **Tester**: Name of person who conducted the test
+- **Status**: Current status of the test (see status values below)
+- **Retest Notes**: Documentation of fixes and observations from retesting
+- **Retest Date**: When retesting was performed after a fix
+
+### Status Values
+Use the following values in the Status column:
+- **Passed**: The feature functions exactly as specified in the requirements
+- **Failed**: The feature does not function as specified or produces errors
+- **Partial**: Some aspects pass while others fail
+
+### Testing Process
+
+1. **Test Execution**:
+   - Write out a brief sentence for what you are testing under **Method**, ideally you should try and test everything associated with a feature, really try and break it
+   - Write out a detailed step-by-step sequence of instructions for how to go about your testing under **Description**
+   - Write out how you would expect the system to behave under the **Expected Outcome**
+   - Write out the date, your name and the observed test status from above in the **Test Date**, **Tester**, and **Status** columns respectively
+   - If a test fails or partially fails, create an issue for it and explicitly link to it like this: [Failed](https://github.com/COMP2913-24-25/comp2913-team17/issues/73). We can have multiple tests link to the same issue if they're closely related, but each should get their own link to the same issue. This should be in the **Status** column
+   - Document the actual results observed
+   - Compare actual results with expected outcomes
+   - Take screenshots of any issues encountered
+   - Record the exact error messages if applicable
+
+2. **Retesting**:
+   - After we fix reported issues (as reported through a meeting or Whatsapp), retest the functionality
+   - Update the **Retest Notes** with the new status
+   - Record the **Retest Date**
+
+## Test Case Development Guidelines
+
+1. **Test Case Design**:
+   - Include both positive tests (expected usage) and negative tests (error conditions)
+   - Test boundary values (minimum/maximum values, limits, etc.)
+   - Consider different user roles and permission levels
+   - Test data validation and error handling
+
+2. **Test Case Structure**:
+   - Name the test method clearly to indicate what's being tested
+   - Write clear, step-by-step descriptions that anyone could follow
+   - Define specific expected outcomes with exact messages or behaviours
+   - Include test data values needed
+
+
 ## Assignments
 
 ### Tester 1: User Account Management & System Performance
@@ -66,13 +122,6 @@
 | 26 | Manager: View weekly costs for auction site |
 | 27 | Manager: plot weekly income graphically |
 
-
-## Status Key
-- Not Started
-- In Progress
-- Passed
-- Failed (if a test fails, create an issue for it and explicitly link to it like this: [Failed](https://github.com/COMP2913-24-25/comp2913-team17/issues/73). We can have multiple tests link to the same issue if they're closely related, but each should get their own link to the same issue)
-- Pending Retest
 
 ## ID1: Support user accounts and user login
 **Description**: This requirement covers the functionality for users to create accounts, log in to the system, and manage their authentication state.

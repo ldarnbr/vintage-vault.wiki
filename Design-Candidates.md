@@ -86,13 +86,13 @@ The theme emphasises the minimalism we were aiming for. The colours are inoffens
 ## Justification
 
 ### a) Elegant Warm Colour Palette
-By pairing soft creams with subdued browns and hints of gold, the homepage draws viewers into a vintage ambiance. This palette evokes both coziness and refinement, reminiscent of aged parchment or antique frames—an ideal setting for a platform dealing in timeless collectibles.
+This design pairs soft creams/beiges with light browns and hints of gold, to provide an elegant yet vintage ambiance. The colour palette is warm and cozy, but also symbolic of of aged parchment and antique frames, to enhance the 'vintage' aesthetics of the site.
 
 ### b) Interactive & Responsive Touch
-Subtle hover animations and responsive design elements breathe life into user interactions. Buttons and product cards respond gently when hovered or tapped, providing tactile feedback without overwhelming the experience. This dynamic quality encourages exploration and invites users to discover more items.
+Subtle hover animations and responsive design elements add life into user interactions. Buttons and product cards respond gently when hovered or tapped, adding to the delicate, antique aesthetic without overwhelming the experience. This dynamic feature would make users potentially want to use and explore the site more.
 
 ### c) Brutalist Design Nuances
-Drawing on brutalist principles, the layout champions stark, minimal elements with bold typography. Blocks of content are sharply outlined, and plenty of whitespace places attention firmly on auction items. The design resists unnecessary ornamentation, reinforcing clarity and highlighting key information at a glance.
+Drawing on brutalist design principles, the page uses minimal elements with bold typography. Blocks of content have sharp outlines, and plenty of whitespace places attention on auction items. The design avoids unnecessary ornamentation, reinforcing clarity and highlighting key information at a glance.
 
 ### d) Simple, Uncongested UI
-Concise layouts and well-spaced cards mean every page remains visually clean. User navigation is intuitive, with essential functions—like search, notifications, and account actions—presented in an uncluttered top bar. This straightforward approach ensures focus remains on the essence of the platform: discovering and bidding on vintage treasures.
+Concise layouts and well-spaced cards mean every page remains visually clean. User navigation is simple; essential functions—like search, notifications, and account actions—presented in an uncluttered top bar. Ensures focus remains on the discovering and bidding aspect of the platform

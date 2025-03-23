@@ -78,3 +78,21 @@ The homepage layout has had unnecessary elements removed in the name of the mini
 
 ### c) White and Black Theme
 The theme emphasises the minimalism we were aiming for. The colours are inoffensive and give instant clarity so the user can distinguish what is what.
+
+## 1. Zakwan Malik
+
+[![image](https://imgur.com/DLoS7pW)
+
+## Justification
+
+### a) Elegant Warm Colour Palette
+By pairing soft creams with subdued browns and hints of gold, the homepage draws viewers into a vintage ambiance. This palette evokes both coziness and refinement, reminiscent of aged parchment or antique frames—an ideal setting for a platform dealing in timeless collectibles.
+
+### b) Interactive & Responsive Touch
+Subtle hover animations and responsive design elements breathe life into user interactions. Buttons and product cards respond gently when hovered or tapped, providing tactile feedback without overwhelming the experience. This dynamic quality encourages exploration and invites users to discover more items.
+
+### c) Brutalist Design Nuances
+Drawing on brutalist principles, the layout champions stark, minimal elements with bold typography. Blocks of content are sharply outlined, and plenty of whitespace places attention firmly on auction items. The design resists unnecessary ornamentation, reinforcing clarity and highlighting key information at a glance.
+
+### d) Simple, Uncongested UI
+Concise layouts and well-spaced cards mean every page remains visually clean. User navigation is intuitive, with essential functions—like search, notifications, and account actions—presented in an uncluttered top bar. This straightforward approach ensures focus remains on the essence of the platform: discovering and bidding on vintage treasures.

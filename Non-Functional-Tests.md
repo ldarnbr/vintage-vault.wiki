@@ -95,11 +95,8 @@ This document outlines the UI/UX, spelling, accessibility, and responsive design
 | Tester | Device | Browser | Screen Size |
 |--------|--------|---------|-------------|
 | Tester 1 | Windows Desktop | Chrome | 27" - 2560x1440 |
-| Tester 2 | MacBook Pro | Safari | 16" - 3456x2234 |
-| Tester 3 | iPad Air | Safari | 10.9" - 2360x1640 |
-| Tester 4 | iPhone 13 Pro | Safari | 6.1" - 1170x2532 |
-| Tester 5 | Google Pixel 6 | Chrome | 6.4" - 1080x2400 |
-| Tester 6 | Samsung Galaxy Tab S7 | Chrome | 11" - 2560x1600 |
+| Tester 2 | iPad Air | Safari | 10.9" - 2360x1640 |
+| Tester 3 | iPhone 13 Pro | Safari | 6.1" - 1170x2532 |
 
 ## Testing Tables
 

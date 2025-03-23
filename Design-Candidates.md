@@ -81,7 +81,7 @@ The theme emphasises the minimalism we were aiming for. The colours are inoffens
 
 ## 1. Zakwan Malik
 
-![image](https://imgur.com/DLoS7pW)
+![image](https://imgur.com/DLoS7pW.jpg)
 
 ## Justification
 

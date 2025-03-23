@@ -58,41 +58,41 @@ Use the following values in the Status column:
 
 ## Assignments
 
-### Tester 1: User Account Management & System Performance
-**Focus Area**: User authentication, account management, and system scalability
+# Functional Testing Assignments (3 Testers)
+
+## Tester 1: User Management & Administration
+**Focus Area**: User accounts, system performance, and administrative functions
 
 | ID | Requirement |
 |----|-------------|
 | 1 | Support user accounts and user login |
 | 2 | Option to store customer's card details for quicker purchase process |
 | 20 | Set a priority system: 1 - general user, 2 - expert, 3 - manager |
+| 24 | Manager can configure the percentage costs for posting the items |
+| 25 | Manager has access to change priority setting of users |
+| 26 | Manager: View weekly costs for auction site |
+| 27 | Manager: plot weekly income graphically |
 | 28 | All users can update their information |
 | 29 | Support usage by multiple clients simultaneously |
 
-### Tester 2: Auction Creation & Management
-**Focus Area**: Core auction listing functionality and item management
+## Tester 2: Auction Core Functionality
+**Focus Area**: Auction creation, bidding process, payments, and notifications
 
 | ID | Requirement |
 |----|-------------|
 | 4 | Upload item to be auctioned – allowing different duration options and minimum price |
 | 5 | View the current items being auctioned and the time left |
-| 11 | Automatically update the countdown timer of the auction item in real time |
-| 13 | User can submit an 'Authenticate item request' before auctioning it |
-| 12 | Be able to watch an auction and easily locate the auction later |
-
-### Tester 3: Auction Participation & Notifications
-**Focus Area**: Bidding process, payments, and user notifications
-
-| ID | Requirement |
-|----|-------------|
 | 6 | User can search for specific types of items |
 | 7 | Handle card payment for successful bids (simulated) |
 | 8 | Send confirmation via email if the user won the item |
 | 9 | Store winning bid confirmation and display on demand |
 | 10 | Notify user if they have been outbid, if they won, or if the auction ended |
+| 11 | Automatically update the countdown timer of the auction item in real time |
+| 12 | Be able to watch an auction and easily locate the auction later |
+| 13 | User can submit an 'Authenticate item request' before auctioning it |
 
-### Tester 4: Authentication System (Expert Assignment)
-**Focus Area**: Authentication workflow and expert assignment
+## Tester 3: Authentication System
+**Focus Area**: Complete authentication workflow for experts and managers
 
 | ID | Requirement |
 |----|-------------|
@@ -100,28 +100,11 @@ Use the following values in the Status column:
 | 15 | Manager can search the list of experts and filter them based on category/items/expertise |
 | 16 | Optional: use an AI algorithm to choose the best suitable expert |
 | 17 | Expert is notified of an item to be reviewed |
-| 23 | Manager can view a list of currently available experts |
-
-### Tester 5: Authentication System (Expert Functions)
-**Focus Area**: Expert interface and authentication decision process
-
-| ID | Requirement |
-|----|-------------|
 | 18 | Expert can open a dialogue with the user to request further information/images/proof |
 | 19 | Expert can approve or decline the items authenticity |
 | 21 | Expert: have a minimal version of the manager interface |
 | 22 | Expert can choose time periods when they are available/unavailable |
-
-### Tester 6: Administrative Functions
-**Focus Area**: Financial management and system administration
-
-| ID | Requirement |
-|----|-------------|
-| 24 | Manager can configure the percentage costs for posting the items |
-| 25 | Manager has access to change priority setting of users |
-| 26 | Manager: View weekly costs for auction site |
-| 27 | Manager: plot weekly income graphically |
-
+| 23 | Manager can view a list of currently available experts |
 
 ## ID1: Support user accounts and user login
 **Description**: This requirement covers the functionality for users to create accounts, log in to the system, and manage their authentication state.

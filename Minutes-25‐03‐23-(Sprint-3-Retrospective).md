@@ -95,11 +95,16 @@ Minutes approved.
   - Should the manager revenue summary include all completed auctions or only auctions that have actually been paid for?
 - Reviewed sprint 2 as follows:
   - What worked well this sprint?
-    - Shorter, more productive meetings than the last sprint on average
-    - More frequent communication through Whatsapp and Teams than the prior sprint
-    - Team members employed pair programming for bug fixing and technical issues
-    - Team members found the codebase easy to navigate and extend
+    - Completed all the tasks
+    - Created a compelling user interface
+    - Ensured better accessibility compliance
+    - Began testing
+    - More efficient meetings
   - What didn't work well this sprint?
+    - People not adhering to commit formatting atp like seriously wtf
+    - People not adhering to pull request structure
+    - 
+
     - A lot more merge conflicts
     - More tech issues
     - Not all team members adhered to the commit/pull request style guidance

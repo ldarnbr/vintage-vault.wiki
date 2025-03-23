@@ -4,10 +4,10 @@
 
 **Group Project – Group 17**
 
-- **Date:** 21/03/2025
-- **Start Time:** 15:00
-- **End Time:** 15:30
-- **Location:** Conference Auditorium
+- **Date:** 23/03/2025
+- **Start Time:** 21:30
+- **End Time:** 22:30
+- **Location:** Microsoft Teams
 
 **Present:** Zakwan Malik, Nadia Rahman, Yusuf Khan, Muhammad Nabil, Laurence Darnbrough-Brown, Jamil Khwarazmi  
 **Absent with Apologies:** None   
@@ -40,14 +40,14 @@ Minutes approved.
 
 | Date | Action | Who | When | Status |
 |------|--------|-----|------|--------|
-| 14/03/25 | Do ID3 | Muhammad | 23/03/25 | Complete |
-| 14/03/25 | Document your homepage design in the [Wiki](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Design-Candidates) | Everyone | 23/03/25 | Ongoing |
-| 14/03/25 | Resubmit ID27, do ID16, ID30, ID31 & other tasks/bug fixes | Zak | 23/03/25  | Ongoing |
-| 14/03/25 | Resubmit ID15, do ID30, ID31 & other tasks/bug fixes | Nadia | 23/03/25  | Ongoing |
-| 14/03/25 | Do ID30, ID31 & other tasks/bug fixes | Muhammad | 23/03/25  | Ongoing |
-| 14/03/25 | Do ID30, ID31 & other tasks/bug fixes | Yusuf | 23/03/25  | Ongoing |
-| 14/03/25 | Do ID30, ID31 & other tasks/bug fixes | Laurence | 23/03/25  | Ongoing |
-| 14/03/25 | Do ID30, ID31 & other tasks/bug fixes | Jamil | 23/03/25  | Ongoing |
+| 14/03/25 | Document your homepage design in the [Wiki](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Design-Candidates) | Yusuf, Zak | 23/03/25 | Complete |
+| 14/03/25 | Resubmit ID27, do ID16 | Zak | 23/03/25  | Ongoing |
+| 14/03/25 | Resubmit ID15 | Nadia | 23/03/25  | Ongoing |
+| 14/03/25 | Do ID30 & other tasks/bug fixes | Everyone | 23/03/25  | Ongoing |
+| 21/03/25 | Modify the site accent colour | Zak | 25/03/25 | Ongoing |
+| 21/03/25 | Complete individual testing | Everyone | 25/03/25 | Ongoing |
+| 21/03/25 | Have an external user fill out the [feedback form](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Feedback-Form) | Everyone | 25/03/25 | Ongoing |
+| 21/03/25 | Complete accessibility checking (ID31) | Everyone | 25/03/25 | Ongoing |
 
 ---
 
@@ -72,6 +72,47 @@ Minutes approved.
 - Team members will need to make testing tables which will be uploaded to the Wiki once complete
 - Organised next meeting for Sunday
 
+- Helped Nadia and Zak resolve some technical issues
+- Demonstrated updated progress since last meeting:
+  - ID8: Emails are now sent for important notifications
+  - ID14: Managers can allocate items to experts and see if they are an expert in item's category
+  - ID6: Search now includes filters for item categories, completed auctions, and authenticated items
+  - Jamil fixed bugs identified in last session
+- Discussed more bugs found during development and created issues for them:
+  - [After watching and reloading, can't unwatch on the item page](https://github.com/COMP2913-24-25/comp2913-team17/issues/72)
+  - [Notifications don't mark as read without a reload, can't click notification button if no notifications on initial page load](https://github.com/COMP2913-24-25/comp2913-team17/issues/73)
+  - [Scheduling system will allow assigning invalid experts sometimes, a little hard to use](https://github.com/COMP2913-24-25/comp2913-team17/issues/74)
+  - [You shouldn't receive an authentication notification if you're on an item's authentication page as it's authenticated](https://github.com/COMP2913-24-25/comp2913-team17/issues/75)
+  - [Management income should only include completed payments, not just completed auctions](https://github.com/COMP2913-24-25/comp2913-team17/issues/76)
+- Came up with some logic questions to ask during our sprint 2 demo:
+  - Can managers make new categories and edit existing ones?
+  - Can items be authenticated after they've been won?
+  - Can managers assign experts without the appropriate expertise (right now they just see whether an expert is valid for a category or not, but that doesn't affect assignment ability)
+  - Can managers and experts bid on items? What about experts assigned to authenticate an item?
+  - Should users, managers, or experts be able to delete an item or edit its details if no bids have been placed?
+  - Do we require delivery address on payment and, if so, should this information be sent to the sender? Should a sender be able to mark an item as posted once delivery information has been received?
+  - What counts as AI expert assignment? Could it be as simple as ordering experts by availability and area of expertise and recommending the top person based on that?
+  - Should the manager revenue summary include all completed auctions or only auctions that have actually been paid for?
+- Reviewed sprint 2 as follows:
+  - What worked well this sprint?
+    - Shorter, more productive meetings than the last sprint on average
+    - More frequent communication through Whatsapp and Teams than the prior sprint
+    - Team members employed pair programming for bug fixing and technical issues
+    - Team members found the codebase easy to navigate and extend
+  - What didn't work well this sprint?
+    - A lot more merge conflicts
+    - More tech issues
+    - Not all team members adhered to the commit/pull request style guidance
+    - An update broke the application due to improper testing before and after a pull request
+  - What would we change for the next sprint?
+    - Team members should make it a priority to consistently merge from main
+    - Ideally team members would make more frequent, smaller commits over larger ones to more easily track progress, changes, and resolve merge issues
+    - Team members should create branches as needed and not leave them hanging around
+    - Ensure thorough and consistent testing of the project prior to and after making a pull request and ensure Laurence approves all pull requests
+    - We need to make UI, accessibility and testing a priority going forward now that most of the functionality has been implemented
+- Yusuf volunteered to be scrum master for sprint 3
+- Organised sprint 3 planning meeting for Tuesday before our sprint 2 demo
+
 ---
 
 ### 5. Risks and Issues  
@@ -80,13 +121,20 @@ Minutes approved.
 - Documentation and testing is somewhat inconsistent
 - Have yet to consider deployment strategies beyond the local environment, SQLite may not be an appropriate database solution
 
+- All tasks may not be completed by the end of the project
+- Cannot add multiple images to an auction, the model will need to be modified to incorporate this
+- Documentation and testing is somewhat inconsistent
+- Have yet to consider deployment strategies beyond the local environment, SQLite may not be an appropriate database solution
+- Merge conflicts are becoming more common
+- We have not decided on a concrete project UI yet
+- Have not assigned tasks for sprint 3 yet
+
 ---
 
 ### 6. Actions Arising  
 
 | Date | Action | Who | When | Status |
 |------|--------|-----|------|--------|
-| 14/03/25 | Document your homepage design in the [Wiki](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Design-Candidates) | Yusuf, Zak | 23/03/25 | Ongoing |
 | 14/03/25 | Resubmit ID27, do ID16 | Zak | 23/03/25  | Ongoing |
 | 14/03/25 | Resubmit ID15 | Nadia | 23/03/25  | Ongoing |
 | 14/03/25 | Do ID30 & other tasks/bug fixes | Everyone | 23/03/25  | Ongoing |
@@ -105,9 +153,9 @@ None.
 
 ### 8. Date and Time of Next Meeting  
 
-- **Date:** 23/03/25
-- **Time:** 21:30
-- **Location:** Microsoft Teams
+- **Date:** 25/03/25
+- **Time:** 13:30
+- **Location:** Laidlaw Library
 
 ---
 

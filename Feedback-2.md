@@ -2,29 +2,42 @@
 
 ## Participant Demographics
 
-**Participant Age Range:**
+**Participant Age Range:** 18-24
 
-**Participant Gender:**
+**Participant Gender:** F
 
-**Primary Device Used for Testing:**
+**Primary Device Used for Testing:** Desktop (Tablet simulated)
 
 ## General Familiarity
 
 1. How familiar are you with online auction platforms?
+- Some experience buying and selling on eBay.
 
 2. What features would you expect to see in a vintage collectibles auction site?
+- Tools to inspect item conditions such as image zoom, requesting more photos etc.
+- A communication channel between buyer and seller
+- Lots of item categories to filter for niche collectibles
 
 3. Without clicking anything on the site, what would you expect each navigation item to represent? Could any of their names be clearer?
+- All self explanatory, apart from footer "join us" makes it seem like if you were to sell on the site, it requires a different signup process
 
 ## Account Management and Security
 
 4. How straightforward was the account creation and login process?
+- Straightforward and typical of most login/register pages.
 
 5. What are your thoughts on the option to store card details for quicker purchases? Would you use this feature?
+- I use this feature on websites I trust, it's useful for me when I know I can be certain about my details being securely stored.
 
 6. How secure do you feel your personal and payment information is within the application? Why?
+- The general UI seems professional which makes me think the site is trustworthy.
+- Payment not automatically being taken when I win an auction makes sharing my payment information more in my control.
 
 7. How easy was it to update your profile information?
+- Very easy and typical.
+- Did not catch profanity in the username change.
+- Error/warning messages being the same colour as submit buttons were difficult to notice straight away.
+- It would be nice if success/error messages disappeared after some time.
 
 ## Auction Process
 

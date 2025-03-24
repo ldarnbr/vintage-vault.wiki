@@ -42,13 +42,26 @@
 ## Auction Process
 
 8. Walk through your experience of uploading an item for auction:
-   - How intuitive was setting the duration and minimum price?
-   - Were the available duration options (maximum 5 days) sufficient for your needs?
-   - What additional options would you like to see?
+**How intuitive was setting the duration and minimum price?**
+- Price can be set to silly amounts.
+- It would be nice if when you pick the date, it showed the time remaining until that date.
+- Clicking anywhere on the date input should bring up the calendar rather than going right to the end for the calendar button.
+
+**Were the available duration options (maximum 5 days) sufficient for your needs?**
+- Yes because bidding usually happens right at the end of the duration, so 5 days is plenty for exposure to get people interested, but not too long
+  that they'd go find a different collectible.
+
+**What additional options would you like to see?**
+- Couldn't upload images one at a time, every time I tried to it got rid of the previous images I uploaded.
+- When I submitted my form with some warnings, my images that I uploaded were gone and it didn't warn me that I was uploading with no images.
+- It should say that only 5 images are allowed at once somewhere near the input
 
 9. How easy is it to view current auction items and their remaining time?
+- All auctions including ended auctions shouldn't be shown by default. I'd prefer to see the live auctions to begin with or at least have ended items pushed to the bottom of the list.
+- Remaining time is very clear.
 
 10. Does the countdown timer update appropriately in real-time? Did you notice any delays or issues?
+- Yes, I didn't notice any issues.
 
 11. Describe your experience with the bidding process:
     - How clear is the current bid information?

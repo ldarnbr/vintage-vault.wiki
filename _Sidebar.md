@@ -50,7 +50,6 @@
     * [End of Sprint Backlog](./End-of-Sprint-3-Backlog)
   * [Final Week](./Final-Week)
     * [Minutes](./Final-Week-Minutes)
-    * [Final Week Backlog](./Final-Week-Backlog)
   * [Sprint Breakdown](./Sprint-Breakdown)
 
 ### [User Documentation](./User-Documentation)

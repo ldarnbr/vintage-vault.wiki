@@ -76,13 +76,16 @@ Minutes approved.
     - Fewer technical issues than previous sprints
   - What didn't work well this sprint?
     - Some team members were inconsistent with conventional commits and pull request formatting as documented in the [Wiki](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Coding-Style-Guide)
-- Next next meeting for Tuesday before our sprint 3 demo
+- Organised next next meeting for Tuesday before our sprint 3 demo
+- Since this is officially the end of sprint 3 and seeing as we have now completed all IDs with the only remaining work being minor bug fixes, UI enhancements, and further testing, this marks the final set of minutes produced for the project
+- We will continue to hold informal meetings to discuss the above, but they will not be logged and most status updates will be communicated through Whatsapp
+- Further documentation (i.e. [user manuals](https://github.com/COMP2913-24-25/comp2913-team17/wiki/User-Documentation)) will be completed over the Easter break
 
 ---
 
 ### 5. Risks and Issues  
 
-- Documentation and testing is somewhat inconsistent
+- N/A
 
 ---
 
@@ -91,11 +94,12 @@ Minutes approved.
 | Date | Action | Who | When | Status |
 |------|--------|-----|------|--------|
 | 14/03/25 | Resubmit ID27 | Zak | 25/03/25  | Ongoing |
-| 24/03/25 | Fix notification bugs | Muhammad | 25/03/25 | Ongoing |
+| 23/03/25 | Fix notification bugs | Muhammad | 25/03/25 | Ongoing |
 | 21/03/25 | Have an external user fill out the [feedback form](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Feedback-Form) | Jamil, Yusuf, Laurence | 25/03/25 | Ongoing |
 | 14/03/25 | Other tasks/bug fixes | Everyone | 28/03/25  | Ongoing |
 | 21/03/25 | Complete [functional testing](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Functional-Tests) | Everyone | 28/03/25 | Ongoing |
 | 21/03/25 | Complete [non-functional testing](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Non-Functional-Tests) (ID31) | Everyone | 28/03/25 | Ongoing |
+| 23/03/25 | Finalise the [Wiki](https://github.com/COMP2913-24-25/comp2913-team17/wiki) | Everyone | 28/04/25 | Ongoing |
 
 ---
 

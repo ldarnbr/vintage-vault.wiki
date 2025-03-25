@@ -62,7 +62,7 @@ Minutes approved.
   - Yusuf demonstrated improved expert scheduling UI
   - Muhammad demoed a partially fixed notification system, but notifications still don't seem to populate in real-time which he will try to fix before Tuesday. He also removed the notification pop-up to reduce visual clutter and showed off the newsletter UI element which saves email addresses to local storage
   - Laurence revealed the newly responsive login and register pages and the improved UI for the user settings page
-  - Jamil demonstrated a deployed version of the [website](https://vintage-vault.fly.dev/)
+  - Jamil demonstrated a deployed version of the [website](https://vintage-vault-aesv.onrender.com)
 - Team members have started manual testing - focus over the final week will be on identifying and eliminating any bugs and ensuring accessibility on many screen sizes and browsers as well as soliciting external feedback
 - Jamil set up [functional](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Functional-Tests) and [non-functional](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Non-Functional-Tests) testing tables in the Wiki, to be updated as team members complete tests - actual testing requirements will be assigned to team members before the sprint 3 demo on Tuesday
 - Team members re-read the project brief and mark scheme to prioritise tasks over the final week

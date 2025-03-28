@@ -21,10 +21,10 @@
 - Straightforward, but would prefer to have an option to register via Google (make the login form similar to the register form).
 
 ### 5. What are your thoughts on the option to store card details for quicker purchases? Would you use this feature?
-- n/a
+- I don't mind the web storing my card details as long as they are stored securely.
 
 ### 6. How secure do you feel your personal and payment information is within the application? Why?
-- n/a
+- I confidently feel safe to allow the web to secure my personal and payment information.
 
 ### 7. How easy was it to update your profile information?
 - Straightforward.
@@ -43,19 +43,19 @@
 - Easy to understand.
 
 ### 10. Does the countdown timer update appropriately in real time? Did you notice any delays or issues?
-- Yes, there’s no delay or issues.
+- Yes, there are no delays or issues.
 
 ### 11.	Describe your experience with the bidding process:
-a. How clear is the current bid information?
-- Very clear.
-b. How confident were you that your bid was successfully placed?
-- Very confident.
+- How clear is the current bid information?
+  - Very clear.
+- How confident were you that your bid was successfully placed?
+  - Very confident.
 
 ### 12. After winning an auction, how clear was the payment process? Did you receive appropriate confirmation?
 - n/a
 
 ### 13. Was it easy to locate and view your previously won auctions?
-- Easy via the dashboard
+- Easy via the dashboard.
 
 ## Navigation and Search
 
@@ -89,10 +89,10 @@ b. How confident were you that your bid was successfully placed?
 - Welcome message.
 
 ### 20.	How timely were these notifications?
-- Very quick when the auction ended, but had to refresh the page to see the messages.
+- Very quick when the auction ended.
 
 ### 21.	Did you receive an email confirmation after winning an auction? Was the information in the email clear and complete? Would you change the email content or layout?
-- n/a
+- It's alright and straightforward.
 
 ### 22.	If you interacted with an expert for authentication, how would you rate the communication interface?
 - Very good.
@@ -103,25 +103,24 @@ b. How confident were you that your bid was successfully placed?
 - Very clear, but consider giving a basic calculation as an example.
 
 ### 24.	How clear was the status of your authentication request after submission?
-- It is unclear because unsure how to authenticate an item. Consider changing the 'Authentication Pending' title/message and renaming the button to 'Request' to make it clearer. 
+- It is unclear because unsure how to authenticate an item. Consider changing the 'Authentication Pending' title and message, and renaming the button to 'Request' to make the process clearer. 
 
 ### 25.	If your authentication request required additional information, how easy was it to provide the requested details?
 - Easy, but consider adding a chatbox title/header.
 
-
 ## Expert User Experience
 
 ### 27.	How easily could you set your available/unavailable time periods?
-- It is easy to set both of them in the timetable
+- It is easy to set both of them in the timetable.
 
 ### 28.	When you were notified of an item to review, how clear was the information provided?
-- Yes, very clear and direct information
+- Yes, very clear and direct information.
 
 ### 29.	How intuitive was the interface for communicating with users about authentication requests?
 - Very good and direct communication
 
 ### 30.	How straightforward was the process to approve or decline an item's authenticity?
-- Very much, with the buttons below
+- Very much, with the buttons below.
 
 ## Manager User Experience
 
@@ -129,9 +128,9 @@ b. How confident were you that your bid was successfully placed?
 - Allocate items to experts based on expertise and category?
   - Easy to allocate with Auto-Assign or manual assigning.
 - Search and filter the list of experts?
-  - Easy to filter based on their expertise
+  - Easy to filter based on their expertise.
 - View currently available experts?
-  - Easy to see which experts are available
+  - Easily identify which experts are available.
 
 ### 32.	How intuitive was the process for configuring percentage costs for posting items?
 - Very easy to configure.
@@ -142,51 +141,65 @@ b. How confident were you that your bid was successfully placed?
 ### 34.	How straightforward was the process of changing user roles?
 - Very straightforward and easy to do.
 
-Error Handling and Accessibility
-35.	What happened when you tried to:
-o	Upload an incomplete auction listing?
-•	Able to identify but consider adding a marker (*) to show which field is compulsory to fill.
-o	Submit an invalid bid?
-•	Easy to identify which field needs to be filled.
-36.	Is all text legible? Are buttons appropriately sized?
-Yes, it's appropriate.
-37.	How does the website behave when you:
-o	Resize the window
-•	So far, text and icons are arranged nicely.
-o	Use it on different screen sizes
-•	Looks alright, can do better.
-o	Perform rapid interactions
-•	Able to navigate quickly, but not lightning fast.
-38.	What do you think of the colour scheme? Is there sufficient contrast? 
-The colour scheme is a standout and has good contrast, but consider using a black font with orange colour (mostly buttons) to make it more contrasting and accessible.
-39.	How accessible do you think the site is for users with different needs (colour blindness, screen readers, etc.)?
-Some fonts are too small and difficult to read. Consider making the font bigger.
-40.	Is the site touch-compatible? Why or why not?
-Yes, it can be used on mobile easily with some minor misalignment.
+## Error Handling and Accessibility
 
-Performance and Reliability
-41.	Did you experience any lag or delays when using the site?
-No, so far, it is quite fast.
-42.	How well did the site handle multiple simultaneous actions?
-Able to handle lots of actions.
-43.	Did you encounter any crashes or errors during your testing session?
+### 35.	What happened when you tried to:
+- Upload an incomplete auction listing?
+  - Able to identify but consider adding a marker (*) to show which field is compulsory to fill.
+- Submit an invalid bid?
+  - Easy to identify which field needs to be filled.
 
-Overall Impressions
-44.	What are the things you like about Vintage Vault?
- Standout and modern layout, with interesting and authentic item requests via the chatbox.
-45.	What are some things you dislike about the website?
--	Entering the website should show the auction item list first for faster navigation and a better experience. More straightforward.
-46.	What features would you add to the site?
--	Add a similar item search feature to find any related items.
--	Register via Google, similar to the Login page.
--	Drag and drop images when uploading an image
--	Register as an expert, and the manager can accept or reject the registration. Afterwards, able to log in as an expert.
+### 36.	Is all text legible? Are buttons appropriately sized?
+- Yes, it's appropriate.
 
-47.	Is there anything you would remove or change on the website?
-Consider making the hero section smaller and prioritise seeing the auction item list. 
-48.	Any other comments or suggestions for improvement?
--	Box sizing needs to be standardised (i.e. Statistics in Management Dashboard
--	Platform statistics are too big, and the font graph is too small. Consider resizing both of them in the opposite way.
+### 37.	How does the website behave when you:
+- Resize the window
+  - So far, text and icons are arranged nicely.
+- Use it on different screen sizes
+  - Looks alright, but can be improved.
+- Perform rapid interactions
+  - Able to navigate quickly, but not lightning fast.
+
+### 38.	What do you think of the colour scheme? Is there sufficient contrast? 
+-The colour scheme is a standout and has good contrast, but consider using a black font with orange colour (mostly buttons) to make it more contrasting and accessible.
+
+### 39.	How accessible do you think the site is for users with different needs (colour blindness, screen readers, etc.)?
+- Some fonts are too small and difficult to read. Consider making the font bigger.
+
+### 40.	Is the site touch-compatible? Why or why not?
+- Yes, it can be used on mobile devices easily, although there may be some minor misalignment.
+
+## Performance and Reliability
+
+### 41.	Did you experience any lag or delays when using the site?
+- No, so far, it is quite fast.
+
+### 42.	How well did the site handle multiple simultaneous actions?
+- Able to handle lots of actions.
+
+### 43.	Did you encounter any crashes or errors during your testing session?
+- No, everything went smoothly.
+
+## Overall Impressions
+
+### 44.	What are the things you like about Vintage Vault?
+- Standout and modern layout, with interesting and authentic item requests via the chatbox.
+
+### 45.	What are some things you dislike about the website?
+- Entering the website should show the auction item list first for faster navigation and a better experience. More straightforward.
+
+### 46.	What features would you add to the site?
+- Add a similar item search feature to find any related items.
+- Register via Google, similar to the Login page.
+- Drag and drop images when uploading an image.
+- Register as an expert, and the manager can accept or reject the registration. Afterwards, able to log in as an expert.
+
+### 47.	Is there anything you would remove or change on the website?
+- Consider making the hero section smaller and prioritizing the view of the auction item list. 
+
+### 48. Any other comments or suggestions for improvement?
+- Box sizing needs to be standardised (i.e., Statistics in Management Dashboard.
+- Platform statistics are too large, and the font size of the graph is too small. Consider oppositely resizing both of them.
 
 
 

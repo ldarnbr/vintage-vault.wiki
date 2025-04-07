@@ -128,14 +128,15 @@ Test locking reset | 1. Navigate to login page<br>2. Enter valid email but incor
 Test session persistence | 1. Login to the system<br>2. Navigate to different pages<br>3. Remain inactive for 5 minutes<br>4. Try to access the dashboard | The user should remain logged in and able to access protected pages without re-authentication. | 28/03/25 | Jamil | **PASSED** | N/A | N/A  
 Test logout functionality | 1. Login to the system<br>2. Click on the "Logout" button<br>3. Try to access the dashboard without logging in again | The system should log the user out and redirect to the homepage. The dashboard and other protected pages or actions like bidding should be inaccessible when logged out. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
 
-
-
 ## ID2: Option to store customer's card details for quicker purchase process
 **Description**: This requirement enables users to securely save their payment information for future transactions, streamlining the checkout process.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
-|        |             |                  |           |        |        |              |             |
+Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date
+-- | -- | -- | -- | -- | -- | -- | --
+Test not saving card details | 1. Login as a regular user with at least 2 unpaid auctions<br>2. Navigate to the dashboard and select an unpaid auction<br>3. Pay for the auction using the ["Card" payment method](https://docs.stripe.com/testing?locale=en-GB) without selecting "Save my payment information for future purchases"<br>4. Attempt to pay for another item as the same user | The system should not save card details and display the same card menu as the initial payment. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
+Test saving card details | 1. Login as a regular user with at least 2 unpaid auctions<br>2. Navigate to the dashboard and select an unpaid auction<br>3. Pay for the auction using the ["Card" payment method](https://docs.stripe.com/testing?locale=en-GB) and select "Save my payment information for future purchases"<br>4. Attempt to pay for another item as the same user using the saved card | The system should save the card details, allowing you to use the same card to pay for the second auction. | 28/03/25 | Jamil | **PASSED** | N/A | N/A
+Test overwriting saved card | 1. Login as a user with a saved card and at least 2 unpaid auctions<br>2. Navigate to the dashboard and select an unpaid auction<br>3. Pay for the auction using the ["Card" payment method](https://docs.stripe.com/testing?locale=en-GB), do not use the saved card, enter a different card number, and select "Save my payment information for future purchases"<br>4. Attempt to pay for another item using the newly saved card | The system should save the new card details, allowing you to use the new card to pay for the second auction instead of the initially saved card. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
+Test not overwriting saved card | 1. Login as a user with a saved card and at least 2 unpaid auctions<br>2. Navigate to the dashboard and select an unpaid auction<br>3. Pay for the auction using the ["Card" payment method](https://docs.stripe.com/testing?locale=en-GB), do not use the saved card, enter a different card number, and do not select "Save my payment information for future purchases"<br>4. Attempt to pay for another item | The system should retain the initially saved card details, allowing you to use the old card to pay for the second auction instead of the most recently used card. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
 
 ## ID4: Upload item to be auctioned – allowing different duration options (maximum 5 days) and minimum price
 **Description**: This requirement allows users to create new auction listings with configurable durations and reserve prices, enforcing business rules about auction timing and pricing.

@@ -7,7 +7,7 @@ This document provides instructions for conducting functional testing of the auc
 ## How to Complete the Testing Tables
 
 ### Table Structure
-Each functional requirement has its own testing table with the following columns - see ID4 for a sample table:
+Each functional requirement has its own testing table with the following columns - see ID1 for a sample table:
 - **Method**: Name of the test case
 - **Description**: Steps to execute the test
 - **Expected Outcome**: What should happen if the system is working correctly
@@ -19,9 +19,9 @@ Each functional requirement has its own testing table with the following columns
 
 ### Status Values
 Use the following values in the Status column:
-- **Passed**: The feature functions exactly as specified in the requirements
-- **Failed**: The feature does not function as specified or produces errors
-- **Partial**: Some aspects pass while others fail
+- **PASSED**: The feature functions exactly as specified in the requirements
+- **FAILED**: The feature does not function as specified or produces errors
+- **PARTIAL**: Some aspects pass while others fail
 
 ### Testing Process
 
@@ -60,7 +60,7 @@ Use the following values in the Status column:
 
 # Functional Testing Assignments (3 Testers)
 
-## Tester 1: User Management & Administration
+## Tester 1: User Management & Administration (Jamil)
 **Focus Area**: User accounts, system performance, and administrative functions
 
 | ID | Requirement |
@@ -75,7 +75,7 @@ Use the following values in the Status column:
 | 28 | All users can update their information |
 | 29 | Support usage by multiple clients simultaneously |
 
-## Tester 2: Auction Core Functionality
+## Tester 2: Auction Core Functionality (Yusuf)
 **Focus Area**: Auction creation, bidding process, payments, and notifications
 
 | ID | Requirement |
@@ -91,7 +91,7 @@ Use the following values in the Status column:
 | 12 | Be able to watch an auction and easily locate the auction later |
 | 13 | User can submit an 'Authenticate item request' before auctioning it |
 
-## Tester 3: Authentication System
+## Tester 3: Authentication System (Laurence)
 **Focus Area**: Complete authentication workflow for experts and managers
 
 | ID | Requirement |
@@ -111,7 +111,25 @@ Use the following values in the Status column:
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
 |--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
-|        |             |                  |           |        |        |              |             |
+Test user registration with valid data | 1. Navigate to registration page<br>2. Enter valid username, email, password, and confirm password<br>3. Click "Register" button | The system should create a new user account and redirect to homepage. A registration email should be sent to the registered email address and a welcome notification should be available to the user. | 28/03/25 | Jamil | **PASSED** | N/A | N/A  
+Test Google login without registering | 1. Navigate to login page<br>2. Attempt to login with Google with an unregistered email address<br> | The system should redirect the user to the register page with the email address pre-filled and present the message: "You must register before using Google login". | 28/03/25 | Jamil | **PASSED** | N/A | N/A
+Test user registration with existing username | 1. Navigate to registration page<br>2. Enter a username that is already registered in the system<br>3. Fill out other fields correctly<br>4. Click "Register" button | The system should display an error message: "Username already taken" and prevent registration. | 28/03/25 | Jamil | **PASSED** | N/A | N/A |  
+Test user registration with existing email | 1. Navigate to registration page<br>2. Enter an email that is already registered in the system<br>3. Fill out other fields correctly<br>4. Click "Register" button | The system should display an error message: "Email already taken" and prevent registration. | 28/03/25 | Jamil | **PASSED** | N/A | N/A |  
+Test user registration with password mismatch | 1. Navigate to registration page<br>2. Enter valid username and email<br>3. Enter password and a different confirm password<br>4. Click "Register" button | The system should display an error message: "Passwords must match" and prevent registration. | 28/03/25 | Jamil | **PASSED** | N/A | N/A |  
+Test user registration with invalid username | 1. Navigate to registration page<br>2. Enter valid password and email<br>3. Enter a username below 2 characters or above 16<br>4. Click "Register" button | The system should not allow submission. | 28/03/25 | Jamil | **PARTIAL** | | 
+Test user registration with invalid email | 1. Navigate to registration page<br>2. Enter valid password and username<br>3. Enter a valid email address above 50 characters or an invalid email<br>4. Click "Register" button | The system should not allow submission for an email above 50 characters and should display an error message for an invalid email address: "Invalid email address.". | 28/03/25 | Jamil | **PARTIAL** | | 
+Test user registration with weak password | 1. Navigate to registration page<br>2. Enter valid username and email<br>3. Enter a password and confirmation below 8 characters, above 24 characters, without an uppercase letter, without a number, and without a special character during different tests<br>4. Click "Register" button | The system should display an appropriate error message in each case: "Password must have at least one uppercase letter, one number, and one special character". Passwords below 8 characters and above 24 characters should not allow submission. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
+Test login with valid credentials | 1. Navigate to login page<br>2. Enter valid registered email and password<br>3. Click "Login" button | The system should authenticate the user and redirect to the homepage. | 28/03/25 | Jamil | **PARTIAL** | | 
+Test Google login with valid credentials | 1. Navigate to login page<br>2. Login with Google with a registered email address | The system should authenticate the user and redirect to the homepag. | 28/03/25 | Jamil | **PASSED** |  N/A | N/A
+Test login with invalid credentials | 1. Navigate to login page<br>2. Enter valid email but incorrect password<br>3. Click "Login" button | The system should display an error message: "Failed login. 4 attempts remaining before your account is locked." and prevent login | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
+Test account locking | 1. Navigate to login page<br>2. Enter valid email but incorrect password<br>3. Click "Login" button<br>4. Repeat this 4 more times<br>5. Attempt to login again with the correct and incorrect password | The system should display an error message: "Account is temporarily locked. Try again in 14 minutes." and prevent login | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
+Test account unlocking | 1. Navigate to login page<br>2. Enter valid email and correct password for the account that was locked in the previous step after at least 15 minutes<br>3. Click "Login" button | The system should log the user in and redirect to the homepage. | 28/03/25 | Jamil | **PASSED** | N/A | N/A
+Test locking reset | 1. Navigate to login page<br>2. Enter valid email but incorrect password<br>3. Click "Login" button<br>4. Repeat this 3 more times<br>5. Attempt to login again with the correct password<br>6.Logout<br>7. Attempt to login to the same account with an incorrect password<br>8. Repeat the above using Google login for stage 5 | The system should display an error message: "Failed login. 4 attempts remaining before your account is locked." and prevent login | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
+Test session persistence | 1. Login to the system<br>2. Navigate to different pages<br>3. Remain inactive for 5 minutes<br>4. Try to access the dashboard | The user should remain logged in and able to access protected pages without re-authentication. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
+Test session timeout | 1. Login to the system<br>2. Remain inactive for more than 30 minutes<br>3. Try to access a protected page | The system should require re-authentication before allowing access to protected pages | 28/03/25 | Jamil | ??? |   |  
+Test logout functionality | 1. Login to the system<br>2. Click on the "Logout" button<br>3. Try to access the dashboard without logging in again | The system should log the user out and redirect to the homepage. The dashboard and other protected pages or actions like bidding should be inaccessible when logged out. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
+
+
 
 ## ID2: Option to store customer's card details for quicker purchase process
 **Description**: This requirement enables users to securely save their payment information for future transactions, streamlining the checkout process.

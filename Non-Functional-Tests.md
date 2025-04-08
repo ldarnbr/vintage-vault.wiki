@@ -94,13 +94,13 @@ This document outlines the UI/UX, spelling, accessibility, and responsive design
 
 | Tester | Device | Browser | Screen Size |
 |--------|--------|---------|-------------|
-| Tester 1 | Windows Desktop | Chrome | 27" - 2560x1440 |
+| Tester 1 | Windows Desktop | MS Edge | 15" - 1980x1080 |
 | Tester 2 | iPad Air | Safari | 10.9" - 2360x1640 |
 | Tester 3 | iPhone 13 Pro | Safari | 6.1" - 1170x2532 |
 
 ## Testing Tables
 
-### Tester 1: Windows Desktop (Chrome)
+### Tester 1: Windows Desktop (MS Edge)
 
 | Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found |
 |------|-------|------------------|-------------------|---------------|--------------|

@@ -1,4 +1,4 @@
-TODO: Write a comprehensive guide on how managers can use the platform. Include screenshots for every feature you write about. The manager has the following actions:
+TODO: Write a comprehensive guide on how managers can use the platform. Include screenshots for every feature you write about. The manager has the following actions and any others you may identify:
  - Login/Register/Logout
  - Update their profile
  - View any auction item (no bidding allowed)

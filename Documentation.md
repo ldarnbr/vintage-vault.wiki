@@ -1,5 +1,3 @@
-# Security Documentation
-
 This document outlines the security measures implemented in our application to protect user data and prevent common vulnerabilities.
 
 ## Table of Contents

@@ -27,7 +27,7 @@ IMPROVE THE BELOW, ADD MORE RELEVANT PAGES LIKE REFLECTIONS ETC. AS THEY ARE COM
     * [[API Documentation]] - Information for interacting with our API.
 * **Using the Application:**
     * [[Installation Guide]] - How to set up the project locally.
-    * [[User Manuals]] - Guides for different user roles - ADD A GENERIC USER MANUALS PAGE W/ LINKS TO EACH.
+    * [[User Manuals]] - Guides for different user roles.
 * **Development Process:**
     * [[Coding Style Guide]] - How we structured our code.
     * [[Git Workflow]] - Our branching and merging strategy.

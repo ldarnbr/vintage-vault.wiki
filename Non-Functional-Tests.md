@@ -120,7 +120,7 @@ This document outlines the UI/UX, spelling, accessibility, and responsive design
 | FAQ | Pass | Pass | Pass | Pass | None |
 | Terms & Conditions | Pass | Pass | Pass | Pass | None |
 | Privacy Policy | Pass | Pass | Pass | Pass | None |
-| Notification | Pass | Pass | Pass | Pass | None |
+| Notification | Minor | Pass | Pass | Pass | Double Scrollbar|
 | 404 | Pass | Pass | Pass | Pass | None |
 
 ### Tester 2: iPad Air (Safari)

@@ -2,5 +2,6 @@
 
 - [Technical Architecture](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Technical-Architecture)
 - [Business Rules](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Business-Rules)
-- [Database Design](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Database-Design)
+- [[Initial Database Design]]
+- [[Final Database Design]]
 - [API Documentation](https://github.com/COMP2913-24-25/comp2913-team17/wiki/API-Documentation)

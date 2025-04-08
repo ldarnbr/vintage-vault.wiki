@@ -3,6 +3,7 @@
 - Participant Age Range: 18-24
 - Participant Gender: Male
 - Primary Device Used for Testing: Mobile (iPhone 16 Pro Max, Safari)
+- Date: 25/03/25
 
 ## General Familiarity
 

@@ -9,6 +9,12 @@
   * [Belbin Roles](./Belbin-Roles)
   * [Group Reflection](./Group-Reflection)
 
+### [User Interfaces](./Design)
+  * [UI Research](./UI-Research)
+  * [Wireframes](./Wireframes)
+  * [Mockups](./Mockups)
+  * [Design Candidates](./Design-Candidates)
+
 ### [Development](./Development)
   * [[Agile Workflow]]
   * [Coding Style Guide](./Coding-Style-Guide)
@@ -24,12 +30,6 @@
 
 ### [Routes](./Routes)
   * [Template Route](./Template-Route)
-
-### [Design](./Design)
-  * [UI Research](./UI-Research)
-  * [Wireframes](./Wireframes)
-  * [Mockups](./Mockups)
-  * [Design Candidates](./Design-Candidates)
 
 ### [Security](./Security)
    * [Account Security Review](./Account-Security-Review)

@@ -9,6 +9,11 @@
   * [Belbin Roles](./Belbin-Roles)
   * [Group Reflection](./Group-Reflection)
 
+### [[Systems Design]]
+  * [[SQIRO]]
+  * [[Use Cases]]
+  * [[Activity Diagrams]]
+
 ### [Development](./Development)
   * [[Agile Workflow]]
   * [Coding Style Guide](./Coding-Style-Guide)

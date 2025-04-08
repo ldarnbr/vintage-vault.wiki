@@ -1,3 +1,7 @@
+Below is rough timeline of the project's backlog items. A complete timeline of all tasks can be viewed on the project [Kanban board](https://github.com/orgs/COMP2913-24-25/projects/62).
+
+-----
+
 | ID | Description | Type | Priority | Sprint | Task Assignee | Task Start | Task End | Task Duration |
 |----|-------------|------|----------|--------|--------------|------------|-----------|---------------|
 | 1 | Support user accounts and user login | F | 1 | 1 | TBD | TBD | TBD | TBD |

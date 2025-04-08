@@ -2,11 +2,10 @@
 
 ## Participant Demographics
 
-**Participant Age Range:** 18-24
-
-**Participant Gender:** F
-
-**Primary Device Used for Testing:** Desktop (Tablet simulated)
+- Participant Age Range: 18-24
+- Participant Gender: F
+- Primary Device Used for Testing: Desktop (Tablet simulated)
+- Date: 27/03/25
 
 ## General Familiarity
 

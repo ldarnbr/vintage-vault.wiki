@@ -9,17 +9,17 @@
   * [Belbin Roles](./Belbin-Roles)
   * [Group Reflection](./Group-Reflection)
 
-### [[User Interfaces]]
-  * [UI Research](./UI-Research)
-  * [Wireframes](./Wireframes)
-  * [Mockups](./Mockups)
-  * [Design Candidates](./Design-Candidates)
-
 ### [Development](./Development)
   * [[Agile Workflow]]
   * [Coding Style Guide](./Coding-Style-Guide)
   * [Development Tools](./Development-Tools)
   * [Git Workflow](./Git-Workflow)
+
+### [[User Interfaces]]
+  * [UI Research](./UI-Research)
+  * [Wireframes](./Wireframes)
+  * [Mockups](./Mockups)
+  * [Design Candidates](./Design-Candidates)
 
 ### [Technical Documentation](./Technical-Documentation)
   * [Technical Architecture](./Technical-Architecture)
@@ -27,9 +27,6 @@
   * [[Initial Database Design]]
   * [[Final Database Design]]
   * [API Documentation](./API-Documentation)
-
-### [Routes](./Routes)
-  * [Template Route](./Template-Route)
 
 ### [Security](./Security)
    * [Account Security Review](./Account-Security-Review)
@@ -39,6 +36,9 @@
   * [Functional Tests](./Functional-Tests)
   * [Non-Functional Tests](./Non-Functional-Tests)
   * [User Feedback](./User-Feedback)
+
+### [Routes](./Routes)
+  * [Template Route](./Template-Route)
 
 ### [Sprint Records](./Sprint-Records)
   * [Sprint 1](./Sprint-1)

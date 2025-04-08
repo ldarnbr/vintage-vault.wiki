@@ -15,17 +15,17 @@
   * [Development Tools](./Development-Tools)
   * [Git Workflow](./Git-Workflow)
 
-### [[User Interfaces]]
-  * [UI Research](./UI-Research)
-  * [Wireframes](./Wireframes)
-  * [Mockups](./Mockups)
-  * [Design Candidates](./Design-Candidates)
-
 ### [Technical Documentation](./Technical-Documentation)
   * [Technical Architecture](./Technical-Architecture)
   * [[Initial Database Design]]
   * [[Final Database Design]]
   * [API Documentation](./API-Documentation)
+
+### [[User Interfaces]]
+  * [UI Research](./UI-Research)
+  * [Wireframes](./Wireframes)
+  * [Mockups](./Mockups)
+  * [Design Candidates](./Design-Candidates)
 
 ### [Testing](./Testing)
   * [Testing Plan](./Testing-Plan)

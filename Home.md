@@ -23,7 +23,7 @@ IMPROVE THE BELOW, ADD MORE RELEVANT PAGES LIKE REFLECTIONS ETC. AS THEY ARE COM
     * [[Product Backlog Timeline]] - See our development roadmap.
 * **Technical Insights:**
     * [[Technical Architecture]] - Overview of the system's structure.
-    * [[Database Design]] - Details on how data is stored.
+    * [[Final Database Design]] - Details on how data is stored.
     * [[API Documentation]] - Information for interacting with our API.
 * **Using the Application:**
     * [[Installation Guide]] - How to set up the project locally.

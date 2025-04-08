@@ -3,7 +3,7 @@ TODO: Write a comprehensive guide on how managers can use the platform. Include 
  - Update their profile
  - View any auction item (no bidding allowed)
  - View any authentication message log
- - View their notifications (i.e. when new authentication request is created)
+ - View their notifications
  - View the dashboard where they can:
   - See all users and filter by username and role
   - Update a user's role

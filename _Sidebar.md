@@ -54,6 +54,7 @@
 
 ### [User Documentation](./User-Documentation)
   * [Installation Guide](./Installation-Guide)
-  * [Manager User Manual](./Manager-User-Manual)
-  * [Expert User Manual](./Expert-User-Manual)
-  * [General User Manual](./General-User-Manual)
+  * [[User Manuals]]
+    * [Manager User Manual](./Manager-User-Manual)
+    * [Expert User Manual](./Expert-User-Manual)
+    * [General User Manual](./General-User-Manual)

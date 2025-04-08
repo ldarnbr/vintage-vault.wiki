@@ -1,5 +1,7 @@
 ## Antiques & Collectibles Auction System
 
+IMPROVE WITH CONTENT FROM THE README
+
 ### Overview
 
 This project implements an online auction platform specialised for antiques and collectibles. The system allows users to buy and sell items through a competitive bidding process, with built-in authentication services for verifying item authenticity.

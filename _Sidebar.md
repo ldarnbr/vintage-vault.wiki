@@ -31,6 +31,7 @@
   * [Wireframes](./Wireframes)
   * [Mockups](./Mockups)
   * [Design Candidates](./Design-Candidates)
+  * [[UI Overhaul]]
 
 ### [Testing](./Testing)
   * [Testing Plan](./Testing-Plan)

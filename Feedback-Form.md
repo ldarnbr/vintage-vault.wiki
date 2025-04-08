@@ -8,6 +8,8 @@
 
 **Primary Device Used for Testing:**
 
+**Date:**
+
 ## General Familiarity
 
 1. How familiar are you with online auction platforms?

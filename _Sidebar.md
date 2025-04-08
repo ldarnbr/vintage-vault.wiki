@@ -28,14 +28,14 @@
   * [[Final Database Design]]
   * [API Documentation](./API-Documentation)
 
-### [Security](./Security)
-   * [Account Security Review](./Account-Security-Review)
-
 ### [Testing](./Testing)
   * [Testing Plan](./Testing-Plan)
   * [Functional Tests](./Functional-Tests)
   * [Non-Functional Tests](./Non-Functional-Tests)
   * [User Feedback](./User-Feedback)
+
+### [Security](./Security)
+   * [Account Security Review](./Account-Security-Review)
 
 ### [Routes](./Routes)
   * [Template Route](./Template-Route)

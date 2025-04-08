@@ -1,4 +1,3 @@
-# Initial Database Design
 The below ERD represents our database schema at the end of Sprint 1.
 
 ## Database Schema

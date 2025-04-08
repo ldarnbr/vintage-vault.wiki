@@ -1,1 +1,14 @@
-TODO
+TODO: Write a comprehensive guide on how general users can use the platform. Include screenshots for every feature you write about. The user has the following actions and any others you may find:
+ - Login/Register/Logout
+ - Update their profile
+ - View any auction item and bid on any that isn't theirs
+ - View authentication message logs for items they have requested authentication for
+  - Send messages to authenticators including up to 5 images
+  - NOTE: ANY AUTHENTICATION THAT ISN'T COMPLETED BY THE AUCTION END IS AUTOMATICALLY CANCELLED
+ - View their notifications (i.e. when someone has paid for their item, when they've been outbid, etc.)
+ - Update their availability
+ - View the dashboard where they can:
+  - See all the items they're selling and go to the item pages
+  - See live items they're bidding on, auctions they've won and auctions they've paid for
+  - See any items they've decided to watch
+- Create an auction where they can specify auction title (min x chars), category from a pre-defined list, description (min x chars, max x chars), auction end time (up to specified end and min. of 1 hour or day?), min price (at least 1p), up to 5 images and specify whether item should be authenticated or not (incurs separate fee)

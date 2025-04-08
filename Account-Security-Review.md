@@ -18,7 +18,7 @@ This document outlines the security measures implemented in our application to p
 - [Cookie Management](#cookie-management)
 - [Security Testing](#security-testing)
 
-## 1. Authentication and Authorization
+## Authentication and Authorization
 
 ### a. User Roles
 The system implements role-based access control with specific user roles:
@@ -28,7 +28,7 @@ The system implements role-based access control with specific user roles:
 | Experts | Users authorized to authenticate items for specific categories. Cannot bid on items and may only authenticate items they are assigned to. |
 | Managers | Administrators with access to user roles, platform statistics, and site configuration options. |
 
-### Access Control Enforcement
+### b. Access Control Enforcement
 Access to protected pages is restricted based on user roles:
 
 ```python
@@ -37,7 +37,7 @@ def test_auth_page_access_denied(client, setup_database, soup):
     assert "not authorised" in alert.text.lower()
 ```
 
-### b. Expertise Management
+### c. Expertise Management
 Expert user roles and permissions are securely managed:
 
 ```javascript
@@ -65,7 +65,7 @@ async function updateUserExpertise(userID, selectedExpertise) {
 }
 ```
 
-## 2. CSRF Protection
+## CSRF Protection
 
 Cross-Site Request Forgery (CSRF) protection prevents malicious websites from making requests on behalf of authenticated users:
 
@@ -112,7 +112,7 @@ const csrfFetch = async (url, options = {}) => {
 
 ## Input Validation and Sanitization
 
-### Input Sanitization
+### a. Input Sanitization
 All user inputs are sanitized before processing to prevent XSS and injection attacks:
 
 ```javascript
@@ -137,7 +137,7 @@ $('#submit-form').on('click', function() {
 });
 ```
 
-### Secure Actions Confirmation
+### b. Secure Actions Confirmation
 The application implements confirmation dialogs for sensitive actions:
 
 ```javascript
@@ -234,7 +234,7 @@ Key security features:
 
 ## Secure Communication
 
-### WebSocket Security
+### a. WebSocket Security
 The application implements secure WebSocket connections for real-time notifications:
 
 ```javascript
@@ -277,9 +277,9 @@ $(document).ready(function() {
 });
 ```
 
-### Secure Transaction Infrastructure
+### b. Secure Transaction Infrastructure
 The application implements secure transaction processing:
-- All transactions are processed through trusted payment providers
+- All transactions are processed through trusted payment providers (Stripe and Revolut)
 - Payment information is never stored on application servers
 - All data is encrypted using industry-standard protocols
 - Regular security audits and updates are performed

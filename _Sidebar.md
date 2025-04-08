@@ -10,6 +10,7 @@
   * [Group Reflection](./Group-Reflection)
 
 ### [Development](./Development)
+  * [[Agile Workflow]]
   * [Coding Style Guide](./Coding-Style-Guide)
   * [Development Tools](./Development-Tools)
   * [Git Workflow](./Git-Workflow)

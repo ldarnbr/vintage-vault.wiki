@@ -23,7 +23,6 @@
 
 ### [Technical Documentation](./Technical-Documentation)
   * [Technical Architecture](./Technical-Architecture)
-  * [Business Rules](./Business-Rules)
   * [[Initial Database Design]]
   * [[Final Database Design]]
   * [API Documentation](./API-Documentation)

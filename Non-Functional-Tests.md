@@ -150,21 +150,21 @@ This document outlines the UI/UX, spelling, accessibility, and responsive design
 
 | Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found |
 |------|-------|------------------|-------------------|---------------|--------------|
-| Home | | | | | |
-| Item Page | | | | | |
-| Login | | | | | |
-| Register | | | | | |
-| User Dashboard | | | | | |
-| User Settings | | | | | |
-| Auction Creation | | | | | |
-| Expert Dashboard | | | | | |
-| Item Authentication | | | | | |
-| Expert Availability | | | | | |
-| Manager Dashboard | | | | | |
-| Manager Expert View | | | | | |
-| About Us | | | | | |
-| FAQ | | | | | |
-| Terms & Conditions | | | | | |
-| Privacy Policy | | | | | |
-| Notification | | | | | |
-| 404 | | | | | |
+| Home | Pass | Pass | Pass | Pass | None |
+| Item Page | Pass | Pass | Pass | Pass | None |
+| Login | Pass | Pass | Pass | Pass | None |
+| Register | Pass | Pass | Pass | Pass | None |
+| User Dashboard | Pass | Pass | Pass | Pass | None |
+| User Settings | Pass | Pass | Pass | Pass | None |
+| Auction Creation | Pass | Pass | Pass | Pass | None |
+| Expert Dashboard | Pass | Pass | Pass | Pass | None |
+| Item Authentication | Pass | Pass | Pass | Pass | None |
+| Expert Availability | Pass | Pass | Pass | Pass | None |
+| Manager Dashboard | Pass | Pass | Pass | Pass | None |
+| Manager Expert View | Pass | Pass | Pass | Pass | None |
+| About Us | Pass | Pass | Pass | Pass | None |
+| FAQ | Pass | Pass | Pass | Pass | None |
+| Terms & Conditions | Pass | Pass | Pass | Pass | None |
+| Privacy Policy | Pass | Pass | Pass | Pass | None |
+| Notification | Pass | Pass | Pass | Pass | None |
+| 404 | Pass | Pass | Pass | Pass | None |

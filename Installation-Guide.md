@@ -1,6 +1,6 @@
 A version of the application is available [here](https://vintage-vault-aesv.onrender.com/). To run the project locally, follow the steps below.
 
------
+## Running the application
 
 1. Insert an environment variable file named `.env` in the project root directory.
    This should be in the following format with the key values filled in:
@@ -70,3 +70,17 @@ stripe listen --forward-to http://127.0.0.1:5000/item/stripe-webhook
 
 7. Access the application:
 - Open the browser at: http://localhost:5000
+
+## Running tests
+
+Running the following commands in the project's root under the virtual environment will allow you to run the project's unit tests:
+
+1. Run all tests
+```bash
+pytest
+```
+
+2. Run a specific test file
+```bash
+pytest tests/test_feature.py
+```

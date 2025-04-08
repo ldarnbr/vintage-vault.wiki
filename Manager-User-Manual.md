@@ -1,1 +1,13 @@
-TODO
+TODO: Write a comprehensive guide on how managers can use the platform. Include screenshots for every feature you write about. The manager has the following actions:
+ - Login/Register/Logout
+ - Update their profile
+ - View any auction item (no bidding allowed)
+ - View any authentication message log
+ - View their notifications (i.e. when new authentication request is created)
+ - View the dashboard where they can:
+  - See all users and filter by username and role
+  - Update a user's role
+  - Go to the expert availability page where they can view availability of all experts and filter experts there
+  - View pending authentication requests and manually assign if applicable (i.e. expert is available within 3 hours of auction end) or automatically assign individual requests or bulk auto-assign requests
+  - View the site statistics and revenue over time
+  - Configure the platform fees and maximum auction duration

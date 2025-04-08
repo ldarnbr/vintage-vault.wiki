@@ -1,5 +1,5 @@
 # Initial Database Design
-The below ERD represents our database as it was by the end of Sprint 1.
+The below ERD represents our database schema by the end of Sprint 1.
 
 ## Database Schema
 <img width="598" alt="image" src="https://github.com/user-attachments/assets/96881eda-36b4-4199-935f-1d8e71e96ccb" />

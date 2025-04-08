@@ -1,7 +1,3 @@
-
-
-
-
 # Security Documentation
 
 This document outlines the comprehensive security measures implemented in our application to protect user data and prevent common vulnerabilities.
@@ -18,16 +14,15 @@ This document outlines the comprehensive security measures implemented in our ap
 5. [Secure Communication](#5-secure-communication)
    1. [WebSocket Security](#51-websocket-security)
    2. [Secure Transaction Infrastructure](#52-secure-transaction-infrastructure)
-6. [Session Management](#6-session-management)
-7. [Error Handling](#7-error-handling)
-8. [Database Security](#8-database-security)
-9. [API Security](#9-api-security)
-   1. [Rate Limiting](#91-rate-limiting)
-10. [Password Security](#10-password-security)
-11. [Security Monitoring and Logging](#11-security-monitoring-and-logging)
-12. [Content Security Policy](#12-content-security-policy)
-13. [Cookie Management](#13-cookie-management)
-14. [Security Testing](#14-security-testing)
+6. [Error Handling](#6-error-handling)
+7. [Database Security](#7-database-security)
+8. [API Security](#8-api-security)
+   1. [Rate Limiting](#81-rate-limiting)
+9. [Password Security](#9-password-security)
+10. [Security Monitoring and Logging](#10-security-monitoring-and-logging)
+11. [Content Security Policy](#11-content-security-policy)
+12. [Cookie Management](#12-cookie-management)
+13. [Security Testing](#13-security-testing)
 
 ## 1. Authentication and Authorization
 
@@ -423,41 +418,7 @@ This implementation provides:
 6. Clear user feedback for payment states
 7. Audit trail for transaction tracking
 
-## 6. Session Management
-
-Secure session management prevents session hijacking and ensures user sessions are properly protected:
-
-```python
-# Session configuration with security best practices
-app.config['SESSION_COOKIE_SECURE'] = True  # HTTPS only
-app.config['SESSION_COOKIE_HTTPONLY'] = True  # Not accessible via JavaScript
-app.config['PERMANENT_SESSION_LIFETIME'] = timedelta(hours=1)  # Session timeout
-app.config['SESSION_COOKIE_SAMESITE'] = 'Lax'  # CSRF protection
-app.config['SESSION_USE_SIGNER'] = True  # Signed cookies
-
-@app.before_request
-def session_expiry_check():
-    """Check if session has expired and requires re-authentication"""
-    if 'user_id' in session and 'last_activity' in session:
-        # Force re-authentication after inactivity
-        if datetime.now() - datetime.fromisoformat(session['last_activity']) > timedelta(minutes=30):
-            session.clear()
-            flash('Your session has expired. Please log in again.', 'warning')
-            return redirect(url_for('auth.login', next=request.path))
-        # Update last activity timestamp
-        session['last_activity'] = datetime.now().isoformat()
-```
-
-This session management implementation provides:
-1. HTTPS-only cookies to prevent network interception
-2. HttpOnly flag to block JavaScript access to cookies
-3. Session expiration after 1 hour of total time
-4. Inactivity timeout after 30 minutes without activity
-5. Same-site cookie policy to prevent CSRF attacks
-6. Signed cookies to detect tampering attempts
-7. Secure redirection with preservation of intended destination
-
-## 7. Error Handling
+## 6. Error Handling
 
 Proper error handling prevents information leakage and ensures a good user experience:
 
@@ -529,7 +490,7 @@ This approach provides:
 6. Progressive enhancement when errors occur
 7. Separate handling for expected vs. unexpected errors
 
-## 8. Database Security
+## 7. Database Security
 
 The application uses parameterized queries and ORM techniques to prevent SQL injection:
 
@@ -586,9 +547,9 @@ This database security implementation provides:
 6. Separation of concerns with repository pattern
 7. Prevention of data leakage through errors
 
-## 9. API Security
+## 8. API Security
 
-### 9.1. Rate Limiting
+### 8.1. Rate Limiting
 
 The application implements API rate limiting to prevent abuse and ensure fair resource usage:
 
@@ -646,7 +607,7 @@ This rate limiting implementation provides:
 6. Function-specific rate limits based on risk profile
 7. Protection against brute force and DoS attacks
 
-## 10. Password Security
+## 9. Password Security
 
 The application implements strong password policies to protect user accounts:
 
@@ -717,7 +678,7 @@ This password security implementation provides:
 6. Separate functions for hashing and verification
 7. Industry-standard cryptographic practices
 
-## 11. Security Monitoring and Logging
+## 10. Security Monitoring and Logging
 
 The application implements comprehensive security audit logging:
 
@@ -762,7 +723,7 @@ This security monitoring implementation provides:
 6. JSON serialization for complex event details
 7. Timestamp recording for chronological analysis
 
-## 12. Content Security Policy
+## 11. Content Security Policy
 
 The application implements a Content Security Policy (CSP) to prevent XSS and other injection attacks:
 
@@ -818,7 +779,7 @@ This CSP implementation provides:
 7. Limitation of connection destinations
 8. Protection against MIME-type confusion
 
-## 13. Cookie Management
+## 12. Cookie Management
 
 The application implements comprehensive cookie management and transparency:
 
@@ -887,7 +848,7 @@ This cookie management implementation provides:
 6. Clear categorization of cookie types
 7. Simple opt-out mechanisms
 
-## 14. Security Testing
+## 13. Security Testing
 
 The application includes multiple layers of security testing to identify and address vulnerabilities:
 

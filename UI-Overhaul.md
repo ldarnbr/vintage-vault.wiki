@@ -1,0 +1,1 @@
+TODO: ADD COMPARISON SCREENSHOTS OF THE INITIAL BOOTSTRAP UI AND THE FINAL UI, sprint 2 release may be a good candidate for initial BS design

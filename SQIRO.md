@@ -1,0 +1,1 @@
+TODO: Include a SQIRO-esque research section on research we did on competitors like eBay, StockX, etc.

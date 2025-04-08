@@ -9,7 +9,7 @@
   * [Belbin Roles](./Belbin-Roles)
   * [Group Reflection](./Group-Reflection)
 
-### [[Systems Design]]
+### [[Research]]
   * [[SQIRO]]
   * [[Use Cases]]
   * [[Activity Diagrams]]

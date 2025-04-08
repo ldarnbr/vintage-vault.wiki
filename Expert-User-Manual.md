@@ -1,1 +1,13 @@
-TODO
+TODO: Write a comprehensive guide on how experts can use the platform. Include screenshots for every feature you write about. The expert has the following actions and any others you may find:
+ - Login/Register/Logout
+ - Update their profile
+ - View any auction item (no bidding allowed)
+ - View only authentication message logs to which they have been assigned either from the item page or their dashboard
+  - Send messages to auction creators including up to 5 images
+  - Authenticate, decline, or reassign authentications
+ - View their notifications (i.e. when a new authentication request is assigned to them or they receive an authentication message)
+ - Update their availability
+ - View the dashboard where they can:
+  - Update their areas of expertise from the item categories
+  - View any pending authentication requests
+  - View any completed authentication requests

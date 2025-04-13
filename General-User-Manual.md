@@ -18,13 +18,17 @@ TODO: Write a comprehensive guide on how general users can use the platform. Inc
 Welcome to our auction platform! This comprehensive guide will walk you through all the features available to users, helping you navigate the platform with ease whether you're buying, selling, or managing your account.
 
 ## Table of Contents
-1. [Account Management](#account-management)
+1. [Account Management](#1-account-management)
    - [Registration](#registration)
    - [Login](#login)
    - [Logout](#logout)
    - [Profile Updates](#profile-updates)
+2. [Dashboard Overview](#2-dashboard-overview)
+   - [Your Selling Items](#your-selling-items)
+   - [Your Bidding Activity](#your-bidding-activity)
+   - [Watched Items](#watched-items)
 
-## Account Management
+## 1. Account Management
 
 ### Registration
 
@@ -96,4 +100,32 @@ Keep your profile information up-to-date:
    - Click "Update Password" to confirm the changes.
 
 ![image](https://github.com/user-attachments/assets/cb841c8c-5657-4589-a63a-9bbd725d31cc)
+
+## 2. Dashboard Overview
+
+Your dashboard is for checking all your activities on the platform.
+
+1. After logging in, click "Dashboard" in the main navigation.
+2. Your dashboard displays a summary of your current activity such as "Selling", "Bidding" and "Watchlist".
+
+3a. Click the "Selling" tab to see all items you're selling.
+
+![image](https://github.com/user-attachments/assets/6a8e64d2-760e-4b7a-a27a-cc86d5e35cb0)
+
+3b. Click the "Bidding" tab to see all items you're bidding on.
+    - Click "Live Auctions" to see all items you bid
+
+![image](https://github.com/user-attachments/assets/90bea449-d66b-445f-b2ba-51b56c88c2d3)
+
+    - Click "Won Auctions" to see all items you won
+
+![image](https://github.com/user-attachments/assets/3f29b875-3a9e-4cb5-89c8-ec10c2e392d3)
+
+    - Click "Paid Auctions" to see all items you paid
+
+![image](https://github.com/user-attachments/assets/166907fb-bfbc-45b6-b2e8-d444cf746a07)
+
+3c. Click the "Watchlist" tab to see all items you're watching.
+
+![image](https://github.com/user-attachments/assets/7b1ea312-6869-4790-85ba-23fd5a76803c)
 

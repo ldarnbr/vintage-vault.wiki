@@ -27,6 +27,26 @@ Welcome to our auction platform! This comprehensive guide will walk you through 
    - [Your Selling Items](#your-selling-items)
    - [Your Bidding Activity](#your-bidding-activity)
    - [Watched Items](#watched-items)
+3. [Creating an Auction](#creating-an-auction)
+   - [Basic Information](#basic-information)
+   - [Item Details](#item-details)
+   - [Auction Settings](#auction-settings)
+   - [Authentication Options](#authentication-options)
+4. [Browsing & Bidding](#browsing--bidding)
+   - [Item View](#item-view)
+   - [Placing Bids](#placing-bids)
+   - [Watching Items](#watching-items)
+5. [Authentication Process](#authentication-process)
+   - [Requesting Authentication](#requesting-authentication)
+   - [Messaging Authenticators](#messaging-authenticators)
+   - [Viewing Authentication Logs](#viewing-authentication-logs)
+6. [Notifications](#notifications)
+   - [Types of Notifications](#types-of-notifications)
+   - [Managing Notifications](#managing-notifications)
+7. [Footer Resources](#footer-resources)
+   - [Useful Links](#useful-links)
+   - [Newsletter Subscription](#newsletter-subscription)
+   - [Contact Information](#contact-information)
 
 ## 1. Account Management
 
@@ -106,26 +126,105 @@ Keep your profile information up-to-date:
 Your dashboard is for checking all your activities on the platform.
 
 1. After logging in, click "Dashboard" in the main navigation.
-2. Your dashboard displays a summary of your current activity such as "Selling", "Bidding" and "Watchlist".
-
-3a. Click the "Selling" tab to see all items you're selling.
+2. Your dashboard displays a summary of your current activity, such as "Selling", "Bidding", and "Watchlist".
+   - Items you're selling
+   - Items you're bidding on
+   - Items you're watching
 
 ![image](https://github.com/user-attachments/assets/6a8e64d2-760e-4b7a-a27a-cc86d5e35cb0)
 
-3b. Click the "Bidding" tab to see all items you're bidding on.
-    - Click "Live Auctions" to see all items you bid
+### Your Selling Items
 
-![image](https://github.com/user-attachments/assets/90bea449-d66b-445f-b2ba-51b56c88c2d3)
+Monitor and manage all items you've listed for auction.
 
-    - Click "Won Auctions" to see all items you won
+1. On your dashboard, click the "Selling" tab.
+2. View a list of all your current auctions with key information:
+   - Item name
+   - Authentication status (if applicable)
+   - Current Price
+   - Number of bids
+   - Time remaining
+   - Number of watchers
+4. Click on any item to go to its full listing page.
 
-![image](https://github.com/user-attachments/assets/3f29b875-3a9e-4cb5-89c8-ec10c2e392d3)
+![image](https://github.com/user-attachments/assets/6a8e64d2-760e-4b7a-a27a-cc86d5e35cb0)
 
-    - Click "Paid Auctions" to see all items you paid
+### Your Bidding Activity
 
-![image](https://github.com/user-attachments/assets/166907fb-bfbc-45b6-b2e8-d444cf746a07)
+Track items you're interested in purchasing.
 
-3c. Click the "Watchlist" tab to see all items you're watching.
+1. On your dashboard, click the "Bidding" tab.
+2. View three categories of items:
+   - **Live Auctions**: Items you're currently bidding on
+   - **Won Auctions**: Items you've successfully won but haven't paid for yet
+   - **Paid Auctions**: Items you've won and paid for
+3. For live auctions, you can see:
+   - Item name
+   - Number of watchers
+   - Current highest bid
+   - Your current bid
+   - Your status (Winning or losing)
+   - Time remaining
+4. Click any item to go directly to its page.
 
-![image](https://github.com/user-attachments/assets/7b1ea312-6869-4790-85ba-23fd5a76803c)
+![image](https://github.com/user-attachments/assets/31eb119f-30fa-4e10-8e9a-2b6a4cf3d30e)
+
+### Watched Items
+
+Keep track of items you're interested in without bidding.
+
+1. On your dashboard, click the "Watching" tab.
+2. View all items you've marked to watch.
+3. Each item shows:
+   - Item name
+   - Your status (Winning or losing)
+   - Current highest bid
+   - Time remaining
+   - Number of watchers
+   - Unwatch button
+4. Remove items from your watch list using the "Unwatch" button.
+5. Click on any item to view its full listing.
+
+![image](https://github.com/user-attachments/assets/a711ec9e-af29-4063-9ed1-a7e17c40b62f)
+
+## Creating an Auction
+
+List your items for sale through the auction creation process.
+
+1. From any page (you need to log in first), click the "Create Auction" button in the main navigation.
+2. You'll be guided through a multi-step process to create your auction.
+
+![image](https://github.com/user-attachments/assets/2c211502-4132-4596-8cec-7e870c25d426)
+
+### Basic Information
+
+Fill in the details of your auction.
+
+1. Enter your auction title (minimum 10 characters).
+2. Select a category from the predefined list:
+   - Electronics
+   - Collectibles
+   - Fashion
+   - Home & Garden
+   - Sports & Leisure
+   - Art & Antiques
+   - Vehicles
+   - Other
+3. Write a detailed description (minimum 50 characters, maximum 2000 characters).
+   - Be honest about the item's condition
+   - Include dimensions, materials, brand, etc.
+   - Mention any flaws or imperfections
+4. Set the auction end date and time:
+   - Minimum duration: 1 hour from creation
+   - Maximum duration: 10 days from creation
+5. Set your minimum starting price (must be at least £0.01).
+6. Upload up to 5 images of your item:
+   - Click "Choose Files" to browse your images
+   - Maximum file size: 5MB per image
+   - Supported formats: JPG, PNG, GIF
+   - The first image will be your listing thumbnail
+7. Click "Authenticate item" tick box to authenticate your item
+8. Click "Create Auction" to create your item to sell
+
+![image](https://github.com/user-attachments/assets/3b08dd30-5d55-4268-9b15-5dadd4c231a3)
 

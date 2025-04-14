@@ -92,11 +92,14 @@ This document outlines the UI/UX, spelling, accessibility, and responsive design
 
 ## Tester Assignments
 
-| Tester | Device | Browser | Screen Size |
-|--------|--------|---------|-------------|
-| Tester 1 | Windows Desktop | MS Edge | 15" - 1980x1080 |
-| Tester 2 | iPad Air | Safari | 10.9" - 2360x1640 |
-| Tester 3 | iPhone 13 Pro | Safari | 6.1" - 1170x2532 |
+| Tester   | Device           | Browser       | Screen Size        |
+|----------|------------------|---------------|---------------------|
+| Tester 1 | Windows Desktop  | MS Edge       | 15" – 1920x1080     |
+| Tester 2 | iPad Air         | Safari        | 10.9" – 2360x1640   |
+| Tester 3 | iPhone 13 Pro    | Safari        | 6.1" – 1170x2532    |
+| Tester 4 | iPad 10th Gen    | Safari        | 10.9" – 2360x1640   |
+| Tester 5 | iPad Pro M1 2022 | Google Chrome | 12.9" – 2732x2048   |
+
 
 ## Testing Tables
 
@@ -193,7 +196,7 @@ Privacy Policy | Pass | Pass | Pass | Pass | None
 Notification | Pass | Pass | Pass | Pass | None
 404 | Pass | Pass | Pass | Pass | None
 
-### Tester 4: iPad Pro M1 2022 (Google Chrome)</h3>
+### Tester 5: iPad Pro M1 2022 (Google Chrome)</h3>
 
 Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found
 -- | -- | -- | -- | -- | --

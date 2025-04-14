@@ -1,3 +1,5 @@
+# General User Guide
+
 Welcome to our auction platform! This comprehensive guide will walk you through all the features available to users, helping you easily navigate the platform, whether you're buying, selling, or managing your account.
 
 ## Table of Contents

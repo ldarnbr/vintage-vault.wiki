@@ -57,7 +57,7 @@ To start using our auction platform, you'll need to create an account.
    - Username
    - Password (must be at least 8 characters with a mix of letters, numbers, and special characters)
    - Confirm password
-3. Click "Register" to complete your registration.
+3. Click the "Register" to complete your registration.
 
 ![image](https://github.com/user-attachments/assets/caf98e2d-c3b8-44ee-af52-f64af7c44899)
 
@@ -67,7 +67,7 @@ Once registered, you can log in to access your account.
 
 1. Click the "Login" button in the top-right corner of the homepage.
 2. Enter your registered email address and password.
-3. Click "Log In" to access your account.
+3. Click the "Log In" to access your account.
 
 or
 
@@ -81,7 +81,7 @@ or
 To log out of your account:
 
 1. Click on your profile name icon in the top-right corner.
-2. Select "Logout" from the dropdown menu.
+2. Select the "Logout" from the dropdown menu.
 3. You will be redirected to the homepage, fully logged out of your account.
 
 ![image](https://github.com/user-attachments/assets/f149339e-96fc-4237-b7ec-0d6e5a88f39e)
@@ -91,7 +91,7 @@ To log out of your account:
 Keep your profile information up-to-date:
 
 1. Click on your profile icon in the top-right corner.
-2. Select "Update Profile" from the dropdown menu.
+2. Select the "Update Profile" from the dropdown menu.
 3. On your profile page, you can update your username, email, and passwords.
 
 ![image](https://github.com/user-attachments/assets/e38be7d8-0b91-4122-862f-67e119c64319)
@@ -99,14 +99,14 @@ Keep your profile information up-to-date:
 4a. Click the "Username" tab to update your username.
    - Enter your new username
    - Enter your current password
-   - Click "Update Username" to confirm the changes
+   - Click the "Update Username" to confirm the changes
 
 ![image](https://github.com/user-attachments/assets/52a244ab-356b-4042-b3d1-73522ee07d4f)
 
 4b. Click the "Email" to update your email address.
    - Enter your new email address
    - Enter your current password
-   - Click "Update Email" to confirm the changes
+   - Click the "Update Email" to confirm the changes
 
 ![image](https://github.com/user-attachments/assets/31fd0594-e5e4-4df7-a098-e83e26df3844)
 
@@ -225,8 +225,8 @@ Fill in the details of your auction.
    - Maximum file size: 5MB per image
    - Supported formats: JPG, PNG, GIF
    - The first image will be your listing thumbnail
-7. Click "Authenticate item" tick box to authenticate your item
-8. Click "Create Auction" to create your item to sell
+7. Click the "Authenticate item" tick box to authenticate your item
+8. Click the "Create Auction" to create your item to sell
 
 ![image](https://github.com/user-attachments/assets/3b08dd30-5d55-4268-9b15-5dadd4c231a3)
 
@@ -241,27 +241,30 @@ View detailed information about auctions.
 1. Browse listings from the homepage or category pages.
 2. Click on any listing to open its detailed view.
 3. On the item page, you'll see:
+   - Item name
    - All item images (click to enlarge)
    - Full description
    - Current bid and bid history
    - Time remaining
    - Seller information
    - Authentication status (if applicable)
-   - Shipping information
-4. Use the "Watch Item" button to add it to your watched items.
+4. Click the "Add to Watchlist" button to add it to your watched items.
 
-![Item View Page](https://api.placeholder.com/400/320)
+![image](https://github.com/user-attachments/assets/eb1fe9b6-3b29-4686-aee6-d44151d2fa24)
 
 ### Placing Bids
 
 Bid on items you'd like to purchase.
 
-1. On the item page, enter your maximum bid in the bid field.
+1. On the item page, click the "New Bid" to enter your bidding.
    - The system will automatically bid incrementally on your behalf up to your maximum.
    - You'll be notified if you're outbid.
-2. Review the bid amount and click "Place Bid".
-3. Confirm your bid in the popup window.
-4. After confirmation, you'll see:
+2. Review the bid amount and click the "Submit Bid" button.
+
+![image](https://github.com/user-attachments/assets/8df2296e-e298-4b62-9a79-6ceac682c99c)
+
+3. After submitting, you'll see:
+   - Bidding message banner
    - Your bid status
    - Current highest bid
    - Whether you're the highest bidder
@@ -269,13 +272,16 @@ Bid on items you'd like to purchase.
 
 **Note**: You cannot bid on your own items.
 
-![Placing a Bid](https://api.placeholder.com/400/320)
+![image](https://github.com/user-attachments/assets/2f205753-ce37-4624-a5dc-a4d13920b591)
 
 ### Watching Items
 
 Keep track of items without bidding.
 
-1. On any item page, click the "Watch" button.
+1. On any item page, click the "Add to Watchlist" button.
+
+![image](https://github.com/user-attachments/assets/14b201a9-2db5-4a2c-b9a0-8eb655b65982)
+
 2. The item will be added to your watched items list in your dashboard.
 3. You'll receive notifications about:
    - Price changes
@@ -283,7 +289,7 @@ Keep track of items without bidding.
    - When the auction ends
 4. To stop watching, click the "Unwatch" button on the item page or in your dashboard.
 
-![Watch Item Button](https://api.placeholder.com/400/320)
+![image](https://github.com/user-attachments/assets/161d3232-6517-491c-be70-4c7011cfe15b)
 
 ## 5. Authentication Process
 
@@ -318,8 +324,15 @@ Communicate directly with authenticators about your item.
 
 Monitor the progress of your authentication requests.
 
-1. Go to your dashboard and select the "Authentication" tab.
-2. Click on "View Logs" for any item.
+1. Go to your dashboard and select the "Selling" tab
+2. Click any item's authentication tab (Pending, Authenticate) to view its authentication request logs.
+
+![image](https://github.com/user-attachments/assets/928895da-0e59-4195-85c6-8d768c788021)
+
+2a. You can also go to your auction's page.
+
+![image](https://github.com/user-attachments/assets/5021fc4e-1565-4def-94aa-3af876208cdd)
+
 3. The logs display:
    - Date and time of all authentication activities
    - Messages between you and the authenticator
@@ -327,7 +340,7 @@ Monitor the progress of your authentication requests.
    - Final authentication decision
 4. **Remember**: Any authentication not completed by the auction end will be automatically cancelled.
 
-![Authentication Logs](https://api.placeholder.com/400/320)
+![image](https://github.com/user-attachments/assets/b158c2f1-2470-43d3-91f3-8247b9d80f9b)
 
 ## 6. Notifications
 
@@ -337,30 +350,37 @@ Stay informed about all activity related to your account.
 
 The platform notifies you about various events:
 
-1. **Bidding Notifications**:
+1. **Welcome Message**:
+   - Only display for new users
+
+![image](https://github.com/user-attachments/assets/25cc84c9-17a6-40a7-84b4-fbe5351fdc97)
+
+2. **Bidding Notifications**:
    - When you've been outbid
-   - When an auction you're bidding on is ending soon
    - When you win an auction
    - When you lose an auction
 
-2. **Selling Notifications**:
-   - When someone bids on your item
-   - When your auction is ending soon
+3. **Selling Notifications**:
+   - Current price of your auction item after it ends
+   - When no one bids on your item after the auction ends
    - When your auction ends
    - When a buyer pays for your item
 
-3. **Authentication Notifications**:
-   - When an authenticator is assigned
+4. **Authentication Notifications**:
    - When you receive a message from an authenticator
    - When authentication is completed
-   - When authentication is cancelled
+   - When authentication is rejected
 
-4. **Account Notifications**:
-   - Security alerts
-   - Payment confirmations
-   - System announcements
+5. **Payment Notifications**:
+   - When your payment is successful
+   - The amount you have paid
 
-![Notification Types](https://api.placeholder.com/400/320)
+![image](https://github.com/user-attachments/assets/4fc746e9-feb3-4581-812b-bc306423a2b9)
+
+6. **Clear All Button**:
+   - Clear all notification messages
+
+![image](https://github.com/user-attachments/assets/d10bfbc9-33c6-4fae-9218-8dda23bdb996)
 
 ## 7. Footer Resources
 
@@ -383,10 +403,7 @@ Learn about our company and mission.
    - Our company history
    - Mission and values
    - Leadership team
-   - Authentication experts
-   - Industry partnerships
-   - Press releases and media coverage
-   - Career opportunities
+   - Why choose us
 
 ![image](https://github.com/user-attachments/assets/a13314a9-cf54-436f-8cef-e96431c96eb8)
 
@@ -404,6 +421,7 @@ Review the legal agreement governing platform usage.
    - Prohibited activities
    - Dispute resolution procedures
    - Termination policies
+   - Shipping and returns
 
 ![image](https://github.com/user-attachments/assets/edf466f2-a51e-427b-88d5-d3088f4b491f)
 
@@ -433,8 +451,6 @@ Our Frequently Asked Questions section answers common queries about using the pl
    - How bidding works
    - Seller and buyer fees
    - Authentication process
-   - Payment and shipping options
-   - Dispute resolution
 
 ![image](https://github.com/user-attachments/assets/7920ab43-fa1b-4512-943b-f42f2ea404bc)
 
@@ -469,6 +485,10 @@ Stay updated with platform news and featured listings.
    - Market trends
 
 ![image](https://github.com/user-attachments/assets/e6435bbc-58fe-4066-9295-1d67588c02f1)
+
+## Cookie Consent
+
+![image](https://github.com/user-attachments/assets/3cb1617d-9760-41f5-9188-b81044eb6437)
 
 ---
 

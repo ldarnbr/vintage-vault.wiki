@@ -193,7 +193,7 @@ Privacy Policy | Pass | Pass | Pass | Pass | None
 Notification | Pass | Pass | Pass | Pass | None
 404 | Pass | Pass | Pass | Pass | None
 
-### Tester 4: iPad Pro M1 2022 (Safari)</h3>
+### Tester 4: iPad Pro M1 2022 (Google Chrome)</h3>
 
 Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found
 -- | -- | -- | -- | -- | --

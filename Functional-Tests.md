@@ -323,21 +323,16 @@ Test changing back roles | 1. Login as an expert (e.g. diana@example.com)<br>2. 
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
 |--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
-|        |             |                  |           |        |        |              |             |
+Test access statistics | 1. Login as a manager (e.g. diana@example.com)<br>2. Count the number of live auctions on the homepage<br>3. Change the homepage filter to "Ended Auctions" and sum up the total price for all complete auctions with at least 1 bid<br>4. Click on the dashboard and select the "Statistics" tab<br>5. Check the number of "Active Auctions" matches the number of live auctions<br>6. Check that the "Projected Revenue" matches the calculated revenue<br>7. Check that the number of ended auctions in the "Paid Auctions" pane matches what was seen on the homepage | The system should calculate revenue properly and display the correct number of active auctions. It should also display total users, number of paid auctions out of completed auctions, paid revenue, and commission income as well as average commission percentage. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update statistics | 1. Login as a manager (e.g. diana@example.com)<br>2. Navigate to the "Statistics" tab in the dashboard<br>3. Take note of the current statistics values<br>4. Log out<br>5. Log in as a general user with at least 1 unpaid auction (e.g. alice@example.com)<br>6. Pay for an authenticated auction in the dashboard<br>7. Log out<br>8. Log back in as a manager and return to the statistics page<br>9. Check that the "Paid Auctions", "Paid Revenue", and "Commission Income" panes have updated appropriately<br>10. Repeat steps 4-9 for an unathenticated auction, ensuring that the commission income % changes as expected when paying for authenticated and unauthenticated items | The system should update the management statistics upon auction payment following a page refresh. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 
 ## ID27: Manager: plot weekly income graphically
 **Description**: This requirement enables visual representation of auction site income through graphical reports.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
 |--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
-|        |             |                  |           |        |        |              |             |
-
-## ID28: All users can update their information
-**Description**: This requirement allows all system users to modify their account information.
-
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
-|        |             |                  |           |        |        |              |             |
+Test access graphs | 1. Login as a manager (e.g. diana@example.com)<br>2. Click on the dashboard and select the "Statistics" tab<br>3. Check that a graph is visible on the bottom of the page<br>4. Try clicking each of the 3 checkboxes for "Time Period" in turn<br>5. Change the "Revenue Type" to "Paid"<br>6. Ensure that the graphical values match up with the statistics panes above | The system should display the revenue on a graph. There should be toggles for time period allowing filtering between the current week, current month, or last 6 months. The manager should be able to select between projected revenue and paid revenue which distinguishes between all revenue from completed auctions versus revenue from only auctions that have been paid for. The graph should match the statistics panels. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update statistics | 1. Login as a manager (e.g. diana@example.com)<br>2. Navigate to the "Statistics" tab in the dashboard<br>3. Take note of the current statistics graph<br>4. Log out<br>5. Log in as a general user with at least 1 unpaid auction (e.g. alice@example.com)<br>6. Pay for an authenticated auction in the dashboard<br>7. Log out<br>8. Log back in as a manager and return to the statistics page<br>9. Check that the graph values have updated appropriately<br>10. Ensure the graphical values match up with the statistics panes above | The system should update the statistics graphs upon auction payment following a page refresh. The graph should match the statistics panels.  | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 
 ## ID29: Support usage by multiple clients simultaneously
 **Description**: This requirement ensures the system can handle concurrent users.

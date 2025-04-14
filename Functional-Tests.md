@@ -14,7 +14,7 @@ Each functional requirement has its own testing table with the following columns
 - **Test Date**: When the test was performed
 - **Tester**: Name of person who conducted the test
 - **Status**: Current status of the test (see status values below)
-- **Retest Notes**: Documentation of fixes and observations from retesting
+- **Retest Status**: Documentation of fixes and observations from retesting
 - **Retest Date**: When retesting was performed after a fix
 
 ### Status Values
@@ -38,7 +38,7 @@ Use the following values in the Status column:
 
 2. **Retesting**:
    - After we fix reported issues (as reported through a meeting or Whatsapp), retest the functionality
-   - Update the **Retest Notes** with the new status
+   - Update the **Retest Status** with the new status
    - Record the **Retest Date**
 
 ## Test Case Development Guidelines
@@ -109,8 +109,8 @@ Use the following values in the Status column:
 ## ID1: Support user accounts and user login
 **Description**: This requirement covers the functionality for users to create accounts, log in to the system, and manage their authentication state.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 Test user registration with valid data | 1. Navigate to registration page<br>2. Enter valid username, email, password, and confirm password<br>3. Click "Register" button | The system should create a new user account and redirect to homepage. A registration email should be sent to the registered email address and a welcome notification should be available to the user. | 28/03/25 | Jamil | **PASSED** | N/A | N/A  
 Test Google login without registering | 1. Navigate to login page<br>2. Attempt to login with Google with an unregistered email address<br> | The system should redirect the user to the register page with the email address pre-filled and present the message: "You must register before using Google login". | 28/03/25 | Jamil | **PASSED** | N/A | N/A
 Test user registration with existing username | 1. Navigate to registration page<br>2. Enter a username that is already registered in the system<br>3. Fill out other fields correctly<br>4. Click "Register" button | The system should display an error message: "Username already taken" and prevent registration. | 28/03/25 | Jamil | **PASSED** | N/A | N/A |  
@@ -132,8 +132,8 @@ Test logged out access | 1. Log out of the system<br>2. Visit a live auction pag
 ## ID2: Option to store customer's card details for quicker purchase process
 **Description**: This requirement enables users to securely save their payment information for future transactions, streamlining the checkout process.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 Test not saving card details | 1. Login as a regular user with at least 2 unpaid auctions<br>2. Navigate to the dashboard and select an unpaid auction<br>3. Pay for the auction using the ["Card" payment method](https://docs.stripe.com/testing?locale=en-GB) without selecting "Save my payment information for future purchases"<br>4. Attempt to pay for another item as the same user | The system should not save card details and display the same card menu as the initial payment. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
 Test saving card details | 1. Login as a regular user with at least 2 unpaid auctions<br>2. Navigate to the dashboard and select an unpaid auction<br>3. Pay for the auction using the ["Card" payment method](https://docs.stripe.com/testing?locale=en-GB) and select "Save my payment information for future purchases"<br>4. Attempt to pay for another item as the same user using the saved card | The system should save the card details, allowing you to use the same card to pay for the second auction. | 28/03/25 | Jamil | **PASSED** | N/A | N/A
 Test overwriting saved card | 1. Login as a user with a saved card and at least 2 unpaid auctions<br>2. Navigate to the dashboard and select an unpaid auction<br>3. Pay for the auction using the ["Card" payment method](https://docs.stripe.com/testing?locale=en-GB), do not use the saved card, enter a different card number, and select "Save my payment information for future purchases"<br>4. Attempt to pay for another item using the newly saved card | The system should save the new card details, allowing you to use the new card to pay for the second auction instead of the initially saved card. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
@@ -142,8 +142,8 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 ## ID4: Upload item to be auctioned – allowing different duration options (maximum 5 days) and minimum price
 **Description**: This requirement allows users to create new auction listings with configurable durations and reserve prices, enforcing business rules about auction timing and pricing.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 | Test for future start time | Create an auction with a start time in the past | The app should reject the auction with a validation error "Auction start time must be in the future." |           |        |        |              |             |
 | Test for scheduled auctions | Create an auction that is scheduled to start in more than 5 days | The app should reject the auction with a validation error "Auctions can only be scheduled up to 5 days in advance." |           |        |        |              |             |
 | Test auction minimum duration | Create an auction with a duration of less than 1 hour | The app should reject the auction with a validation error "Auctions must last for at least 1 hour." |           |        |        |              |             |
@@ -154,113 +154,113 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 ## ID5: View the current items being auctioned and the time left
 **Description**: This requirement allows users to browse active auctions and view remaining time for each auction item.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID6: User can search for specific types of items
 **Description**: This requirement enables users to search and filter auction items by various criteria such as category, name, or other attributes.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID7: Handle card payment for successful bids (simulated)
 **Description**: This requirement covers the payment processing functionality for winning bidders, simulating card transactions securely.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID8: Send confirmation via email if the user won the item
 **Description**: This requirement ensures that winning bidders receive automated email notifications confirming their successful purchase.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID9: Store winning bid confirmation and display on demand
 **Description**: This requirement allows the system to maintain records of successful bids and provides users with access to their auction win history.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID10: Notify user if they have been outbid, if they won, or if the auction ended
 **Description**: This requirement covers the notification system for auction participants, alerting them of relevant status changes in auctions they're participating in.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID11: Automatically update the countdown timer of the auction item in real time
 **Description**: This requirement ensures that auction time remaining displays are dynamically updated without requiring page refreshes.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID12: Be able to watch an auction and easily locate the auction later
 **Description**: This requirement allows users to bookmark or follow specific auctions of interest for quick access and monitoring.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID13: User can submit an 'Authenticate item request' before auctioning it
 **Description**: This requirement enables sellers to request professional authentication of their items before listing them for auction.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID14: Manager can allocate an item to an expert (based on their expertise and the category)
 **Description**: This requirement allows managers to assign authentication requests to appropriate subject matter experts based on item categories.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID15: Manager can search the list of experts and filter them based on category/items/expertise of the item
 **Description**: This requirement provides managers with tools to find appropriate experts using various search and filter criteria.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID16: Optional: use an AI algorithm to choose the best suitable expert using the information provided
 **Description**: This requirement implements an intelligent system to automatically match authentication requests with the most qualified available experts.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID17: Expert is notified of an item to be reviewed
 **Description**: This requirement ensures that experts receive timely notifications when items are assigned to them for authentication.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID18: Expert can open a dialogue with the user to request further information/images/proof
 **Description**: This requirement enables direct communication between authentication experts and item owners to gather additional documentation.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID19: Expert can approve or decline the items authenticity
 **Description**: This requirement allows experts to provide definitive authentication decisions on items and record their findings.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID20: Set a priority system: 1 - general user, 2 - expert, 3 - manager
 **Description**: This requirement establishes a role-based permission hierarchy to control system access and functionality.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 Test role assignment for new user | 1. Register a new user account<br>2. Check user role in dashboard<br>3. Attempt to create an auction | The system should automatically assign "general user" (priority 1) to newly registered accounts, verified by being able to create auctions and seeing the user dashboard. | 29/03/25 | Jamil | **PASSED** | N/A | N/A 
 Test general user permissions | 1. Login as a general user (e.g. alice@example.com)<br>2. Attempt to access expert availability settings (/expert/availability)<br>3. Attempt to access the manager expert schedule (/manager/expert-availability)<br>4. Attempt to create an auction (/create)<br>5. Check the dashboard<br>6. Attempt to bid on an auction | The system should deny access to expert and manager functions, redirecting to the homepage and displaying a message: "You are not authorised to access this page". The auction creation page should be unrestricted and the dashboard should be the general user dashboard with title "Dashboard". You should be able to bid on any auctions that are not your own. | 29/03/25 | Jamil | **PASSED** | N/A | N/A 
 Test expert permissions | 1. Login as an expert (e.g. charlie@example.com)<br>2. Attempt to access expert availability settings (/expert/availability)<br>3. Attempt to access the manager expert schedule (/manager/expert-availability)<br>4. Attempt to create an auction (/create) <br>5. Check the dashboard<br>6. Attempt to bid on an auction | The system should deny access to general user and manager functions, redirecting to the homepage and displaying a message: "You are not authorised to access this page" or "Only general users can create auctions". The expert scheduling page should be unrestricted and the dashboard should be the expert dashboard with title "Expert Dashboard". There should be no links to creating an auction throughout the site and no option to bid on auctions in this view. | 29/03/25 | Jamil | **PASSED** | N/A | N/A 
@@ -271,29 +271,29 @@ Test expert view of authentication messages | 1. Login as an expert (e.g. charli
 ## ID21: Expert: have a minimal version of the manager interface
 **Description**: This requirement provides experts with a limited subset of management functionality needed for their specific responsibilities.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID22: Expert can choose time periods when they are available/unavailable
 **Description**: This requirement allows authentication experts to set their availability schedule in the system.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID23: Manager can view a list of currently available experts
 **Description**: This requirement enables managers to identify which experts are currently available for authentication requests.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 |        |             |                  |           |        |        |              |             |
 
 ## ID24: Manager can configure the percentage costs for posting the items
 **Description**: This requirement allows managers to set and adjust fee structures for auction listings.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 Test access fee configuration | 1. Login as a manager (e.g. diana@example.com)<br>2. Navigate to the admin dashboard<br>3. Click the "Configuration" tab (named "Config" on mobile) | The system should display the fee configuration section with current percentage values. Default values are 1.0% for "Base Platform Fee", 5.0% for "Authenticated Item Fee", and 5 days for "Maximum Auction Duration" - reset on database restart. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test updating base fee | 1. Login as a general user with at least one unpaid unathenticated auction<br>2. Complete payment for the auction and log out<br>3. Login as a manager (e.g. diana@example.com) and visit the dashboard<br>4. Visit the "Statistics" tab and make note of the "Paid Revenue", "Comission Income" and related commission percentage<br>5. Change the "Base Platform Fee" to a valid value like 12.34% in the "Configuration" tab<br>6. Click "Update"<br>7. Click on the "Statistics" tab and note down the values now<br>8. Log out<br>9. Login as a general user<br>10. Visit the auction creation page and attempt to create an auction | The system should update the base fee to 12.34% immediately in the manager dashboard view. All statistics should be indentical to what they were prior to the update since the fee change is not retroactive. In the user view, the new fee should be displayed in red above the create auction button. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test updating authenticated fee | 1. Login as a general user with at least one unpaid athenticated auction<br>2. Complete payment for the auction and log out<br>3. Login as a manager (e.g. diana@example.com) and visit the dashboard<br>4. Visit the "Statistics" tab and make note of the "Paid Revenue", "Comission Income" and related commission percentage<br>5. Change the "Authenticated Item Fee" to a valid value like 23.45%<br>6. Click "Update"<br>7. Click on the "Statistics" tab and note down the values now<br>8. Log out<br>9. Login as a general user<br>10. Visit the auction creation page and attempt to create an auction with the "Authenticate Item" checkbox ticked | The system should update the authenticated item fee to 23.45% immediately in the manager dashboard view. All statistics should be indentical to what they were prior to the update since the fee change is not retroactive. In the user view, the new fee should be displayed to the user in a confirmation box before allowing auction creation. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
@@ -305,8 +305,8 @@ Test invalid durations | 1. Login as a manager (e.g. diana@example.com) and visi
 ## ID25: Manager has access to change priority setting of users
 **Description**: This requirement enables managers to modify user roles and permission levels within the system.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 Test access user management | 1. Login as a manager (e.g. diana@example.com)<br>2. Navigate to the "Users" tab in the dashboard<br>3. Attempt to search for a username<br>4. Attempt to search for an email<br>5. Filter to only show users, then experts, then all roles<br>6. Apply a role filter and search simultaneously (i.e. search for "s" when "Users" is the dropdown selection) | The system should display a list of all users on page load. Searching should change the displayed users based on either username or email. The filter dropdown near the search bar should restrict the page to only display users of a particular role and this should reset once "All Roles" is selected. Searching and filtering should be possible simultaneously. No managers (including the current user) should be displayed on this page. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test changing priority (general user to expert) | 1. Apply the users filter near the search bar<br>2. Select any general user from the list whose account you have access to (e.g. alice@example.com)<br>3. Change "User" to "Expert" in the dropdown<br>4. Click "Update"<br>5. Change the filter by selecting "Experts" from the dropdown<br>6. Remove the filter by selecting "All Users"<br>7. Refresh the page | The system should change the user role to expert and move them from the filtered "Users" view to the filtered "Experts" view. This change should persist after refreshing the page. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test changing priority (general user to manager) | 1. Apply the users filter near the search bar<br>2. Select any general user from the list whose account you have access to (e.g. robert@example.com)<br>3. Change "User" to "Manager" in the dropdown<br>4. Click "Update"<br>5. Click "Cancel" on the confirmation<br>6. Repeat steps 2-4, but click "OK" on the popup this time<br>7. Change to the "Experts" filter <br>8. Refresh the page | Upon clicking "Cancel" on the confirmation, the system should take no action. Upon clicking "OK", the system should change the user role to manager and remove them from any view. This change should persist after refreshing the page. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
@@ -321,22 +321,47 @@ Test changing back roles | 1. Login as an expert (e.g. diana@example.com)<br>2. 
 ## ID26: Manager: View weekly costs for auction site
 **Description**: This requirement provides managers with reports on the income of the auction platform.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 Test access statistics | 1. Login as a manager (e.g. diana@example.com)<br>2. Count the number of live auctions on the homepage<br>3. Change the homepage filter to "Ended Auctions" and sum up the total price for all complete auctions with at least 1 bid<br>4. Click on the dashboard and select the "Statistics" tab<br>5. Check the number of "Active Auctions" matches the number of live auctions<br>6. Check that the "Projected Revenue" matches the calculated revenue<br>7. Check that the number of ended auctions in the "Paid Auctions" pane matches what was seen on the homepage | The system should calculate revenue properly and display the correct number of active auctions. It should also display total users, number of paid auctions out of completed auctions, paid revenue, and commission income as well as average commission percentage. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test update statistics | 1. Login as a manager (e.g. diana@example.com)<br>2. Navigate to the "Statistics" tab in the dashboard<br>3. Take note of the current statistics values<br>4. Log out<br>5. Log in as a general user with at least 1 unpaid auction (e.g. alice@example.com)<br>6. Pay for an authenticated auction in the dashboard<br>7. Log out<br>8. Log back in as a manager and return to the statistics page<br>9. Check that the "Paid Auctions", "Paid Revenue", and "Commission Income" panes have updated appropriately<br>10. Repeat steps 4-9 for an unathenticated auction, ensuring that the commission income % changes as expected when paying for authenticated and unauthenticated items | The system should update the management statistics upon auction payment following a page refresh. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 
 ## ID27: Manager: plot weekly income graphically
 **Description**: This requirement enables visual representation of auction site income through graphical reports.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 Test access graphs | 1. Login as a manager (e.g. diana@example.com)<br>2. Click on the dashboard and select the "Statistics" tab<br>3. Check that a graph is visible on the bottom of the page<br>4. Try clicking each of the 3 checkboxes for "Time Period" in turn<br>5. Change the "Revenue Type" to "Paid"<br>6. Ensure that the graphical values match up with the statistics panes above | The system should display the revenue on a graph. There should be toggles for time period allowing filtering between the current week, current month, or last 6 months. The manager should be able to select between projected revenue and paid revenue which distinguishes between all revenue from completed auctions versus revenue from only auctions that have been paid for. The graph should match the statistics panels. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test update statistics | 1. Login as a manager (e.g. diana@example.com)<br>2. Navigate to the "Statistics" tab in the dashboard<br>3. Take note of the current statistics graph<br>4. Log out<br>5. Log in as a general user with at least 1 unpaid auction (e.g. alice@example.com)<br>6. Pay for an authenticated auction in the dashboard<br>7. Log out<br>8. Log back in as a manager and return to the statistics page<br>9. Check that the graph values have updated appropriately<br>10. Ensure the graphical values match up with the statistics panes above | The system should update the statistics graphs upon auction payment following a page refresh. The graph should match the statistics panels.  | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+
+## ID28: All users can update their information
+**Description**: This requirement allows all system users to modify their account information.
+
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
+Test access update page | 1. Login as any general user (e.g. alice@example.com)<br>2. Click on your username then click "Update Profile"<br>3. Check that the page is accessible and displays the current user information for the "Username" and "Email" tabs<br>4. Logout<br>5. Repeat steps 1-3 for an expert (e.g. charlie@example.com) and a manager (e.g diana@example.com) | The system should display 3 tabs allowing for changing username, email, or password. The page should be accessible at /update-user for all user roles. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update valid username | 1. Login as any user and navigate to the update page<br>2. Change the username to a new value<br>3. Enter the user's password<br>4. Click "Update Username"<br> | The system should update the username and refresh the page. The new username should appear in the navbar alongside a banner stating: "Username updated successfully". | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update taken username | 1. Login as any user and navigate to the update page<br>2. Change the username to a taken username (e.g. "charlie")<br>3. Enter the user's password<br>4. Click "Update Username"<br> | The system should not update the username and should refresh the page with a banner stating: "Username already taken". | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update current username | 1. Login as any user and navigate to the update page<br>2. Change the username to the current user's username<br>3. Enter the user's password<br>4. Click "Update Username"<br> | The system should not update the username and should refresh the page with a banner stating: "New username must be different to the current username". | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update wrong length username | 1. Login as any user and navigate to the update page<br>2. Change the username to an empty input field<br>3. Enter the user's password<br>4. Click "Update Username"<br>5. Attempt to enter a 1 character username<br>6. Click "Update Username"<br>7. Attempt to enter a username above 16 characters | The system should not allow for inputting above 16 character usernames. When a username below 2 characters is supplied, the system should not allow for submission. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update username with wrong password | 1. Login as any user and navigate to the update page<br>2. Change the username to a new value<br>3. Enter the user's password with an incorrect character<br>4. Click "Update Username"<br> | The system should not update the username and should refresh the page with a banner stating: "Incorrect current password". | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update valid email | 1. Login as any user and navigate to the update page<br>2. Change the email address to a new value<br>3. Enter the user's password<br>4. Click "Update Email"<br>5. Log out and attempt to log back in with the new email<br>6. Log out and attempt to log back in with the old email | The system should update the email address and refresh the page with a banner stating: "Email updated successfully". Logging in with the new email should work, but attempting to use the old email should display the banner: "This user account does not exist. Please create a new account". | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update taken email | 1. Login as any user and navigate to the update page<br>2. Change the email to a taken email address (e.g. "charlie@example.com")<br>3. Enter the user's password<br>4. Click "Update Email"<br> | The system should not update the email and should refresh the page with a banner stating: "Email already taken". | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update current email | 1. Login as any user and navigate to the update page<br>2. Change the email to the current user's email<br>3. Enter the user's password<br>4. Click "Update Email"<br> | The system should not update the email and should refresh the page with a banner stating: "New email must be different to current email". | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update wrong length email | 1. Login as any user and navigate to the update page<br>2. Change the email to an empty input field<br>3. Enter the user's password<br>4. Click "Update Email"<br>5. Attempt to enter an email above 50 characters | The system should not allow for inputting above 50 character email addresses. When an empty email is supplied, the system should not allow for submission. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update invalid email | 1. Login as any user and navigate to the update page<br>2. Change the email to an invalid email address (e.g. "alice")<br>3. Enter the user's password<br>4. Click "Update Email"<br> | The system should not update the email and should refresh the page with a message stating: "Invalid email address". | 13/04/25 | Jamil | **FAILED** |
+Test update email with wrong password | 1. Login as any user and navigate to the update page<br>2. Change the email to a new value<br>3. Enter the user's password with an incorrect character<br>4. Click "Update Email"<br> | The system should not update the email and should refresh the page with a banner stating: "Incorrect current password". | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update valid password | 1. Login as any user and navigate to the update page<br>2. Enter the user's current password<br>3. Change the "New Password" to a valid original value (e.g. Pass@123)<br>4. Confirm the new password<br>5. Click "Update Password"<br>5. Attempt to log back in with the old password<br>6. Log in with the new password | The system should update the password and redirect the user to the login page with banners stating: "Password updated successfully. Please log in with your updated password". Logging in with the old password should no longer work. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update current password | 1. Login as any user and navigate to the update page<br>2. Enter the user's current password<br>3. Change the "New Password" to the current password<br>4. Confirm the new password<br>5. Click "Update Password"| The system should not update the password and should refresh the page with a banner stating: "New password must be different to your current password".  | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update wrong length password | 1. Login as any user and navigate to the update page<br>2. Enter the user's current password<br>3. Change the "New Password" to an empty input field<br>4. Confirm the new password<br>5. Click "Update Password"<br>6. Attempt to enter a single character password<br>7. Confirm the new password<br>8. Click "Update Password"<br>9. Attempt to enter a password above 24 characters<br>10. Attempt to confirm the new password | The system should not allow for inputting above 24 character passwords or below 8 character passwords. When an empty password is supplied, the system should not allow for submission. | 13/04/25 | Jamil | **FAILED** | N/A | N/A
+Test update invalid password |  1. Login as any user and navigate to the update page<br>2. Enter the user's current password<br>3. Change the "New Password" to an 8 character password without an uppercase character<br>4. Confirm the new password<br>5. Click "Update Password"<br>6. Change the "New Password" to an 8 character password without a number<br>7. Confirm the new password<br>8. Click "Update Password"<br>9. Change the "New Password" to an 8 character password without a special character<br>10. Confirm the new password<br>11. Click "Update Password" | The system should not modify the saved password and present the warning message: "Password must have at least one uppercase letter, one number, and one special character" | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update password with wrong current password | 1. Login as any user and navigate to the update page<br>2. Enter the user's current password with an additional character<br>3. Change the "New Password" to a valid original password (e.g. Pass@123)<br>4. Confirm the new password<br>5. Click "Update Password" | The system should not modify the saved password and error banner: "Incorrect current password" | 13/04/25 | Jamil | **PASSED** | N/A | N/A
+Test update password with wrong confirmation | 1. Login as any user and navigate to the update page<br>2. Enter the user's current password<br>3. Change the "New Password" to a valid original password (e.g. Pass@123)<br>4. Confirm the new password and add an additional character<br>5. Click "Update Password" | The system should not modify the saved password and warning message: "Passwords must match" | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 
 ## ID29: Support usage by multiple clients simultaneously
 **Description**: This requirement ensures the system can handle concurrent users.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
-|        |             |                  |           |        |        |              |             |
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
+|        |             |                  |           |        |        |               |             |
+

@@ -1,21 +1,4 @@
-TODO: Write a comprehensive guide on how general users can use the platform. Include screenshots for every feature you write about. The user has the following actions and any others you may find:
- - Login/Register/Logout
- - Update their profile
- - View any auction item and bid on any that isn't theirs
- - View authentication message logs for items they have requested authentication for
-  - Send messages to authenticators including up to 5 images
-  - NOTE: ANY AUTHENTICATION THAT ISN'T COMPLETED BY THE AUCTION END IS AUTOMATICALLY CANCELLED
- - View their notifications (i.e. when someone has paid for their item, when they've been outbid, etc.)
- - Update their availability
- - View the dashboard where they can:
-  - See all the items they're selling and go to the item pages
-  - See live items they're bidding on, auctions they've won and auctions they've paid for
-  - See any items they've decided to watch
-- Create an auction where they can specify auction title (min x chars), category from a pre-defined list, description (min x chars, max x chars), auction end time (up to specified end and min. of 1 hour or day?), min price (at least 1p), up to 5 images and specify whether item should be authenticated or not (incurs separate fee)
-
-
-
-Welcome to our auction platform! This comprehensive guide will walk you through all the features available to users, helping you navigate the platform with ease whether you're buying, selling, or managing your account.
+Welcome to our auction platform! This comprehensive guide will walk you through all the features available to users, helping you easily navigate the platform, whether you're buying, selling, or managing your account.
 
 ## Table of Contents
 1. [Account Management](#1-account-management)
@@ -36,7 +19,6 @@ Welcome to our auction platform! This comprehensive guide will walk you through 
 5. [Authentication Process](#5-authentication-process)
    - [Requesting Authentication](#requesting-authentication)
    - [Messaging Authenticators](#messaging-authenticators)
-   - [Viewing Authentication Logs](#viewing-authentication-logs)
 6. [Notifications](#6-notifications)
    - [Types of Notifications](#types-of-notifications)
    - [Managing Notifications](#managing-notifications)
@@ -44,6 +26,7 @@ Welcome to our auction platform! This comprehensive guide will walk you through 
    - [Useful Links](#useful-links)
    - [Contact Information](#contact-information)
    - [Newsletter Subscription](#newsletter-subscription)
+   - [Cookie Consent](#cookie-consent)
 
 ## 1. Account Management
 
@@ -300,29 +283,15 @@ Ensure item authenticity through our verification services.
 Have your items verified before selling.
 
 1. Select the authentication option during auction creation.
-2. Pay the authentication fee.
+2. Confirm the authentication request.
 3. You'll be matched with an available authenticator.
 4. The authentication process begins immediately.
 
-![Authentication Request](https://api.placeholder.com/400/320)
+![image](https://github.com/user-attachments/assets/0ddd24d1-4dc0-4c7d-899a-ccf73e9d2298)
 
-### Messaging Authenticators
+### ### Messaging Authenticators
 
-Communicate directly with authenticators about your item.
-
-1. Navigate to your dashboard and select the "Authentication" tab.
-2. Select the item you want to discuss.
-3. In the message interface, you can:
-   - Send text messages to the authenticator
-   - Upload up to 5 images per message
-   - View previous messages
-4. Be responsive to any questions or requests for additional information.
-
-![Authenticator Messaging](https://api.placeholder.com/400/320)
-
-### Viewing Authentication Logs
-
-Monitor the progress of your authentication requests.
+Communicate directly with authenticators about your item and monitor the progress of your authentication requests.
 
 1. Go to your dashboard and select the "Selling" tab
 2. Click any item's authentication tab (Pending, Authenticate) to view its authentication request logs.
@@ -333,12 +302,17 @@ Monitor the progress of your authentication requests.
 
 ![image](https://github.com/user-attachments/assets/5021fc4e-1565-4def-94aa-3af876208cdd)
 
-3. The logs display:
+3. In the message interface, you can:
+   - Send text messages to the authenticator
+   - Upload up to 5 images per message
+   - View previous messages
+4. The logs display:
    - Date and time of all authentication activities
    - Messages between you and the authenticator
    - Status updates
    - Final authentication decision
-4. **Remember**: Any authentication not completed by the auction end will be automatically cancelled.
+5. Be responsive to any questions or requests for additional information.
+6. **Remember**: Any authentication not completed by the auction end will be automatically cancelled.
 
 ![image](https://github.com/user-attachments/assets/b158c2f1-2470-43d3-91f3-8247b9d80f9b)
 
@@ -486,7 +460,16 @@ Stay updated with platform news and featured listings.
 
 ![image](https://github.com/user-attachments/assets/e6435bbc-58fe-4066-9295-1d67588c02f1)
 
-## Cookie Consent
+### Cookie Consent
+
+Managing your cookie preferences on our platform.
+
+1. **First-Time Visit**:
+   - When you first visit our site, a cookie consent banner will appear at the bottom of the screen.
+   - The banner explains what cookies we use and why.
+   - You'll have options to:
+     - Accept
+     - Deny
 
 ![image](https://github.com/user-attachments/assets/3cb1617d-9760-41f5-9188-b81044eb6437)
 
@@ -495,5 +478,3 @@ Stay updated with platform news and featured listings.
 We hope this guide helps you navigate our auction platform confidently. If you have any questions or need assistance, please don't hesitate to use one of our contact methods in the footer.
 
 Happy bidding!
-
-

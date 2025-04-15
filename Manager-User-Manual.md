@@ -1,5 +1,3 @@
-# Manager User Guide for Vintage Vault
-
 Welcome to Vintage Vault's Manager User Guide. As a manager on our platform, you play a crucial role in overseeing the auction marketplace operations. This guide will help you navigate the platform and understand your administrative responsibilities.
 
 ## Table of Contents

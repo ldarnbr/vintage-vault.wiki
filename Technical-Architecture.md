@@ -2,7 +2,7 @@ TODO
  UML COMPONENT 
 
 ![deployment diagram](https://i.imgur.com/DpGn1NU.png)
-![component diagram](https://imgur.com/1O0Sruz)
+![component diagram](https://imgur.com/1O0Sruz.png)
 
 # Technical Architecture
 

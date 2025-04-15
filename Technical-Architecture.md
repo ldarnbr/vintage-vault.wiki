@@ -7,22 +7,11 @@ Decent tool for UML: https://app.diagrams.net/
 
 # Technical Architecture
 
-## 1. Project Overview
-
-This project is an **auction website** enabling users to:
-- Create and list auction items (including images),
-- Place bids on open auctions,
-- Watch items,
-- Request item **authentication** by experts,
-- Pay for won items via **Stripe**,
-- Receive **real-time** notifications (Socket.IO),
-- Support **multiple roles**: General User, Expert, Manager.
-
 The system is built in **Python** using the **Flask** framework, structured into multiple **blueprints** for modularity, with **SQLAlchemy** as the ORM and **SQLite** as the local development database (though it can be swapped for other SQL databases).
 
 ---
 
-## 2. High-Level Architecture
+## High-Level Architecture
 
 From a **broad** perspective, the platform follows a **three-tier** design:
 
@@ -54,7 +43,7 @@ A simplified diagram might look like this:
 
 ---
 
-## 3. Repository & Folder Structure
+## Repository & Folder Structure
 
 our repository typically looks like this:
 
@@ -106,7 +95,7 @@ This modular approach keeps each portion of our website (auth, items, managers, 
 
 ---
 
-## 4. Core Data Models
+## Core Data Models
 
 In `main/models.py`, **SQLAlchemy** defines the database structure. Key models include:
 
@@ -143,28 +132,28 @@ In `main/models.py`, **SQLAlchemy** defines the database structure. Key models i
 
 ---
 
-## 5. Application Flows
+## Application Flows
 
-### 5.1 Auction Creation
+### 1 Auction Creation
 
 1. **Seller** creates an `Item` in the “Create” page blueprint, providing title, description, min price, end date.
 2. **Images** (if any) may be uploaded to S3 (via `s3_utils.py`) or stored locally.
 3. The item is stored in the DB with status=1 (Open).
 
-### 5.2 Bidding
+### 2 Bidding
 
 1. A **User** (not the seller) hits the item page (`page_item/routes.py`) and submits a new bid.  
 2. The server checks if `bid_amount` > current highest bid.  
 3. If valid, it’s inserted into the `bids` table, and a **Socket.IO** broadcast notifies watchers of the new bid.  
 4. The **previous highest bidder** gets an “outbid” notification.
 
-### 5.3 Auction Finalization
+### 3 Auction Finalisation
 
 1. When `auction_end` passes, a function (`check_ended_auctions()`) or scheduled Celery job calls `item.finalise_auction()`.
 2. The `winning_bid_id` is set to the highest bid.  
 3. **Winner** gets a “You won!” notification, losers get “Auction ended, you lost.”
 
-### 5.4 Payment (Stripe Integration)
+### 4 Payment (Stripe Integration)
 
 1. Once an item’s auction end time is reached, the **winner** sees a “Pay” button.  
 2. They visit `/<url>/payment`, which loads `payment.js`:
@@ -174,7 +163,7 @@ In `main/models.py`, **SQLAlchemy** defines the database structure. Key models i
 3. The front-end calls `/<url>/mark-won` to set `item.status = 3` (Paid) in the DB.  
 4. The user is redirected to `/<url>/redirect-after-payment`, flashing a success message.
 
-### 5.5 Authentication Flow (Expert)
+### 5 Authentication Flow (Expert)
 
 1. **User** requests item authentication (`AuthenticationRequest`) → Manager sees “Pending Requests.”  
 2. **Manager** assigns an **Expert** → `ExpertAssignment`.  
@@ -183,7 +172,7 @@ In `main/models.py`, **SQLAlchemy** defines the database structure. Key models i
 
 ---
 
-## 6. Real-Time Notifications
+## 5. Real-Time Notifications
 
 - **Socket.IO** is integrated into the Flask app:
   - When a bid is placed, `socketio.emit('bid_update', {...}, room=item.url)` updates all watchers.  
@@ -192,7 +181,7 @@ In `main/models.py`, **SQLAlchemy** defines the database structure. Key models i
 
 ---
 
-## 7. Security & Authentication
+## 6. Security & Authentication
 
 - **Flask-Login** for user sessions; `UserMixin` in the `User` model handles login states.  
 - **Roles** control access:
@@ -204,7 +193,7 @@ In `main/models.py`, **SQLAlchemy** defines the database structure. Key models i
 
 ---
 
-## 8. Environment & Configuration
+## 7. Environment & Configuration
 
 1. **.env** File  
    - Contains secrets: `STRIPE_SECRET_KEY`, `STRIPE_PUBLISHABLE_KEY`, database credentials (if external).  
@@ -224,7 +213,7 @@ In `main/models.py`, **SQLAlchemy** defines the database structure. Key models i
 
 ---
 
-## 9. Deployment & Testing
+## 8. Deployment & Testing
 
 - **Local**:  
   1. `pip install -r requirements.txt`.  
@@ -241,24 +230,14 @@ In `main/models.py`, **SQLAlchemy** defines the database structure. Key models i
 
 ---
 
-## 10. Future Enhancements
-
-- **Webhook Support**: Implement a Stripe webhook for asynchronous payment events (e.g., 3D Secure).  
-- **Refunds/Disputes**: Extend Payment model or add logic for partial refunds.  
-- **Performance**: Caching read-heavy endpoints, upgrading DB (Postgres, MySQL).  
-- **Enhanced Expert Scheduling**: Automate item assignment if an expert is available.  
-- **CI/CD**: Automatic tests on push or PR merges, plus deployment scripts.
-
----
-
 ## Conclusion
 
-This documentation outlines how our **Flask** application is organized via **Blueprints**, uses **SQLAlchemy** for data modeling, and integrates **Stripe** for secure payment processing. By leveraging **Socket.IO** for real-time updates, you deliver a dynamic bidding experience, and our **role-based** structure (User/Expert/Manager) provides clear boundaries and features.
+This documentation outlines how our **Flask** application is organized via **Blueprints**, uses **SQLAlchemy** for data modeling, and integrates **Stripe** for secure payment processing. By leveraging **Socket.IO** for real-time updates, we deliver a dynamic bidding experience, and our **role-based** structure (User/Expert/Manager) provides clear boundaries and features.
 
 The system is **modular**, **scalable**, and **easily maintained** thanks to:
 
 - Clear separation of concerns (each `page_*` blueprint for a discrete feature),
-- Centralized data models (`models.py`),
+- Centralised data models (`models.py`),
 - Secure environment variable management (`.env`),
 - Real-time events (Socket.IO),
 - Payment flow with Stripe PaymentIntents.

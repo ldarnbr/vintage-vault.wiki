@@ -53,7 +53,7 @@
 
 **Observations Made:**  
 - **As a Buyer:**  
-  I navigated through multiple listings on eBay and noted that while the platform provides extensive details—such as seller ratings and item conditions—the overall interface feels cluttered. The search filters are powerful, but their complexity can slow down the process of finding exactly what I need.
+  I navigated through multiple listings on eBay and noted that while the platform provides extensive details, such as seller ratings and item conditions. The overall interface feels cluttered. The search filters are powerful, but their complexity can slow down the process of finding exactly what I need.
 - **As a Seller:**  
   I experienced the process of listing an item on eBay. Although the multi-step process is thorough and ensures a high level of detail, it can be somewhat overwhelming for new users. The numerous confirmation screens and verification options, while essential for building trust, may deter less experienced sellers.
 

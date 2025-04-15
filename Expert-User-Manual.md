@@ -96,7 +96,7 @@ Keep your profile information up-to-date:
 
 ![image](https://github.com/user-attachments/assets/5edba47b-300b-40ed-9c6f-b49125090f64)
 
-## Expert Dashboard
+## 2. Expert Dashboard
 
 As an expert, your dashboard provides specialized tools for managing authentication requests and your expertise areas.
 
@@ -105,7 +105,7 @@ As an expert, your dashboard provides specialized tools for managing authenticat
 To access your dashboard:
 
 1. Log in to your expert account
-2. Click the "VIEW YOUR DASHBOARD" button on the homepage, or
+2. Click the "View Your Dashboard" button on the homepage, or
 3. Click your username and select the dashboard option from the dropdown menu
 
 The expert dashboard contains three main tabs:
@@ -137,7 +137,7 @@ The Pending Authentications tab shows requests assigned to you that require your
    - Item title and category
    - Seller username
    - Auction start and end dates
-   - Status (always "PENDING" in this tab)
+   - Status (always "Pending" in this tab)
 4. Click the "Review" button to begin the authentication process for an item
 
 ![image](https://github.com/user-attachments/assets/d9a8ace4-b747-4c8f-bfda-bd3f02fe9a9e)
@@ -157,7 +157,7 @@ The Completed Authentications tab shows your authentication history:
 
 ![image](https://github.com/user-attachments/assets/b347ef94-9f39-420c-93fa-5e04fe7b952d)
 
-## Managing Your Availability
+## 3. Managing Your Availability
 
 As an expert, you need to maintain your availability schedule so managers know when you're available to handle authentication requests.
 
@@ -166,7 +166,7 @@ As an expert, you need to maintain your availability schedule so managers know w
 To update your weekly availability:
 
 1. Click your username in the top-right corner
-2. Select "UPDATE AVAILABILITY" from the dropdown menu
+2. Select "Update Availability" from the dropdown menu
 3. You'll see a weekly calendar for the current week
 4. Use the "Previous Week" and "Next Week" buttons to navigate between weeks
 
@@ -177,7 +177,7 @@ To update your weekly availability:
 For each day of the week:
 
 1. Choose your status (Available or Unavailable)
-2. If available, set your start and end times (between 08:00 and 20:00)
+2. If available, set your start and end times (between 08:00 and 19:00)
 3. Use the "Mark Whole Week as Available" or "Mark Whole Week as Unavailable" buttons to quickly update all days
 4. Click "Save Availability" to confirm your schedule
 
@@ -185,7 +185,7 @@ Note: You cannot modify availability for days that have already passed.
 
 ![image](https://github.com/user-attachments/assets/bd231743-1f1c-4f96-ad08-145b567f2955)
 
-## Authentication Process
+## 4. Authentication Process
 
 Authenticating items is your primary responsibility as an expert user.
 
@@ -230,7 +230,7 @@ After reviewing an item, you have three options:
 
 ![image](https://github.com/user-attachments/assets/1ce00db2-feba-482b-be5b-87617916d886)
 
-## Browsing the Marketplace
+## 5. Browsing the Marketplace
 
 As an expert, you can browse the marketplace, but you cannot place bids on auction items.
 
@@ -255,7 +255,7 @@ You can search and filter items to find specific auctions:
 
 ![image](https://github.com/user-attachments/assets/2baa25d6-cfbd-4aa0-adf5-d3fb437825e9)
 
-## Managing Notifications
+## 6. Managing Notifications
 
 Staying on top of notifications helps you respond promptly to authentication requests.
 

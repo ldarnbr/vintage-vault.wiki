@@ -6,27 +6,9 @@ This section highlights the transformation of our user interface from the initia
 
 ---
 
-## 🧪 Sprint 2 UI (Initial Prototype)
+## Sprint 2 UI (Initial Prototype)
 
 The early version of the app used plain Bootstrap components and had minimal styling or branding.
-
-### Home & Auction View
-![Screenshot 2025-04-15 174519](https://github.com/user-attachments/assets/7010a343-5725-4392-b3aa-ca868cbca5ef)
-
-### Register Page
-![127 0 0 1_5000_register](https://github.com/user-attachments/assets/774d2670-d420-4685-b0c1-437587b2aac6)
-
-### Login Page
-![127 0 0 1_5000_login](https://github.com/user-attachments/assets/131e4818-e438-4ddb-9b50-48ef06dcf547)
-
-### Item Details
-![127 0 0 1_5000_item_62785a7136a34f2f924b771a12eab4e0](https://github.com/user-attachments/assets/28a233ee-b053-4714-9877-17047c83001e)
-
----
-
-## 🚀 Final UI (Post-Overhaul)
-
-By the final sprint, the interface had undergone a complete overhaul, featuring a bold brand identity and improved user experience.
 
 ### Homepage
 ![Screenshot 2025-04-15 173318](https://github.com/user-attachments/assets/9e25c98c-df8b-4f3b-b679-ddb26cd941da)
@@ -42,7 +24,24 @@ By the final sprint, the interface had undergone a complete overhaul, featuring 
 
 ---
 
-## 🔄 Summary of UI Enhancements
+## 🚀 Final UI (Post-Overhaul)
+
+By the final sprint, the interface had undergone a complete overhaul, featuring a bold brand identity and improved user experience.
+
+### Home & Auction View
+![Screenshot 2025-04-15 174519](https://github.com/user-attachments/assets/7010a343-5725-4392-b3aa-ca868cbca5ef)
+
+### Register Page
+![127 0 0 1_5000_register](https://github.com/user-attachments/assets/774d2670-d420-4685-b0c1-437587b2aac6)
+
+### Login Page
+![127 0 0 1_5000_login](https://github.com/user-attachments/assets/131e4818-e438-4ddb-9b50-48ef06dcf547)
+
+### Item Details
+![127 0 0 1_5000_item_62785a7136a34f2f924b771a12eab4e0](https://github.com/user-attachments/assets/28a233ee-b053-4714-9877-17047c83001e)
+---
+
+## Summary of UI Enhancements
 
 - Switched from default Bootstrap to a custom dark-orange theme
 - Introduced visual branding with logos, fonts, and modern layout

@@ -2,7 +2,8 @@ TODO
 
 INCLUDE UML COMPONENT AND DEPLOYMENT DIAGRAMS
 
-Decent tool for UML: https://app.diagrams.net/
+![deployment diagram](https://i.imgur.com/DpGn1NU.png)
+
 
 
 # Technical Architecture

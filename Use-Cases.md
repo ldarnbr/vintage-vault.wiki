@@ -1,6 +1,6 @@
 ## Use Case Diagram
 
-![user-use-case drawio (1)](https://github.com/user-attachments/assets/1f5b119f-f085-4da5-be33-fa41069cc370)
+![user-use-case drawio (1) Rev 2 drawio](https://github.com/user-attachments/assets/d30179e7-8d5a-4075-b7b8-ba03e6d2338a)
 
 ## User Stories
 

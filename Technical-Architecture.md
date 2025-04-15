@@ -1,6 +1,5 @@
 TODO
-
-INCLUDE UML COMPONENT AND DEPLOYMENT DIAGRAMS
+ UML COMPONENT 
 
 ![deployment diagram](https://i.imgur.com/DpGn1NU.png)
 

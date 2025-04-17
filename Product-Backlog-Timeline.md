@@ -10,7 +10,7 @@ This document presents a rough timeline of the project's backlog items, detailin
 
 - **Iterations and Revisions:** Some tasks required reopening to address architectural changes or to fix bugs or modify UI elements which extended their overall duration beyond initial estimates.
 
-- **Project Completion:** Despite these challenges, the team successfully completed all tasks within the planned 3-sprint timeframe..
+- **Project Completion:** Despite these challenges, the team successfully completed all tasks within the planned 3-sprint timeframe.
 
 The table below represents the final timeline with actual completion dates rather than initial estimates.
 

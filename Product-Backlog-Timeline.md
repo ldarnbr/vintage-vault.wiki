@@ -41,7 +41,7 @@ The table below represents the final timeline with actual completion dates rathe
 | 21 | Expert: have a minimal version of the manager interface | F | 2 | 2 | Jamil | 03/03 | 04/03 | 2 |
 | 22 | Expert can choose time periods when they are available/unavailable | F | 1 | 2 | Yusuf | 26/02 | 28/02 | 3 |
 | 23 | Manager can view a list of currently available experts | F | 2 | 2 | Yusuf | 03/03 | 06/03 | 4 |
-| 24 | Manager can configure the percentage costs for posting the items | F | 1 | 1 | Jamil | 13/02 | 24/02 | 12 |
+| 24 | Manager can configure the percentage costs for posting the items | F | 1 | 1 | Jamil | 24/02 | 24/02 | 1 |
 | 25 | Manager has access to change priority setting of users | F | 2 | 1 | Jamil | 18/02 | 18/02 | 1 |
 | 26 | Manager: View weekly costs for auction site | F | 1 | 2 | Zak | 28/02 | 06/03 | 7 |
 | 27 | Manager: plot weekly income graphically | F | 2 | 3 | Zak | 22/03 | 23/03 | 2 |

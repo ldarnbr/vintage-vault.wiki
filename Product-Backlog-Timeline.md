@@ -1,20 +1,22 @@
 Below is rough timeline of the project's backlog items. A complete timeline of all tasks can be viewed on the project [Kanban board](https://github.com/orgs/COMP2913-24-25/projects/62).
 
+Note that while the task assignee was responsible for the timely delivery of a task, they were not the only person involved in task completion in most cases. Some tasks were dependant on others and some tasks had to be reopened with changes to architecture or to fix bugs which extended their overall duration.
+
 -----
 
-| ID | Description | Type | Priority | Sprint | Task Assignee | Task Start | Task End | Task Duration |
-|----|-------------|------|----------|--------|--------------|------------|-----------|---------------|
-| 1 | Support user accounts and user login | F | 1 | 1 | TBD | TBD | TBD | TBD |
-| 2 | Option to store customer's card details for quicker purchase process | F | 2 | 3 | TBD | TBD | TBD | TBD |
-| 3 | Good security for user accounts | NF | 2 | 3 | TBD | TBD | TBD | TBD |
-| 4 | Upload item to be auctioned – allowing different duration options (maximum 5 days) and minimum price | F | 1 | 1 | TBD | TBD | TBD | TBD |
-| 5 | View the current items being auctioned and the time left | F | 1 | 1 | TBD | TBD | TBD | TBD |
-| 6 | User can search for specific types of items | F | 1 | 2 | TBD | TBD | TBD | TBD |
-| 7 | Handle card payment for successful bids (simulated) | F | 1 | 2 | TBD | TBD | TBD | TBD |
-| 8 | Send confirmation via email if the user won the item | F | 2 | 1 | TBD | TBD | TBD | TBD |
-| 9 | Store winning bid confirmation and display on demand | F | 1 | 1 | TBD | TBD | TBD | TBD |
-| 10 | Notify user if they have been outbid, if they won, or if the auction ended | F | 1 | 1 | TBD | TBD | TBD | TBD |
-| 11 | Automatically update the countdown timer of the auction item in real time | F | 2 | 1 | TBD | TBD | TBD | TBD |
+| ID | Description | Type | Priority | Sprint | Task Assignee | Task Start | Task End | Task Duration (days) |
+|----|-------------|------|----------|--------|--------------|------------|-----------|----------------------|
+| 1 | Support user accounts and user login | F | 1 | 1 | Yusuf | 18/02 | 24/02 | 7 |
+| 2 | Option to store customer's card details for quicker purchase process | F | 2 | 3 | Yusuf | 17/03 | 18/03 | 2 |
+| 3 | Good security for user accounts | NF | 2 | 3 | Muhammad | 15/03 | 20/03 | 6 |
+| 4 | Upload item to be auctioned – allowing different duration options (maximum 5 days) and minimum price | F | 1 | 1 | Laurence | 23/02 | 04/03 | 10 |
+| 5 | View the current items being auctioned and the time left | F | 1 | 1 | Laurence | 23/02 | 27/02 | 5 |
+| 6 | User can search for specific types of items | F | 1 | 2 | Zak | 27/02 | 09/03 | 11 |
+| 7 | Handle card payment for successful bids (simulated) | F | 1 | 2 | Yusuf | 06/03 | 10/03 | 5 |
+| 8 | Send confirmation via email if the user won the item | F | 2 | 1 | Muhammad | 14/02 | 09/03 | 24 |
+| 9 | Store winning bid confirmation and display on demand | F | 1 | 1 | Muhammad | 19/02 | 22/02 | 4 |
+| 10 | Notify user if they have been outbid, if they won, or if the auction ended | F | 1 | 1 | Muhammad | 19/02 | 06/03 | 16 |
+| 11 | Automatically update the countdown timer of the auction item in real time | F | 2 | 1 | Laurence | 24/02 | 28/02 | 5 |
 | 12 | Be able to watch an auction and easily locate the auction later | F | 2 | 2 | TBD | TBD | TBD | TBD |
 | 13 | User can submit an 'Authenticate item request' before auctioning it | F | 1 | 1 | TBD | TBD | TBD | TBD |
 | 14 | Manager can allocate an item to an expert (based on their expertise and the category) | F | 1 | 2 | TBD | TBD | TBD | TBD |

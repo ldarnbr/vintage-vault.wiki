@@ -1,6 +1,18 @@
-Below is rough timeline of the project's backlog items. A complete timeline of all tasks can be viewed on the project [Kanban board](https://github.com/orgs/COMP2913-24-25/projects/62).
+# Project Timeline and Task Allocation
 
-Note that while the task assignee was responsible for the timely delivery of a task, they were not the only person involved in task completion in most cases. Some tasks were dependant on others and some tasks had to be reopened with changes to architecture or to fix bugs which extended their overall duration.
+This document presents a rough timeline of the project's backlog items, detailing task assignments, priorities, and durations across multiple sprints. For a complete timeline of all tasks, including supplementary tasks and bug fixes, please refer to the project [Kanban board](https://github.com/orgs/COMP2913-24-25/projects/62).
+
+## Notes on Task Assignment and Collaboration
+
+- **Task Ownership:** While each task has a designated assignee responsible for timely delivery, most tasks involved collaborative efforts from multiple team members.
+
+- **Task Dependencies:** Several tasks were dependent on the completion of others, creating a complex workflow sequence such that individual task duration is not necessarily reflective of the effort required for a single task.
+
+- **Iterations and Revisions:** Some tasks required reopening to address architectural changes or fix bugs, which extended their overall duration beyond initial estimates.
+
+- **Project Completion:** Despite these challenges, the team successfully completed all tasks within the planned 3-sprint timeframe..
+
+The table below represents the final timeline with actual completion dates rather than initial estimates.
 
 -----
 

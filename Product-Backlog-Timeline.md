@@ -8,7 +8,7 @@ This document presents a rough timeline of the project's backlog items, detailin
 
 - **Task Dependencies:** Several tasks were dependent on the completion of others, creating a complex workflow sequence such that individual task duration is not necessarily reflective of the effort required for a single task.
 
-- **Iterations and Revisions:** Some tasks required reopening to address architectural changes or fix bugs, which extended their overall duration beyond initial estimates.
+- **Iterations and Revisions:** Some tasks required reopening to address architectural changes or to fix bugs or modify UI elements which extended their overall duration beyond initial estimates.
 
 - **Project Completion:** Despite these challenges, the team successfully completed all tasks within the planned 3-sprint timeframe..
 

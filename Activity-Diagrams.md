@@ -2,7 +2,7 @@ Below are activity diagrams for each of the three key user roles in the Vintage 
 
 ---
 
-## General User – Activity Diagram
+## General User
 
 This activity diagram outlines the complete interaction flow for a general user on the Vintage Vault platform. General users typically engage by registering or logging in, browsing auctions, viewing items, placing bids, or adding items to a watchlist. They also have the option to create listings and request authentication for their own antiques. The diagram reflects these key actions and decisions, emphasizing a smooth, user-friendly experience tailored for casual users exploring or participating in live auctions.
 
@@ -14,13 +14,13 @@ This activity diagram outlines the complete interaction flow for a general user 
  
 This activity diagram maps the streamlined decision-making process followed by an expert user on the Vintage Vault platform. After logging in, the expert accesses their dashboard to view pending authentication requests submitted by sellers. Each item is carefully reviewed, with expert notes added to assist in the verification process. The expert then decides whether to approve or reject the item’s authenticity.
 
-After each decision, the expert checks if there are more requests to evaluate. If there are, the flow loops back to the dashboard for continued review. If not, the expert logs out and concludes the session. This diagram reflects a role centered on credibility and trust—ensuring listed items meet platform standards before they are available for bidding.
+After each decision, the expert checks if there are more requests to evaluate. If there are, the flow loops back to the dashboard for continued review. If not, the expert logs out and concludes the session. This diagram reflects a role centered on credibility and trust ensuring listed items meet platform standards before they are available for bidding.
 
 ![Expert User drawio](https://github.com/user-attachments/assets/4567ad98-727f-4c97-9444-aed3bb460f22)
 
 ---
 
-## Manager User – Activity Diagram
+## Manager User
  
 This activity diagram shows the main actions a manager user can perform on the Vintage Vault platform. After logging in, the manager accesses their dashboard, where they can choose from three main tasks: managing users by promoting or demoting roles, viewing current live auctions, or reviewing platform reports for insights or issues.
 

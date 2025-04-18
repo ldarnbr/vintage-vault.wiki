@@ -67,104 +67,138 @@
     - How confident were you that your bid was successfully placed?
 
 12. After winning an auction, how clear was the payment process? Did you receive appropriate confirmation?
+- The payment process was clear and typical of what I'm used to on other auction sites.
 
 13. Was it easy to locate and view your previously won auctions?
+- It was where I expected it to be, so it was easy to find.
 
 ## Navigation and Search
 
 14. How would you search for specific types of items?
+- Using a category filter combined with the search box.
 
 15. How effective are the search filters in helping you find desired items?
+- The categories I selected showed me an accurate filtered list of what I was looking for.
 
 16. Is the relationship between the website's pages clear? Why or why not?
+- The links between pages are clear, I think the account buttons being in the header makes sense.
 
 17. How easy is it to navigate between different sections of the website?
+- Very easy, everything was just clickable including images etc.
 
 18. Describe your experience using the "watch an auction" feature:
-    - How did you add an item to your watchlist?
-    - How easily could you locate watched items later?
-    - What happens when you watch an unwatch an auction on the item page or the dashboard?
+    - How did you add an item to your watchlist? I clicked the watch button.
+    - How easily could you locate watched items later? Not very easy, I didn't think it would be in the dashboard.
+    - What happens when you watch and unwatch an auction on the item page or the dashboard? I got a popup asking me to confirm I want to un watch it.
 
 ## Notifications and Communication
 
 19. What types of notifications did you receive during testing?
-    - Outbid notifications
-    - Auction won notifications
-    - Auction ended notifications
-    - Other notifications (specify)
+    - Outbid notifications: Yes
+    - Auction won notifications: Yes
+    - Auction ended notifications: Yes
+    - Other notifications (specify): Account sign up notification.
+
 
 20. How timely were these notifications?
+- They weren't always instant, but showed up within around a minute maximum.
 
 21. Did you receive an email confirmation after winning an auction? Was the information in the email clear and complete? Would you change the email content or layout?
+- Yes, everything was clear and professional, so I wouldn't change it.
 
 22. If you interacted with an expert for authentication, how would you rate the communication interface?
+- I found it very clear, with lots of room to view the chat which is nicer than on some sites where the chat is quite small. I would give it a perfect rating, except I think it could look a bit more aesthetically appealing.
 
 ## Authentication Process
 
 23. How clear was the increased fee amount when submitting an authenticate item request?
+- Very clear, I got a popup for it before I could submit my listing.
 
 24. How clear was the status of your authentication request after submission?
+- Clear as the dashboard gave me a quick label indicator on the authentication status of my auctions.
 
 25. If your authentication request required additional information, how easy was it to provide the requested details?
+- Simple and straightforward, like typical chat messaging. I was able to attach images from my device too.
 
 ## Expert User Experience
 
 27. How easily could you set your available/unavailable time periods?
+- Very easily, I made use of the mark entire week button.
 
 28. When you were notified of an item to review, how clear was the information provided?
+- Clear and self explanatory.
 
 29. How intuitive was the interface for communicating with users about authentication requests?
+- It was straightforward, I liked the automatic opening message sent on my behalf to save time on repetitive messages.
 
 30. How straightforward was the process to approve or decline an item's authenticity?
+- Easy and instantaneous.
 
 ## Manager User Experience
 
 31. How easily could you:
-    - Allocate items to experts based on expertise and category?
-    - Search and filter the list of experts?
-    - View currently available experts?
+    - Allocate items to experts based on expertise and category? The auto assignment button made it incredibly easy.
+    - Search and filter the list of experts? Easily, typical of any standard filter.
+    - View currently available experts? Easily because of the colour coded calendar.
 
 32. How intuitive was the process for configuring percentage costs for posting items?
+- Simple and straightforward.
 
 33. How useful did you find the weekly cost reports and income graphs?
+- Not useful for me, but I can see if that it would be incredibly important information if I was a business owner/staff member.
 
 34. How straightforward was the process of changing user roles?
+- Easy dropdown.
 
 ## Error Handling and Accessibility
 
 35. What happened when you tried to:
-    - Upload an incomplete auction listing?
-    - Submit an invalid bid?
+    - Upload an incomplete auction listing? I got a warning prompt that stopped the listing from being uploaded.
+    - Submit an invalid bid? Another warning prompt indicating what the problem was.
 
 36. Is all text legible? Are buttons appropriately sized?
+- Yes.
 
 37. How does the website behave when you:
-    - Resize the window
-    - Use it on different screen sizes
-    - Perform rapid interactions
+    - Resize the window: Everything scales down and sometimes the interface changes its layout to be more vertical.
+    - Use it on different screen sizes: It looks mostly the same between desktop and tablet, but for mobile there is more of a layout change. Everything does still fit though.
+    - Perform rapid interactions: I didn't notice any lag and everything worked normally.
 
 38. What do you think of the colour scheme? Is there sufficient contrast?
+- I personally don't like the colour scheme because it doesn't look very professional, but I do think it's appropriate from a contrast perspective.
 
 39. How accessible do you think the site is for users with different needs (colour blindness, screen readers, etc.)?
+- I think everything is set out nicely and easily readable. The site doesn't seem to rely on the colours it's showing. On the calendar, even if there was no colour coding, you could still see who was available/not available by ticks and crosses.
 
 40. Is the site touch-compatible? Why or why not?
+- Yes it is.
 
 ## Performance and Reliability
 
 41. Did you experience any lag or delays when using the site?
+- No, other than slight notification delays by up to a minute.
 
 42. How well did the site handle multiple simultaneous actions?
+- Fine, I didn't notice any slowdown.
 
 43. Did you encounter any crashes or errors during your testing session?
+- No.
 
 ## Overall Impressions
 
 44. What are the things you like about Vintage Vault?
+- I like the logo and the simplicity of the website, it's not overwhelming.
 
 45. What are some things you dislike about the website?
+- I don't like the colour scheme, it makes things feel blocky and unprofessional.
+- I much prefer dark mode interfaces so I don't like the big section of white background on a few of the pages.
 
 46. What features would you add to the site?
+- I'd make it so that when searching for an item, more popular items with lots of watchers show up first. It helps me find the more desirable items for sale.
 
 47. Is there anything you would remove or change on the website?
+- I would make it so you can find your watchlist outside of the dashboard.
 
 48. Any other comments or suggestions for improvement?
+- Adjust the colour scheme.
+- Try to make the background all dark like the heading.

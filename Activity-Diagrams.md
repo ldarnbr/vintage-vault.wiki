@@ -6,7 +6,7 @@ Below are activity diagrams for each of the three key user roles in the Vintage 
 
 This activity diagram outlines the complete interaction flow for a general user on the Vintage Vault platform. General users typically engage by registering or logging in, browsing auctions, viewing items, placing bids, or adding items to a watchlist. They also have the option to create listings and request authentication for their own antiques. The diagram reflects these key actions and decisions, emphasizing a smooth, user-friendly experience tailored for casual users exploring or participating in live auctions.
 
-![General User drawio](https://github.com/user-attachments/assets/16dc3cac-d550-41c6-b6b5-2fb3cd5f44a7)
+![General User Activity Diagram-Page-4 drawio (1)](https://github.com/user-attachments/assets/26dc1eb5-b46c-4708-876f-f78b81dde3b7)
 
 ---
 

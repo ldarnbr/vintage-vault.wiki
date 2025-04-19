@@ -16,7 +16,7 @@ This activity diagram maps the streamlined decision-making process followed by a
 
 After each decision, the expert checks if there are more requests to evaluate. If there are, the flow loops back to the dashboard for continued review. If not, the expert logs out and concludes the session. This diagram reflects a role centered on credibility and trust ensuring listed items meet platform standards before they are available for bidding.
 
-![Expert User Activity Diagram-Page-5 drawio](https://github.com/user-attachments/assets/a647167a-96f9-412d-9c60-1efd95412632)
+![Expert User Activity Diagram-Page-5 drawio](https://github.com/user-attachments/assets/984216a2-b4c6-4d10-a7ef-2d92ed3f6f2a)
 
 ---
 

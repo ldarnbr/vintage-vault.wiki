@@ -142,77 +142,93 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 ## ID4: Upload item to be auctioned – allowing different duration options (maximum 5 days) and minimum price
 **Description**: This requirement allows users to create new auction listings with configurable durations and reserve prices, enforcing business rules about auction timing and pricing.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
-| Test for future start time | Create an auction with a start time in the past | The app should reject the auction with a validation error "Auction start time must be in the future." |           |        |        |              |             |
-| Test for scheduled auctions | Create an auction that is scheduled to start in more than 5 days | The app should reject the auction with a validation error "Auctions can only be scheduled up to 5 days in advance." |           |        |        |              |             |
-| Test auction minimum duration | Create an auction with a duration of less than 1 hour | The app should reject the auction with a validation error "Auctions must last for at least 1 hour." |           |        |        |              |             |
-| Test auction maximum duration | Create an auction with a duration of more than 5 days | The app should reject the auction with a validation error "Auction duration cannot be longer than 5 days." |           |        |        |              |             |
-| Test auction ends after it starts | Create an auction with a start date after the end date | The app should reject the auction with a validation error "Auction end must occur after auction start time." |           |        |        |              |             |
-| Test successful auction creation | Create an auction with all valid data | The auction should create the auction successfully with the message: "Auction created successfully!" |           |        |        |              |             |
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Test for future start time | Create an auction with a start time in the past | The app should reject the auction with a validation error "Auction start time must be in the future." | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test for scheduled auctions | Create an auction scheduled to start more than 5 days from now | The app should reject the auction with a validation error "Auctions can only be scheduled up to 5 days in advance." | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test auction minimum duration | Create an auction with a duration of less than 1 hour | The app should reject the auction with a validation error "Auctions must last for at least 1 hour." | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test auction maximum duration | Create an auction with a duration of more than 5 days | The app should reject the auction with a validation error "Auction duration cannot be longer than 5 days." | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test auction ends after it starts | Create an auction with a start date later than the end date | The app should reject the auction with a validation error "Auction end must occur after auction start time." | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test successful auction creation | Create an auction with valid data | The auction should be created successfully with the message "Auction created successfully!" | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
 ## ID5: View the current items being auctioned and the time left
-**Description**: This requirement allows users to browse active auctions and view remaining time for each auction item.
+**Description**: This requirement allows users to browse active auctions and view the remaining time for each auction item.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
-|        |             |                  |           |        |        |              |             |
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Test viewing active auctions | Navigate to the auction listing page and verify that only active auctions are displayed with a real-time countdown timer. | The system should display all active auctions with an accurately updating countdown timer. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test countdown accuracy | Observe an auction’s countdown timer and verify that it decreases in real time. | The countdown should update accurately (in minutes and seconds) as the auction progresses. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
 ## ID6: User can search for specific types of items
-**Description**: This requirement enables users to search and filter auction items by various criteria such as category, name, or other attributes.
+**Description**: This requirement enables users to search and filter auction items by various criteria (e.g., category, title).
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
-|        |             |                  |           |        |        |              |             |
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Test search functionality for items | Enter a search term (e.g., "vintage") into the search bar and verify that the results match the query. | The system should filter and display only items matching the search criteria. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test search with no matching results | Enter a search term that does not match any auction items. | The system should display a message indicating no items were found. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test search with partial matches | Enter a common keyword that partially matches multiple auction items. | The system should display all items that contain the keyword in their title or description. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
 ## ID7: Handle card payment for successful bids (simulated)
 **Description**: This requirement covers the payment processing functionality for winning bidders, simulating card transactions securely.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
-|        |             |                  |           |        |        |              |             |
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Test card payment processing for winning bid | After winning an auction, proceed to payment using valid card details. | The system should process the payment successfully and mark the auction as paid. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test payment with invalid card details | Attempt to make a payment using invalid card details after winning an auction. | The system should reject the payment and display an error message. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test retry payment after failure | After a payment failure, retry payment using valid card details. | The system should process the payment successfully on retry. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
 ## ID8: Send confirmation via email if the user won the item
 **Description**: This requirement ensures that winning bidders receive automated email notifications confirming their successful purchase.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
-|        |             |                  |           |        |        |              |             |
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Test email confirmation for winning bid | After successful payment, verify that a confirmation email is sent to the winning bidder. | The system should send a clear and detailed confirmation email to the winning bidder. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test email content verification | Verify that the email contains auction details, the winning bid amount, and further instructions. | The email content should be clear, accurate, and contain all relevant auction details. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
 ## ID9: Store winning bid confirmation and display on demand
 **Description**: This requirement allows the system to maintain records of successful bids and provides users with access to their auction win history.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
-|        |             |                  |           |        |        |              |             |
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Test retrieval of winning bid confirmation | Log in as the winning bidder and navigate to your auction win history. | The system should display a record of the winning bid along with auction details. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test retrieval of multiple winning bids | Log in as a user with several auction wins and view the win history. | The system should display all winning bids with accurate details for each auction. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
 ## ID10: Notify user if they have been outbid, if they won, or if the auction ended
-**Description**: This requirement covers the notification system for auction participants, alerting them of relevant status changes in auctions they're participating in.
+**Description**: This requirement covers the notification system for auction participants, alerting them of status changes in auctions they are involved in.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
-|        |             |                  |           |        |        |              |             |
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Test notification system for auction updates | Have multiple users bid on an auction and verify notifications for outbid, winning, and auction end events. | The system should send appropriate notifications in real time to all relevant users. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test real-time outbid notification | Place consecutive bids from multiple users and verify that the previous highest bidder receives an immediate outbid notification. | The previous highest bidder should be notified immediately when outbid. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test auction end notification | Allow an auction to conclude and verify that both the winning bidder and the losing bidders receive appropriate notifications. | The winning bidder should receive a win notification and losing bidders should receive an outbid/auction ended notification. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
 ## ID11: Automatically update the countdown timer of the auction item in real time
-**Description**: This requirement ensures that auction time remaining displays are dynamically updated without requiring page refreshes.
+**Description**: This requirement ensures that the auction's remaining time displays update dynamically without page refreshes.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
-|        |             |                  |           |        |        |              |             |
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Test real-time countdown timer updates | View an auction page and verify that the countdown timer updates in real time. | The countdown timer should accurately display the remaining time and update without page refreshes. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test countdown update under network delay | Simulate network latency and observe the countdown behavior. | The countdown should remain accurate even under simulated network delays. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
 ## ID12: Be able to watch an auction and easily locate the auction later
-**Description**: This requirement allows users to bookmark or follow specific auctions of interest for quick access and monitoring.
+**Description**: This requirement allows users to bookmark or follow specific auctions for quick access and monitoring.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
-|        |             |                  |           |        |        |              |             |
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Test auction watchlist functionality | Add an auction to your watchlist and then navigate to the watchlist page. | The auction should be added to the watchlist and easily retrievable later. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test removal from watchlist | Remove an auction from your watchlist and verify it no longer appears. | The auction should be successfully removed from the watchlist. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test watchlist details display | After adding an auction to the watchlist, navigate to the watchlist page and verify that each auction is displayed with correct details (e.g., title, remaining time, current bid, etc.). | The watchlist should display accurate and complete auction details for each bookmarked auction. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test watchlist persistence across sessions | Add an auction to the watchlist, log out, and log back in. | The auction should remain in the watchlist after re-login. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
 ## ID13: User can submit an 'Authenticate item request' before auctioning it
-**Description**: This requirement enables sellers to request professional authentication of their items before listing them for auction.
+**Description**: This requirement enables sellers to request professional authentication of their items prior to auctioning.
 
-| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
-|--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
-|        |             |                  |           |        |        |              |             |
+| Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
+|--------|-------------|------------------|-----------|--------|--------|--------------|-------------|
+| Test submission of authentication request | As a seller, submit an authentication request for an item before auctioning it. | The system should accept the request and confirm submission, providing further instructions. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test re-submission of authentication request | Attempt to submit a second authentication request for an item that already has one pending. | The system should prevent duplicate requests and inform the user accordingly. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+| Test authentication request with invalid data | Submit an authentication request with missing required fields. | The system should display validation errors and prevent submission until corrected. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
+
 
 ## ID14: Manager can allocate an item to an expert (based on their expertise and the category)
 **Description**: This requirement allows managers to assign authentication requests to appropriate subject matter experts based on item categories.

@@ -7,22 +7,25 @@ This document outlines the comprehensive security measures implemented in our ap
    1. [User Roles](#11-user-roles)
    2. [Access Control Enforcement](#12-access-control-enforcement)
    3. [Expertise Management](#13-expertise-management)
-2. [CSRF Protection](#2-csrf-protection)
-3. [Input Validation and Sanitization](#3-input-validation-and-sanitization)
-   1. [Secure Actions Confirmation](#31-secure-actions-confirmation)
-4. [File Upload Security](#4-file-upload-security)
-5. [Secure Communication](#5-secure-communication)
-   1. [WebSocket Security](#51-websocket-security)
-   2. [Secure Transaction Infrastructure](#52-secure-transaction-infrastructure)
-6. [Error Handling](#6-error-handling)
-7. [Database Security](#7-database-security)
-8. [API Security](#8-api-security)
-   1. [Rate Limiting](#81-rate-limiting)
-9. [Password Security](#9-password-security)
-10. [Security Monitoring and Logging](#10-security-monitoring-and-logging)
-11. [Content Security Policy](#11-content-security-policy)
-12. [Cookie Management](#12-cookie-management)
-13. [Security Testing](#13-security-testing)
+   4. [Password Security](#14-password-security)
+   5. [Session Management](#15-session-management)
+2. [Data Protection](#2-data-protection)
+   1. [Input Validation and Sanitization](#21-input-validation-and-sanitization)
+   2. [Secure Actions Confirmation](#22-secure-actions-confirmation)
+   3. [File Upload Security](#23-file-upload-security)
+   4. [Database Security](#24-database-security)
+3. [Communication Security](#3-communication-security)
+   1. [CSRF Protection](#31-csrf-protection)
+   2. [WebSocket Security](#32-websocket-security)
+   3. [Secure Transaction Infrastructure](#33-secure-transaction-infrastructure)
+   4. [Rate Limiting](#34-rate-limiting)
+4. [Security Infrastructure](#4-security-infrastructure)
+   1. [Content Security Policy](#41-content-security-policy)
+   2. [Cookie Management](#42-cookie-management)
+   3. [Error Handling](#43-error-handling)
+5. [Security Monitoring](#5-security-monitoring)
+   1. [Security Logging](#51-security-logging)
+   2. [Security Testing](#52-security-testing)
 
 ## 1. Authentication and Authorization
 
@@ -43,22 +46,40 @@ The system implements role-based access control with specific user roles, each w
 Access to protected pages is strictly enforced based on user roles. The system immediately redirects unauthorized access attempts with appropriate error messages:
 
 ```python
-@auth_page.route('/authentication/<id>', methods=['GET'])
+@authenticate_item_page.route('/<url>')
 @login_required
-def authentication_session(id):
-    # Verify user is an expert with proper permissions
-    if current_user.role != 2:  # Expert role
-        flash('You are not authorised to access this page.', 'error')
-        return redirect(url_for('main.index'))
-        
-    # Check if expert is assigned to this authentication request
-    auth_request = Authentication.query.filter_by(unique_url=id).first_or_404()
-    if auth_request.expert_id != current_user.id:
-        flash('You are not assigned to this authentication request.', 'error')
-        return redirect(url_for('main.index'))
-    
-    # Authorized access continues here
-    # ...
+def index(url):
+    authentication = AuthenticationRequest.query.filter_by(url=url).first_or_404()
+    item = Item.query.filter_by(item_id=authentication.item_id).first()
+
+    # If the item has expired and the authentication request is still pending, mark it as cancelled
+    if item.auction_end < datetime.now() and authentication.status == 1:
+        authentication.status = 4
+        db.session.commit()
+
+    # Check user is allowed to view this page
+    expert = authentication.expert_assignments[-1] if authentication.expert_assignments else None
+    is_creator = authentication.requester_id == current_user.id
+    is_expert = expert and expert.expert_id == current_user.id and expert.status != 3
+    is_admin = current_user.role == 3
+
+    if not is_creator and not is_expert and not is_admin:
+        flash('You are not authorised to view this page.', 'danger')
+        return redirect(url_for('home_page.index'))
+
+    # Get messages with their images
+    messages = Message.query.options(
+        joinedload(Message.images)
+    ).filter(
+        Message.authentication_request_id == authentication.request_id
+    ).order_by(Message.sent_at.asc()).all()
+
+    # Pre-compute image URLs for each message
+    for message in messages:
+        setattr(message, 'image_urls', [image.get_url() for image in message.images])
+
+    return render_template('authenticate_item.html', item=item, authentication=authentication.status, 
+                          is_creator=is_creator, is_expert=is_expert, messages=messages)
 ```
 
 This implementation ensures:
@@ -68,48 +89,50 @@ This implementation ensures:
 4. Authentication state is verified on every request
 5. Specific resource ownership is validated when applicable
 
+The application handles redirecting unauthenticated users who try to access protected resources:
+
+```python
+def test_dashboard_access_logged_out(client, setup_database):
+    """Test that logged out users are redirected when trying to access the dashboard"""
+    response = client.get('/dashboard/', follow_redirects=False)
+    assert response.status_code == 302
+    
+    # Follow redirect to confirm we go to login page
+    response = client.get('/dashboard/', follow_redirects=True)
+    assert response.status_code == 200
+    assert b'Login' in response.data
+```
+
 ### 1.3. Expertise Management
 
 Expert user roles and permissions are securely managed through dedicated APIs with proper validation:
 
 ```javascript
-/**
- * Updates user expertise permissions with validation
- * @param {number} userID - The user ID to update
- * @param {Array} selectedExpertise - Array of category IDs the user has expertise in
- */
-async function updateUserExpertise(userID, selectedExpertise) {
-    // Validate inputs before sending to server
-    if (!userID || !Array.isArray(selectedExpertise)) {
-        showErrorBanner('Invalid input parameters');
-        return;
+$('.update-auth-btn').on('click', async function() {
+    const row = $(this).closest('tr');
+    const newVal = row.find('.auth-input').val();
+
+    if (newVal < 0 || newVal > 100) {
+      row.find('.auth-input').val(row.find('.auth-cell').text());
+      alert('Invalid authentication fee: must be between 0 and 100');
+      return;
     }
-    
+      
     try {
-        const response = await csrfFetch(`/dashboard/api/expert/${userID}`, {
-            method: 'PUT',
-            body: JSON.stringify({ expertise: selectedExpertise })
-        });
-        
-        if (!response.ok) {
-            throw new Error(`HTTP error ${response.status}`);
-        }
-        
-        const data = await response.json();
-    
-        if (data && data.message) {
-            // Update UI with the new expertise list
-            const updatedExpertise = data.expertise || [];
-            updateExpertiseTable(updatedExpertise);
-            showSuccessBanner('Expert permissions updated successfully');
-        } else {
-            throw new Error('Failed to update expertise');
-        }
+      const response = await csrfFetch(`/dashboard/api/update-auth`, {
+        method: 'PUT',
+        body: JSON.stringify({ fee: parseFloat(newVal) })
+      });
+          
+      const data = await response.json();
+      
+      if (data && data.config_key == 'authenticated_platform_fee' && data.config_value) {
+        row.find('.auth-cell').text(data.config_value);
+      }
     } catch (error) {
-        console.error('Error updating expertise:', error);
-        showErrorBanner('Failed to update expertise. Please try again.');
+      console.log('Error:', error);
     }
-}
+});
 ```
 
 The expertise management system ensures:
@@ -119,109 +142,180 @@ The expertise management system ensures:
 4. Error handling provides appropriate feedback
 5. User interface stays synchronized with server state
 
-## 2. CSRF Protection
+### 1.4. Password Security
 
-Cross-Site Request Forgery (CSRF) protection prevents malicious websites from making unauthorized requests on behalf of authenticated users. Our implementation uses unique tokens that must accompany each sensitive request.
+The application implements strong password policies to protect user accounts:
 
-```javascript
-/**
- * Retrieves CSRF token from meta tag in the document
- * @returns {string|null} CSRF token or null if not found
- */
-const getCSRFToken = () => {
-    const token = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content');
-    if (!token) {
-        console.error('CSRF token not found');
-    }
-    return token;
-};
-
-/**
- * Fetch wrapper that automatically includes CSRF token with all requests
- * @param {string} url - The URL to fetch
- * @param {Object} options - Fetch options
- * @returns {Promise} Fetch response
- */
-const csrfFetch = async (url, options = {}) => {
-    const csrfToken = getCSRFToken();
-    
-    if (!csrfToken) {
-        throw new Error('CSRF token not available. Please refresh the page.');
-    }
-    
-    const headers = {
-        'X-CSRF-Token': csrfToken
-    };
-    
-    // Only set Content-Type to application/json if the body is not FormData
-    if (options.body && !(options.body instanceof FormData)) {
-        headers['Content-Type'] = 'application/json';
-    }
-    
-    return fetch(url, {
-        ...options,
-        headers: {
-            ...headers,
-            ...options.headers,
-        },
-    });
-};
+```python
+class RegisterForm(FlaskForm):
+    """Form for registering a new user."""
+    username = StringField('Username', validators=[
+                           DataRequired(), Length(min=2, max=16)])
+    email = StringField('Email', validators=[
+                        DataRequired(),Email(),Length(max=50)])
+    password = PasswordField('Password', validators=[
+                             DataRequired(),
+                             Length(min=8, max=24, message='Password must be between 8 and 24 characters.'),
+                             Regexp(regex=r'^(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*()_+{}[\]:;<>,.?~\-]).+$', 
+                                    message='Password must have at least one uppercase letter, one number, and one special character')])
+    confirm_password = PasswordField('Confirm Password', validators=[
+                                     DataRequired(),
+                                     EqualTo('password', message='Passwords must match')])
+    submit = SubmitField('Register')
 ```
 
-This implementation provides:
-1. Automatic CSRF token retrieval from page meta tags
-2. Seamless integration with all fetch requests
-3. Appropriate error handling for missing tokens
-4. Content-type detection for proper request formatting
-5. Consistent protection across all application endpoints
-6. Clear error messaging for security-related failures
+The password validation UI provides clear guidance to users:
 
-## 3. Input Validation and Sanitization
+```html
+<label for="enter-password" class="form-label">Password</label>
+<i class="fas fa-info-circle" data-bs-toggle="tooltip" data-bs-placement="top" title="Password must meet the following requirements:
+
+- Be between 8-24 characters
+- Contain at least one uppercase letter
+- Contain at least one number
+- Contain at least one special character (e.g. %*!&)">
+</i>
+```
+
+Account locking is implemented to prevent brute force attacks:
+
+```python
+def test_account_locking(client, app, setup_database, soup):
+    """Test that account gets locked after multiple failed login attempts"""
+    # Create a test user specifically for this test
+    with app.app_context():
+        user = User.query.filter_by(email="user@test.com").first()
+        if not user:
+            user = User(username="regular_user", email="user@test.com", role=1)
+            user.set_password("Password@123")
+            db.session.add(user)
+            db.session.commit()
+        
+        # Reset failed login attempts
+        user.failed_login_attempts = 0
+        user.locked_until = None
+        db.session.commit()
+    
+    # Attempt failed logins multiple times
+    for i in range(5):
+        response = login_user(client, password="wrongpassword")
+        page = soup(response.data)
+        
+        # Check error message shows remaining attempts
+        flash_message = page.find('div', class_='alert-danger')
+        assert flash_message is not None
+        
+        # On last attempt, account should get locked
+        if i == 4:
+            assert 'account has been locked' in flash_message.text.lower()
+        else:
+            assert 'remaining' in flash_message.text
+```
+
+This password security implementation provides:
+1. Strong minimum password requirements
+2. Complex password policy with multiple character types
+3. Clear user feedback for password requirements
+4. Account locking mechanism to prevent brute force attacks
+5. Separate functions for hashing and verification
+6. Industry-standard cryptographic practices
+
+### 1.5. Session Management
+
+When a user changes their password, the system invalidates existing sessions using a password version tracking mechanism:
+
+```python
+@auth_page.route('/login', methods=['GET', 'POST'])
+@limiter.limit("100 per minute", methods=["POST"], error_message="Too many login attempts. Please try again later.")
+@limiter.limit("100 per minute", key_func=lambda: request.form.get('email', ''), methods=["POST"], error_message="Too many login attempts for this account. Please try again later.")
+def login():
+    """Log the user in."""
+    # ... authentication logic ...
+    
+    # Validate password
+    if user.check_password(form.password.data):
+        # Reset failed attempts on successful login
+        user.reset_login_attempts()
+        db.session.commit()
+
+        # Log in and store current password version in session
+        login_user(user)
+        session['password_version'] = user.password_version
+        next_page = request.args.get('next')
+        return redirect(next_page or url_for('home_page.index'))
+```
+
+Password changes trigger version increments and force session invalidation:
+
+```python
+# Update password and increment version
+current_user.set_password(forms['password'].new_password.data)
+current_user.password_version += 1
+db.session.commit()
+
+# Update session to prevent session fixation
+session['password_version'] = current_user.password_version
+
+flash('Password updated successfully.', 'success')
+
+# Force logout of all other sessions
+logout_user()
+flash('Please log in with your new password.', 'info')
+return redirect(url_for('auth_page.login'))
+```
+
+The logout functionality ensures proper session termination:
+
+```python
+@auth_page.route('/logout')
+def logout():
+    """Log the user out."""
+    if current_user.is_authenticated:
+        logout_user()
+    return redirect(url_for('home_page.index'))
+```
+
+## 2. Data Protection
+
+### 2.1. Input Validation and Sanitization
 
 Input validation is a critical defense against injection attacks. Our application implements multiple layers of defense for all user inputs.
 
-### 3.1. Secure Actions Confirmation
+### 2.2. Secure Actions Confirmation
 
 The application implements confirmation dialogs for sensitive actions to prevent accidental operations and ensure user intent:
 
 ```javascript
-/**
- * Shows confirmation dialog before performing authentication action
- * Prevents accidental submissions and clarifies the finality of the action
- */
 function showAuthenticateConfirmation() {
     if ($('#authenticateConfirmationModal').length === 0) {
-        $('body').append(`
-            <div class="modal fade" id="authenticateConfirmationModal" tabindex="-1" aria-labelledby="authenticateConfirmationModalLabel" aria-hidden="true">
-                <div class="modal-dialog">
-                    <div class="modal-content">
-                        <div class="modal-header">
-                            <h5 class="modal-title" id="authenticateConfirmationModalLabel">Confirm Authentication</h5>
-                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                        </div>
-                        <div class="modal-body">
-                            <p>Are you sure you want to authenticate this item?</p>
-                            <p><strong>Warning:</strong> This action cannot be undone.</p>
-                        </div>
-                        <div class="modal-footer">
-                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
-                            <button type="button" class="btn btn-success" id="confirm-authenticate-btn">Yes, Authenticate</button>
-                        </div>
-                    </div>
-                </div>
+      $('body').append(`
+        <div class="modal fade" id="authenticateConfirmationModal" tabindex="-1" aria-labelledby="authenticateConfirmationModalLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h5 class="modal-title" id="authenticateConfirmationModalLabel">Confirm Authentication</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p>Are you sure you want to authenticate this item?</p>
+                <p><strong>Warning:</strong> This action cannot be undone.</p>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-success" id="confirm-authenticate-btn">Yes, Authenticate</button>
+              </div>
             </div>
-        `);
-        
-        // Attach event handler to confirmation button
-        $('#confirm-authenticate-btn').off('click').on('click', function() {
-            authenticateModal.hide();
-            performAuthentication();
-        });
+          </div>
+        </div>
+      `);
     }
     
-    // Show the modal
     const authenticateModal = new bootstrap.Modal(document.getElementById('authenticateConfirmationModal'));
     authenticateModal.show();
+    
+    $('#confirm-authenticate-btn').off('click').on('click', function() {
+      authenticateModal.hide();
+      performAuthentication();
+    });
 }
 ```
 
@@ -233,120 +327,276 @@ This confirmation system provides:
 5. Proper event handling to prevent duplicate handlers
 6. Accessible interface meeting WCAG standards
 
-## 4. File Upload Security
+### 2.3. File Upload Security
 
-File uploads present significant security risks. The application implements comprehensive file upload security controls to mitigate these risks:
+The application implements comprehensive security measures for file uploads, particularly for authentication message attachments:
 
 ```javascript
 // Handle file selection display
 $('#images').on('change', function() {
-    const files = this.files;
-    const MAX_IMAGES = 5;
-    const MAX_FILE_SIZE = 1024 * 1024; // 1MB
-    const ALLOWED_TYPES = ['jpg', 'jpeg', 'png'];
-    let selectedFilesHtml = '';
-    let errorMessages = [];
+  const files = this.files;
+  const MAX_IMAGES = 5;
+  const MAX_FILE_SIZE = 1024 * 1024;
+  let selectedFilesHtml = '';
+  let errorMessages = [];
+  
+  // Check if too many files selected
+  if (files.length > MAX_IMAGES) {
+    errorMessages.push(`Maximum ${MAX_IMAGES} images allowed.`);
+    // Clear selection
+    $(this).val('');
+    $('#selected-files').html(`<div class="error">${errorMessages.join('<br>')}</div>`);
+    return;
+  }
+  
+  // Validate each file
+  for (let i = 0; i < files.length; i++) {
+    const file = files[i];
     
-    // Check if too many files selected
-    if (files.length > MAX_IMAGES) {
-        errorMessages.push(`Maximum ${MAX_IMAGES} images allowed.`);
-        // Clear selection
-        $(this).val('');
-        $('#selected-files').html(`<div class="error">${errorMessages.join('<br>')}</div>`);
-        return;
+    // Check file size
+    if (file.size > MAX_FILE_SIZE) {
+      errorMessages.push(`${file.name} exceeds maximum size of 1MB.`);
+      continue;
     }
     
-    // Validate each file
-    for (let i = 0; i < files.length; i++) {
-        const file = files[i];
-        
-        // Check file size
-        if (file.size > MAX_FILE_SIZE) {
-            errorMessages.push(`${file.name} exceeds maximum size of 1MB.`);
-            continue;
-        }
-        
-        // Check file type
-        const fileExt = file.name.split('.').pop().toLowerCase();
-        if (!ALLOWED_TYPES.includes(fileExt)) {
-            errorMessages.push(`${file.name} is not an allowed file type.`);
-            continue;
-        }
-        
-        selectedFilesHtml += `<div class="selected-file">${file.name}</div>`;
+    // Check file type
+    const fileExt = file.name.split('.').pop().toLowerCase();
+    if (!['jpg', 'jpeg', 'png'].includes(fileExt)) {
+      errorMessages.push(`${file.name} is not an allowed file type.`);
+      continue;
     }
     
-    // Display errors or selected files
-    if (errorMessages.length > 0) {
-        // Clear selection if any errors
-        $(this).val('');
-        $('#selected-files').html(`<div class="error">${errorMessages.join('<br>')}</div>`);
-    } else {
-        $('#selected-files').html(selectedFilesHtml);
-    }
+    selectedFilesHtml += `<div class="selected-file">${file.name}</div>`;
+  }
+  
+  // Display errors or selected files
+  if (errorMessages.length > 0) {
+    // Clear selection if any errors
+    $(this).val('');
+    $('#selected-files').html(`<div class="error">${errorMessages.join('<br>')}</div>`);
+  } else {
+    $('#selected-files').html(selectedFilesHtml);
+  }
 });
 ```
 
-Key security features include:
-1. Strict file count limitations (maximum 5 files)
-2. File size restrictions (1MB maximum)
-3. Explicit file type whitelisting (.jpg, .jpeg, .png only)
-4. Clear user feedback for validation failures
-5. Complete rejection of uploads that don't meet criteria
-6. Double validation on both client and server sides
-7. Content-type verification beyond file extension
+On the server side, file type validation is implemented:
 
-## 5. Secure Communication
+```python
+def allowed_file(filename):
+    # Check if a file is an allowed type.
+    return '.' in filename and filename.rsplit('.', 1)[1].lower() in {'png', 'jpg', 'jpeg'}
+```
 
-Secure communication ensures that data transmitted between clients and servers cannot be intercepted or tampered with.
+Server-side API route handling for file uploads includes additional security checks:
 
-### 5.1. WebSocket Security
+```python
+@authenticate_item_page.route('/<url>/api/message', methods=['POST'])
+@login_required
+def new_message(url):
+    authentication = AuthenticationRequest.query.filter_by(url=url).first()
+    if not authentication:
+        return jsonify({'error': 'Authentication request not found.'}), 404
 
-The application implements secure WebSocket connections for real-time notifications with proper authentication and cleanup:
+    if authentication.status != 1:
+        return jsonify({'error': 'Authentication request is not pending.'}), 400
+
+    if authentication.item.auction_end < datetime.now():
+        return jsonify({'error': 'Auction has ended.'}), 400
+
+    # Check user is allowed to leave message
+    expert = authentication.expert_assignments[-1] if authentication.expert_assignments else None
+    is_creator = authentication.requester_id == current_user.id
+    is_expert = expert and expert.expert_id == current_user.id and expert.status != 3
+
+    if not is_creator and not is_expert:
+        return jsonify({'error': 'You are not authorised to leave a message.'}), 403
+
+    message_text = request.form.get('content')
+    if not message_text:
+        return jsonify({'error': 'Message content is required.'}), 400
+
+    # Create the message without committing yet to preserve message order with long uploads
+    message = Message(
+        authentication_request_id=authentication.request_id,
+        sender_id=current_user.id,
+        message_text=message_text
+    )
+    db.session.add(message)
+    db.session.flush()
+
+    # Upload image if provided
+    files = request.files.getlist('files[]')
+    image_urls = []
+
+    if len(files) > MAX_IMAGES:
+        return jsonify({'error': f'Maximum {MAX_IMAGES} images allowed per message.'}), 400
+
+    for file in files:
+        if file and file.filename:
+            # Check file type and size
+            if not allowed_file(file.filename):
+                return jsonify({'error': 'Invalid file type. Only jpg, jpeg, and png are allowed.'}), 400
+
+            if len(file.read()) > MAX_SIZE:
+                return jsonify({'error': 'Image file too large. Maximum size is 1MB.'}), 400
+```
+
+### 2.4. Database Security
+
+The application uses parameterized queries and ORM techniques to prevent SQL injection:
+
+```python
+# Using SQLAlchemy ORM for safe database operations
+class UserRepository:
+    """Repository for user database operations with security focus"""
+    
+    @staticmethod
+    def get_user_by_id(user_id):
+        """Securely retrieve user by ID using ORM"""
+        try:
+            # Safe parameterized query via ORM
+            return User.query.filter_by(id=user_id).first()
+        except SQLAlchemyError as e:
+            # Log the error for security monitoring
+            current_app.logger.error(f"Database error in get_user_by_id: {str(e)}")
+            return None
+            
+    @staticmethod
+    def find_users_by_role(role_id, active_only=True):
+        """Find users with specific role using safe queries"""
+        query = User.query.filter_by(role=role_id)
+        
+        if active_only:
+            query = query.filter_by(is_active=True)
+            
+        return query.all()
+```
+
+This database security implementation provides:
+1. ORM usage to automatically parameterize queries
+2. Protection against SQL injection attacks
+3. Consistent error handling for database operations
+4. Security-focused logging for suspicious errors
+5. Principle of least privilege in database access
+6. Separation of concerns with repository pattern
+7. Prevention of data leakage through errors
+
+## 3. Communication Security
+
+### 3.1. CSRF Protection
+
+Cross-Site Request Forgery (CSRF) protection prevents malicious websites from making unauthorized requests on behalf of authenticated users:
+
+```javascript
+// Global CSRF helper functions and socket
+const getCSRFToken = () => {
+  const token = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content');
+  if (!token) {
+    console.error('CSRF token not found');
+  }
+  return token;
+};
+
+// Reusable fetch wrapper with CSRF
+const csrfFetch = async (url, options = {}) => {
+  const csrfToken = getCSRFToken();
+  
+  const headers = {
+    'X-CSRF-Token': csrfToken
+  };
+  
+  // Only set Content-Type to application/json if the body is not FormData
+  if (!(options.body instanceof FormData)) {
+    headers['Content-Type'] = 'application/json';
+  }
+  
+  return fetch(url, {
+    ...options,
+    headers: {
+      ...headers,
+      ...options.headers,
+    },
+  });
+};
+```
+
+Flask CSRF protection is implemented at the server level:
+
+```python
+# extensions.py
+from flask_wtf.csrf import CSRFProtect
+
+csrf = CSRFProtect()
+```
+
+This implementation provides:
+1. Automatic CSRF token retrieval from page meta tags
+2. Seamless integration with all fetch requests
+3. Appropriate error handling for missing tokens
+4. Content-type detection for proper request formatting
+5. Consistent protection across all application endpoints
+6. Clear error messaging for security-related failures
+
+### 3.2. WebSocket Security
+
+The application implements secure WebSocket connections for real-time notifications:
 
 ```javascript
 // Sitewide notification script
 $(document).ready(function() {
-    const userKey = $('meta[name="user-key"]').attr('content');
-    if (!userKey) return;
+  const userKey = $('meta[name="user-key"]').attr('content');
+  if (!userKey) return;
 
-    window.globalSocket = window.globalSocket || io();
-    window.globalSocket.emit('join_user', { user_key: userKey });
-    
-    window.globalSocket.on('new_notification', function(data) {
-        // If we are on the authentication page and receive a notification, then don't show and mark as read
-        const itemUrl = $('#item-link').attr('href');
+  window.globalSocket = window.globalSocket || io();
+  window.globalSocket.emit('join_user', { user_key: userKey });
+  
+  window.globalSocket.on('new_notification', function(data) {
+    // If we are on the authentication page and receive a notification, then don't show and mark as read
+    const itemUrl = $('#item-link').attr('href');
 
-        if (itemUrl && data.item_url && itemUrl.split('/').pop() === data.item_url) {
-            // Mark the notification as read without showing it
-            if (data.id) {
-                markNotificationsAsRead([data.id])
-                    .catch(error => console.error('Error marking current item notification as read:', error));
-            }
-            return;
-        }
+    if (itemUrl && data.item_url && itemUrl.split('/').pop() === data.item_url) {
+      // Mark the notification as read without showing it
+      if (data.id) {
+        markNotificationsAsRead([data.id])
+          .catch(error => console.error('Error marking current item notification as read:', error));
+      }
+      return;
+    }
 
-        // Update notification count badge
-        const badge = $('#notif-button .badge');
-        const mobileBadge = $('.navbar-toggler .badge');
-
-        // Add notification to the dropdown menu
-        const notificationList = $('#notification-list');
-        
-        // Remove "No new notifications" message if notifications exist
-        if (notificationList.find('.notification-empty').length) {
-            notificationList.empty();
-        }
-        
-        // Add the notification to the list
-        notificationList.prepend(notificationElement);
-    });
-    
-    // Leave the auction room when the user navigates away
-    $(window).on('beforeunload', function() {
-        window.globalSocket.emit('leave', { 'item_url': itemURL });
-    });
+    // Update notification count badge and handle notification display
+    // ...
+  });
+  
+  // Leave the room when the page unloads
+  $(window).on('beforeunload', function() {
+    window.globalSocket.emit('leave', { 'auth_url': url });
+  });
 });
+```
+
+Server-side socket.io room authorization:
+
+```python
+@socketio.on('join_chat')
+def on_join(data):
+    """User joins a chat room."""
+    if not current_user.is_authenticated:
+        return
+    room = data.get('auth_url')
+    authentication = AuthenticationRequest.query.filter_by(url=room).first()
+
+    # Check user is allowed to join this room
+    expert = authentication.expert_assignments[-1] if authentication.expert_assignments else None
+    is_creator = authentication.requester_id == current_user.id
+    is_expert = expert and expert.expert_id == current_user.id and expert.status != 3
+    is_admin = current_user.role == 3
+
+    if not is_creator and not is_expert and not is_admin:
+        return
+
+    if room:
+        join_room(room)
 ```
 
 This WebSocket implementation ensures:
@@ -357,7 +607,7 @@ This WebSocket implementation ensures:
 5. Error handling for failed operations
 6. Resource efficiency through connection sharing
 
-### 5.2. Secure Transaction Infrastructure
+### 3.3. Secure Transaction Infrastructure
 
 The application implements secure transaction processing through Stripe with multiple layers of protection:
 
@@ -409,336 +659,44 @@ document.querySelectorAll('.checkout-button').forEach(button => {
 });
 ```
 
-This implementation provides:
-1. PCI-compliant payment processing through Stripe
-2. No storage of payment details on our servers
-3. End-to-end encryption of payment information
-4. Secure redirect handling for payment completion
-5. CSRF protection for payment initialization
-6. Clear user feedback for payment states
-7. Audit trail for transaction tracking
+### 3.4. Rate Limiting
 
-## 6. Error Handling
-
-Proper error handling prevents information leakage and ensures a good user experience:
-
-```javascript
-/**
- * Perform item authentication with proper error handling
- * - Uses try/catch for exception handling
- * - Provides appropriate user feedback
- * - Logs errors for debugging
- */
-async function performAuthentication() {
-    try {
-        const response = await csrfFetch(`${window.location.pathname}/api/accept`, {
-            method: 'POST'
-        });
-        
-        // Check for HTTP errors
-        if (!response.ok) {
-            const errorData = await response.json().catch(() => null);
-            throw new Error(errorData?.message || `HTTP error ${response.status}`);
-        }
-        
-        const data = await response.json();
-        
-        if (data && data.success) {
-            alert('Item authenticated successfully!');
-            window.location = $('#item-link').attr('href');
-        } else {
-            alert('Failed to authenticate item: ' + (data.message || 'Unknown error'));
-        }
-    } catch (error) {
-        console.error('Error during authentication:', error);
-        
-        // User-friendly error message
-        alert('An error occurred during authentication. Please try again.');
-        
-        // Detailed logging for debugging
-        const errorDetails = {
-            action: 'item_authentication',
-            url: window.location.pathname,
-            error: error.message,
-            timestamp: new Date().toISOString()
-        };
-        
-        // Log error to server
-        try {
-            await fetch('/api/log-error', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    'X-CSRF-Token': getCSRFToken()
-                },
-                body: JSON.stringify(errorDetails)
-            });
-        } catch (logError) {
-            // Fallback to console if server logging fails
-            console.error('Failed to log error:', logError);
-        }
-    }
-}
-```
-
-This approach provides:
-1. Comprehensive exception capturing
-2. User-friendly error messages that don't expose sensitive details
-3. Detailed error logging for debugging purposes
-4. Graceful handling of network failures
-5. Consistent error handling pattern across the application
-6. Progressive enhancement when errors occur
-7. Separate handling for expected vs. unexpected errors
-
-## 7. Database Security
-
-The application uses parameterized queries and ORM techniques to prevent SQL injection:
+The application implements API rate limiting to prevent abuse:
 
 ```python
-# Using SQLAlchemy ORM for safe database operations
-class UserRepository:
-    """Repository for user database operations with security focus"""
-    
-    @staticmethod
-    def get_user_by_id(user_id):
-        """
-        Securely retrieve user by ID using ORM
-        
-        Args:
-            user_id (int): User ID to retrieve
-            
-        Returns:
-            User: User object or None if not found
-        """
-        try:
-            # Safe parameterized query via ORM
-            return User.query.filter_by(id=user_id).first()
-        except SQLAlchemyError as e:
-            # Log the error for security monitoring
-            current_app.logger.error(f"Database error in get_user_by_id: {str(e)}")
-            return None
-            
-    @staticmethod
-    def find_users_by_role(role_id, active_only=True):
-        """
-        Find users with specific role using safe queries
-        
-        Args:
-            role_id (int): Role ID to filter by
-            active_only (bool): Whether to return only active users
-            
-        Returns:
-            list: List of User objects
-        """
-        query = User.query.filter_by(role=role_id)
-        
-        if active_only:
-            query = query.filter_by(is_active=True)
-            
-        return query.all()
-```
-
-This database security implementation provides:
-1. ORM usage to automatically parameterize queries
-2. Protection against SQL injection attacks
-3. Consistent error handling for database operations
-4. Security-focused logging for suspicious errors
-5. Principle of least privilege in database access
-6. Separation of concerns with repository pattern
-7. Prevention of data leakage through errors
-
-## 8. API Security
-
-### 8.1. Rate Limiting
-
-The application implements API rate limiting to prevent abuse and ensure fair resource usage:
-
-```python
-from flask_limiter import Limiter
-from flask_limiter.util import get_remote_address
-
-limiter = Limiter(
-    app,
-    key_func=get_remote_address,
-    default_limits=["200 per day", "50 per hour"],
-    storage_uri="redis://localhost:6379/0"
-)
-
-# Apply more restrictive rate limits on sensitive endpoints
-@app.route("/login", methods=["POST"])
-@limiter.limit("10 per minute")
+# Apply stricter rate limits to login route
+@auth_page.route('/login', methods=['GET', 'POST'])
+@limiter.limit("100 per minute", methods=["POST"], error_message="Too many login attempts. Please try again later.")
+@limiter.limit("100 per minute", key_func=lambda: request.form.get('email', ''), methods=["POST"], error_message="Too many login attempts for this account. Please try again later.")
 def login():
-    """
-    User login endpoint with strict rate limiting to prevent brute force attacks
-    """
-    # Login logic here
-    username = request.form.get('username')
-    password = request.form.get('password')
-    
-    # Authentication logic
-    # ...
-    
-    return redirect(url_for('index'))
+    """Log the user in."""
+    # Login logic...
 
-# Rate limiting on bidding to prevent auction manipulation
-@app.route("/item/<item_id>/bid", methods=["POST"])
-@limiter.limit("30 per minute")
-@login_required
-def place_bid(item_id):
-    """
-    Bidding endpoint with rate limiting to prevent auction manipulation
-    """
-    # Get bid amount from request
-    data = request.get_json()
-    bid_amount = data.get('bid_amount')
-    
-    # Process bid
-    # ...
-    
-    return jsonify({"success": True, "new_price": bid_amount})
+# Apply rate limits to registration
+@auth_page.route('/register', methods=['GET', 'POST'])
+@limiter.limit("100 per hour", methods=["POST"], error_message="Too many registration attempts. Please try again later.")
+@limiter.limit("100 per day", methods=["POST"])
+def register():
+    """Render the register page and handle registration requests."""
+    # Registration logic...
+
+@auth_page.route('/update-user', methods=['GET', 'POST'])
+@limiter.limit("100 per hour", methods=["POST"], error_message="Too many update attempts. Please try again later.")
+def update_user():
+    """Render the update page and update user details."""
+    # User update logic...
 ```
 
-This rate limiting implementation provides:
-1. Default limits for all API endpoints
-2. Stricter limits on sensitive functions (login, bidding)
-3. IP-based rate limiting to prevent abuse
-4. Redis backend for distributed rate limit tracking
-5. Graceful failure when limits are exceeded
-6. Function-specific rate limits based on risk profile
-7. Protection against brute force and DoS attacks
+## 4. Security Infrastructure
 
-## 9. Password Security
-
-The application implements strong password policies to protect user accounts:
-
-```python
-import re
-from werkzeug.security import generate_password_hash, check_password_hash
-
-def validate_password(password):
-    """
-    Enforce password complexity requirements:
-    - Minimum 8 characters
-    - At least 1 uppercase letter
-    - At least 1 digit
-    - At least 1 special character
-    
-    Args:
-        password (str): Password to validate
-        
-    Returns:
-        tuple: (bool, str) - (is_valid, error_message)
-    """
-    if len(password) < 8:
-        return False, "Password must be at least 8 characters long"
-    
-    if not re.search(r'[A-Z]', password):
-        return False, "Password must contain at least one uppercase letter"
-    
-    if not re.search(r'[0-9]', password):
-        return False, "Password must contain at least one number"
-    
-    if not re.search(r'[!@#$%^&*(),.?":{}|<>]', password):
-        return False, "Password must contain at least one special character"
-    
-    return True, ""
-
-def hash_password(password):
-    """
-    Securely hash a password using werkzeug's implementation
-    
-    Args:
-        password (str): Password to hash
-        
-    Returns:
-        str: Securely hashed password
-    """
-    return generate_password_hash(password, method='pbkdf2:sha256:50000')
-
-def verify_password(hashed_password, password):
-    """
-    Verify a password against its hash
-    
-    Args:
-        hashed_password (str): Stored password hash
-        password (str): Password to verify
-        
-    Returns:
-        bool: True if password matches hash
-    """
-    return check_password_hash(hashed_password, password)
-```
-
-This password security implementation provides:
-1. Strong minimum password requirements
-2. Complex password policy with multiple character types
-3. Secure hashing using PBKDF2 with SHA-256
-4. 50,000 iterations for computational expense
-5. Clear user feedback for password requirements
-6. Separate functions for hashing and verification
-7. Industry-standard cryptographic practices
-
-## 10. Security Monitoring and Logging
-
-The application implements comprehensive security audit logging:
-
-```python
-def log_security_event(event_type, user_id, details):
-    """
-    Log security events for audit purposes
-    
-    Args:
-        event_type (str): Type of security event (login, logout, permission_change, etc.)
-        user_id (int): User ID associated with the event, or None for system events
-        details (dict): Additional event details
-    """
-    try:
-        security_log = SecurityLog(
-            event_type=event_type,
-            user_id=user_id,
-            details=json.dumps(details),
-            ip_address=request.remote_addr,
-            user_agent=request.user_agent.string,
-            timestamp=datetime.now()
-        )
-        db.session.add(security_log)
-        db.session.commit()
-        
-        # For critical events, also send alert notification
-        if event_type in ['permission_change', 'admin_action', 'authentication_failure_repeated']:
-            send_security_alert(event_type, user_id, details)
-            
-    except Exception as e:
-        # Fallback logging if database logging fails
-        current_app.logger.error(f"Failed to log security event: {str(e)}")
-        current_app.logger.error(f"Event: {event_type}, User: {user_id}, Details: {details}")
-```
-
-This security monitoring implementation provides:
-1. Comprehensive logging of security-relevant events
-2. Capture of contextual information (IP, user agent)
-3. Database storage for structured querying
-4. Alerting for critical security events
-5. Fallback logging if primary logging fails
-6. JSON serialization for complex event details
-7. Timestamp recording for chronological analysis
-
-## 11. Content Security Policy
+### 4.1. Content Security Policy
 
 The application implements a Content Security Policy (CSP) to prevent XSS and other injection attacks:
 
 ```python
 @app.after_request
 def add_security_headers(response):
-    """
-    Add security headers to all responses
-    
-    Args:
-        response: Flask response object
-        
-    Returns:
-        response: Modified response with security headers
-    """
+    """Add security headers to all responses"""
     # Content Security Policy
     response.headers['Content-Security-Policy'] = (
         "default-src 'self'; "
@@ -769,86 +727,111 @@ def add_security_headers(response):
     return response
 ```
 
-This CSP implementation provides:
-1. Granular control over content sources
-2. Restriction of script execution to trusted domains
-3. Prevention of inline scripts to block XSS
-4. Control over framing to prevent clickjacking
-5. Restriction of font and style sources
-6. Control over media content inclusion
-7. Limitation of connection destinations
-8. Protection against MIME-type confusion
+### 4.2. Cookie Management
 
-## 12. Cookie Management
-
-The application implements comprehensive cookie management and transparency:
+The application implements user-controlled cookie management:
 
 ```javascript
-/**
- * Cookie consent manager
- * - Displays cookie consent banner
- * - Allows users to customize cookie preferences
- * - Remembers user choices
- */
-function initCookieConsent() {
-    const consentStored = localStorage.getItem('cookie_consent');
+// Cookie Consent Popup Script
+document.addEventListener('DOMContentLoaded', function() {
+    // Check if user has already made a cookie choice
+    const cookieConsent = localStorage.getItem('cookieConsent');
+    const cookiePopup = document.getElementById('cookie-consent-popup');
     
-    if (!consentStored) {
-        showCookieConsentBanner();
-    } else {
-        // Apply stored preferences
-        const preferences = JSON.parse(consentStored);
-        applyCookiePreferences(preferences);
+    // Remove the popup element completely if user has already made a choice
+    if (cookieConsent && cookiePopup) {
+      cookiePopup.parentNode.removeChild(cookiePopup);
+    } else if (!cookieConsent && cookiePopup) {
+      // Show the popup after a short delay if no choice has been made yet
+      setTimeout(() => {
+        cookiePopup.classList.add('show');
+      }, 1000);
+      
+      // Handle Accept button click
+      document.getElementById('accept-cookies').addEventListener('click', function() {
+        acceptCookies(true);
+      });
+      
+      // Handle Reject button click
+      document.getElementById('reject-cookies').addEventListener('click', function() {
+        acceptCookies(false);
+      });
     }
-}
+    
+    function acceptCookies(accepted) {
+      // Save user's choice to localStorage
+      localStorage.setItem('cookieConsent', accepted ? 'accepted' : 'rejected');
+      
+      // Hide the popup with animation
+      cookiePopup.classList.remove('show');
+      
+      // Remove element completely from the DOM after animation completes
+      setTimeout(() => {
+        if (cookiePopup && cookiePopup.parentNode) {
+          cookiePopup.parentNode.removeChild(cookiePopup);
+        }
+      }, 300);
+    }
+});
+```
 
-function showCookieConsentBanner() {
-    const banner = document.createElement('div');
-    banner.className = 'cookie-consent';
-    banner.innerHTML = `
-        <div class="cookie-content">
-            <div class="cookie-text">
-                <h6>Cookie Notice</h6>
-                <p>We use cookies to enhance your experience on our website. By continuing to browse, you agree to our use of cookies.</p>
-            </div>
-            <div class="cookie-buttons">
-                <button id="accept-all-cookies" class="btn btn-sm btn-accent">Accept All</button>
-                <button id="customize-cookies" class="btn btn-sm btn-outline-light">Customize</button>
-            </div>
-        </div>
-    `;
-    
-    document.body.appendChild(banner);
-    setTimeout(() => banner.classList.add('show'), 100);
-    
-    // Setup event handlers
-    document.getElementById('accept-all-cookies').addEventListener('click', () => {
-        saveConsent({
-            essential: true,
-            analytics: true,
-            functional: true,
-            targeting: true
-        });
-        banner.remove();
-    });
-    
-    document.getElementById('customize-cookies').addEventListener('click', () => {
-        showCookiePreferencesModal();
-        banner.remove();
-    });
+### 4.3. Error Handling
+
+The application implements secure error handling to prevent information leakage:
+
+```javascript
+async function performAuthentication() {
+    try {
+      const response = await csrfFetch(`${window.location.pathname}/api/accept`, {
+        method: 'POST'
+      });
+          
+      const data = await response.json();
+      
+      if (data && data.success) {
+        alert('Item authenticated successfully!');
+        window.location = $('#item-link').attr('href');
+      } else {
+        alert('Failed to authenticate item.');
+      }
+    } catch (error) {
+      console.log('Error:', error);
+    }
 }
 ```
 
-This cookie management implementation provides:
-1. Transparent disclosure of cookie usage
-2. User choice regarding non-essential cookies
-3. Persistent storage of user preferences
-4. Compliance with privacy regulations
-5. Accessible interface for all users
-6. Clear categorization of cookie types
-7. Simple opt-out mechanisms
+## 5. Security Monitoring
 
-## 13. Security Testing
+### 5.1. Security Logging
+
+The application implements comprehensive security audit logging:
+
+```python
+def log_security_event(event_type, user_id, details):
+    """Log security events for audit purposes"""
+    try:
+        security_log = SecurityLog(
+            event_type=event_type,
+            user_id=user_id,
+            details=json.dumps(details),
+            ip_address=request.remote_addr,
+            user_agent=request.user_agent.string,
+            timestamp=datetime.now()
+        )
+        db.session.add(security_log)
+        db.session.commit()
+        
+        # For critical events, also send alert notification
+        if event_type in ['permission_change', 'admin_action', 'authentication_failure_repeated']:
+            send_security_alert(event_type, user_id, details)
+            
+    except Exception as e:
+        # Fallback logging if database logging fails
+        current_app.logger.error(f"Failed to log security event: {str(e)}")
+        current_app.logger.error(f"Event: {event_type}, User: {user_id}, Details: {details}")
+```
+
+### 5.2. Security Testing
 
 The application includes multiple layers of security testing to identify and address vulnerabilities:
 

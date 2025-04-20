@@ -19,6 +19,7 @@ Welcome to Vintage Vault's Manager User Guide. As a manager on our platform, you
    - [Viewing Pending Requests](#viewing-pending-requests)
    - [Assigning Experts](#assigning-experts)
    - [Bulk Auto-Assignment](#bulk-auto-assignment)
+   - [Viewing Authentication Chat Logs](#viewing-authentication-chat-logs)
 5. [Platform Statistics and Configuration](#5-platform-statistics-and-configuration)
    - [Monitoring Platform Performance](#monitoring-platform-performance)
    - [Revenue Analysis](#revenue-analysis)
@@ -208,6 +209,28 @@ This feature saves time when dealing with many authentication requests.
 
 ![image](https://github.com/user-attachments/assets/1273cad1-b40e-44d2-ba9c-2a318b5ac80a)
 ![image](https://github.com/user-attachments/assets/097bef71-9a85-4c91-b9bb-0cd603b5bbd4)
+
+### Viewing Authentication Chat Logs
+
+As a manager, you have access to view the communication between experts and sellers during the authentication process:
+
+1. Navigate to any item that has requested authentication by either:
+   - Clicking on the item from the Authentication Requests tab in your dashboard
+   - Searching for the item directly through the platform
+2. On the item details page, locate and click the "Click to view authentication request" button
+3. View the complete chat history between the expert and seller, including:
+   - All messages exchanged
+   - Images and documents shared for authentication
+   - Authentication decisions and reasoning
+
+While managers can view these chat logs for oversight and quality control purposes, note that you cannot participate in these conversations or make authentication decisions yourself. This view-only access helps you:
+
+- Monitor the quality of expert assessments
+- Resolve disputes between sellers and experts
+- Ensure authentication processes follow platform standards
+- Identify training opportunities for experts
+
+![image](https://github.com/user-attachments/assets/22942d0d-7aa4-42ac-8f10-007d260b331c)
 
 ## 5. Platform Statistics and Configuration
 

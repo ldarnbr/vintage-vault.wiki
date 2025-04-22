@@ -1,7 +1,7 @@
 
 
 ![implementation diagram](https://imgur.com/nZX6cio.png)
-![deployment diagram](https://imgur.com/fSTDFTg.png)
+![deployment diagram](https://imgur.com/rDXJqZu.png)
 
 # Technical Architecture
 

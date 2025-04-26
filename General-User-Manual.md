@@ -111,7 +111,7 @@ Your dashboard is for checking all your activities on the platform.
    - Items you're bidding on
    - Items you're watching
 
-![image](https://github.com/user-attachments/assets/6a8e64d2-760e-4b7a-a27a-cc86d5e35cb0)
+![image](https://i.imgur.com/0zjM3e9.png)
 
 ### Your Selling Items
 
@@ -120,14 +120,14 @@ Monitor and manage all items you've listed for auction.
 1. On your dashboard, click the "Selling" tab.
 2. View a list of all your current auctions with key information:
    - Item name
-   - Authentication status (if applicable)
+   - Authentication status and authentication chat link (if applicable)
    - Current Price
    - Number of bids
    - Time remaining
    - Number of watchers
 4. Click on any item to go to its full listing page.
 
-![image](https://github.com/user-attachments/assets/6a8e64d2-760e-4b7a-a27a-cc86d5e35cb0)
+![image](https://i.imgur.com/0zjM3e9.png)
 
 ### Your Bidding Activity
 
@@ -142,8 +142,8 @@ Track items you're interested in purchasing.
    - Item name
    - Number of watchers
    - Current highest bid
-   - Your current bid
-   - Your status (Winning or losing)
+   - Your highest bid
+   - Your status (winning or losing)
    - Time remaining
 4. Click any item to go directly to its page.
 
@@ -153,11 +153,11 @@ Track items you're interested in purchasing.
 
 Keep track of items you're interested in without bidding.
 
-1. On your dashboard, click the "Watching" tab.
+1. On your dashboard, click the "Watchlist" tab.
 2. View all items you've marked to watch.
 3. Each item shows:
    - Item name
-   - Your status (Winning or losing)
+   - Item status (active or ended)
    - Current highest bid
    - Time remaining
    - Number of watchers
@@ -171,7 +171,7 @@ Keep track of items you're interested in without bidding.
 
 List your items for sale through the auction creation process.
 
-1. From any page (you need to log in first), click the "Create Auction" button in the main navigation.
+1. Once logged in, click the "Create Auction" button in the main navigation bar.
 2. You'll be guided through a multi-step process to create your auction.
 
 ![image](https://github.com/user-attachments/assets/2c211502-4132-4596-8cec-7e870c25d426)
@@ -195,21 +195,21 @@ Fill in the details of your auction.
    - Sports Equipment
    - Toys & Games
    - Vehicles
-3. Write a detailed description (minimum 50 characters, maximum 2000 characters).
+3. Write a detailed item description (minimum 10 characters).
    - Be honest about the item's condition
    - Include dimensions, materials, brand, etc.
    - Mention any flaws or imperfections
 4. Set the auction end date and time:
    - Minimum duration: 1 hour from creation
-   - Maximum duration: 10 days from creation
+   - Maximum duration: 5 days from creation (subject to change)
 5. Set your minimum starting price (must be at least £0.01).
-6. Upload up to 5 images of your item:
+6. Upload between 1 and 5 images of your item:
    - Click "Choose Files" to browse your images
    - Maximum file size: 5MB per image
-   - Supported formats: JPG, PNG, GIF
+   - Supported formats: JPG, JPEG, and PNG
    - The first image will be your listing thumbnail
-7. Click the "Authenticate item" tick box to authenticate your item
-8. Click the "Create Auction" to create your item to sell
+7. Click the "Authenticate item" tick box to create an authenticate request for your item (subject to an increased final value fee).
+8. Click "Create Auction" to finalise your listing.
 
 ![image](https://github.com/user-attachments/assets/3b08dd30-5d55-4268-9b15-5dadd4c231a3)
 
@@ -221,17 +221,18 @@ Explore listings and place bids on items that interest you.
 
 View detailed information about auctions.
 
-1. Browse listings from the homepage or category pages.
+1. Browse listings from the homepage where you can search or filter items.
 2. Click on any listing to open its detailed view.
 3. On the item page, you'll see:
    - Item name
-   - All item images (click to enlarge)
-   - Full description
-   - Current bid and bid history
-   - Time remaining
+   - Item category
+   - Authentication status
    - Seller information
-   - Authentication status (if applicable)
-4. Click the "Add to Watchlist" button to add it to your watched items.
+   - Upload date and time remaining
+   - Current highest bid and bid history
+   - All item images (click to enlarge)
+   - Full item description
+   - Number of watchers
 
 ![image](https://github.com/user-attachments/assets/eb1fe9b6-3b29-4686-aee6-d44151d2fa24)
 
@@ -239,8 +240,8 @@ View detailed information about auctions.
 
 Bid on items you'd like to purchase.
 
-1. On the item page, click the "New Bid" to enter your bidding.
-   - The system will automatically bid incrementally on your behalf up to your maximum.
+1. On the item page, click "New Bid" to enter your bid amount.
+   - You can place any bid higher than the current bid.
    - You'll be notified if you're outbid.
 2. Review the bid amount and click the "Submit Bid" button.
 
@@ -248,10 +249,7 @@ Bid on items you'd like to purchase.
 
 3. After submitting, you'll see:
    - Bidding message banner
-   - Your bid status
-   - Current highest bid
    - Whether you're the highest bidder
-   - Bid history
 
 **Note**: You cannot bid on your own items.
 
@@ -266,11 +264,7 @@ Keep track of items without bidding.
 ![image](https://github.com/user-attachments/assets/14b201a9-2db5-4a2c-b9a0-8eb655b65982)
 
 2. The item will be added to your watched items list in your dashboard.
-3. You'll receive notifications about:
-   - Price changes
-   - When the auction is ending soon
-   - When the auction ends
-4. To stop watching, click the "Unwatch" button on the item page or in your dashboard.
+3. To stop watching, click the "Unwatch" button on the item page or in your dashboard.
 
 ![image](https://github.com/user-attachments/assets/161d3232-6517-491c-be70-4c7011cfe15b)
 
@@ -285,7 +279,7 @@ Have your items verified before selling.
 1. Select the authentication option during auction creation.
 2. Confirm the authentication request.
 3. You'll be matched with an available authenticator.
-4. The authentication process begins immediately.
+4. The authentication process begins when you're assigned an authenticator - you'll receive a notification and email when this occurs.
 
 ![image](https://github.com/user-attachments/assets/0ddd24d1-4dc0-4c7d-899a-ccf73e9d2298)
 
@@ -293,18 +287,18 @@ Have your items verified before selling.
 
 Communicate directly with authenticators about your item and monitor the progress of your authentication requests.
 
-1. Go to your dashboard and select the "Selling" tab
-2. Click any item's authentication tab (Pending, Authenticate) to view its authentication request logs.
+1. Go to your dashboard and select the "Selling" tab.
+2. Click any item's "View Chat" button to view its authentication request logs where applicable.
 
-![image](https://github.com/user-attachments/assets/928895da-0e59-4195-85c6-8d768c788021)
+![image](https://i.imgur.com/0zjM3e9.png)
 
-2a. You can also go to your auction's page.
+2a. You can also go to your auction's page and select "Click to view authentication request".
 
 ![image](https://github.com/user-attachments/assets/5021fc4e-1565-4def-94aa-3af876208cdd)
 
-3. In the message interface, you can:
-   - Send text messages to the authenticator
-   - Upload up to 5 images per message
+3. In the messaging interface, you can:
+   - Send textual messages to the authenticator
+   - Upload up to 5 1MB images per message in JPG, JPEG, or PNG format
    - View previous messages
 4. The logs display:
    - Date and time of all authentication activities

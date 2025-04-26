@@ -213,14 +213,17 @@ This feature saves time when dealing with many authentication requests. If no ex
 
 ### Viewing Authentication Chat Logs
 
-As a manager, you have access to view the communication between experts and sellers during the authentication process:
+As a manager, you have access to the communications between experts and sellers during the authentication process:
 
-1. Navigate to any item that has requested authentication by searching for the item on the home page.
+1. Navigate to any item that has requested authentication by searching for it on the home page.
 2. On the item details page, locate and click the "Click to view authentication request" button.
 3. View the complete chat history between the expert and seller, including:
    - All messages exchanged
    - Images shared for authentication
    - The authentication decision
+
+![image](https://github.com/user-attachments/assets/58b00998-0772-498a-826a-b4836f80ca4a)
+
 
 While managers can view these chat logs for oversight and quality control purposes, note that you cannot participate in these conversations or make authentication decisions yourself. This view-only access helps you:
 
@@ -243,7 +246,7 @@ View key platform metrics at a glance:
 2. View the summary cards showing:
    - **Projected Revenue:** Total value of all completed auctions
    - **Paid Revenue:** Actual revenue from paid transactions
-   - **Commission Income:** Platform earnings from fees (with percentage)
+   - **Commission Income:** Platform earnings from fees (with average fee percentage)
    - **Active Auctions:** Number of currently running auctions
    - **Total Users:** Count of all registered users
    - **Paid Auctions:** Ratio of paid to completed auctions
@@ -307,7 +310,7 @@ View hour-by-hour expert availability for today:
 5. Other time slots display:
    - ✔️ (green background): Available
    - ✘ (red background): Unavailable
-6. Hovering over any time slot will also show whether the expert is available then as a tooltip for visually impaired users.
+6. Hovering over any time slot will also show whether the expert is available at that time as a tooltip for visually impaired users.
 7. Click "Show Only Currently Available Experts" to filter the list for urgent authentication request assignments.
 
 ![image](https://github.com/user-attachments/assets/b4dd2bd9-5527-4157-8e8c-235718babd42)
@@ -321,7 +324,7 @@ Plan ahead with the weekly availability overview:
 3. Each cell displays:
    - ✔️ (green background): Expert is available on that day
    - ✘ (red background): Expert is unavailable on that day
-4. Hovering over any time slot will also show whether the expert is available then as a tooltip for visually impaired users.
+4. Hovering over any time slot will also show whether the expert is available at that time as a tooltip for visually impaired users.
 5. Use this view for longer-term planning and assignments.
 
 ![image](https://github.com/user-attachments/assets/e6f17343-7803-470a-9d74-5bc84437cb03)
@@ -332,9 +335,7 @@ Find the right expert quickly:
 
 1. Use the search box at the top to filter experts by username.
 2. Use the category dropdown to filter experts by their areas of expertise.
-3. Combine both filters to find experts with specific qualifications. These filters can be combined with the "Show Only Currently Available Experts" button which is particularly useful when manually assigning authentication requests
-
-Efficient filtering helps match requests with the most suitable experts.
+3. Combine both filters to find experts with specific qualifications. These filters can also be combined with the "Show Only Currently Available Experts" button which is particularly useful when manually assigning authentication requests.
 
 ![image](https://github.com/user-attachments/assets/99727ec4-3a8c-46aa-af0c-149e3411f8d6)
 
@@ -348,10 +349,10 @@ Stay informed about important platform activities.
 
 Access your notifications:
 
-1. Click the bell icon in the top navigation bar.
+1. Click the bell icon in the navigation bar.
 2. View a list of your latest notifications.
 3. Click on any notification to navigate to the relevant item's page.
-4. Mark notifications as read by clicking the checkmark icon.
+4. Dismiss all notifications by clicking the trash can icon.
 
 Checking notifications regularly helps you stay on top of platform events.
 
@@ -359,4 +360,4 @@ Checking notifications regularly helps you stay on top of platform events.
 
 ---
 
-Thank you for serving as a manager on the Vintage Vault platform. Your oversight and administration helps ensure the platform operates smoothly for all users. If you have any questions about your role or encounter any issues, please please don't hesitate to reach out to a team member [here](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Team-Members).
+Thank you for serving as a manager on the Vintage Vault platform. Your oversight and administration helps ensure the platform operates smoothly for all users. If you have any questions about your role or encounter any issues, please don't hesitate to reach out to a team member [here](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Team-Members).

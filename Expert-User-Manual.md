@@ -54,7 +54,7 @@ Once registered, you can log in to access your account.
 
 or
 
-1. Click the "Google" button to log in using your Google Account.
+1. Click the "Google" button to log in using your Google account.
 2. Enter your Google account details.
 
 ![image](https://github.com/user-attachments/assets/38ab9bae-3674-49c0-a360-2ce8f7d86fcd)

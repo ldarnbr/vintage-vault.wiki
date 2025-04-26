@@ -112,9 +112,9 @@ To access your dashboard:
 3. Click "Dashboard" in the navigation bar.
 
 The expert dashboard contains three main tabs:
-- Expertise: Manage your areas of expertise.
-- Pending Authentications: View and act on pending authentication requests.
-- Completed Authentications: Review your authentication history.
+- **Expertise:** Manage your areas of expertise.
+- **Pending Authentications:** View and act on pending authentication requests.
+- **Completed Authentications:** Review your authentication history.
 
 ![image](https://github.com/user-attachments/assets/066092e2-d67b-4161-9528-c3a6d1e718f9)
 

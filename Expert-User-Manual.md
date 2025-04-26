@@ -40,6 +40,7 @@ To access the Vintage Vault platform as an expert, you'll need to first register
    - Password (must be 8 - 24 characters with a mix of uppercase letters, numbers, and special characters)
    - Confirm password
 3. Click the orange "Register" button to complete your registration.
+4. Contact a system administrator to elevate your account to expert status.
 
 ![image](https://github.com/user-attachments/assets/caf98e2d-c3b8-44ee-af52-f64af7c44899)
 

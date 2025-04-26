@@ -155,7 +155,7 @@ Assign appropriate roles to users:
 1. Locate the user whose role you want to update.
 2. Select the desired role from the dropdown menu in the Actions column:
    - **User**: Standard platform user who can buy and sell items
-   - **Expert**: User with authentication privileges for specific categories
+   - **Expert**: User with item authentication privileges
    - **Manager**: User with administrative privileges (cannot be undone)
 3. Click the "Update" button to apply the change.
 4. If promoting to manager, confirm your decision in the pop-up warning.

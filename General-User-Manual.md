@@ -13,6 +13,7 @@ Welcome to our auction platform! This comprehensive guide will walk you through 
 3. [Creating an Auction](#3-creating-an-auction)
    - [Basic Information](#basic-information)
 4. [Browsing & Bidding](#4-browsing--bidding)
+   - [Searching and Filtering](#searching-and-filtering)
    - [Item View](#item-view)
    - [Placing Bids](#placing-bids)
    - [Watching Items](#watching-items)
@@ -217,11 +218,28 @@ Fill in the details of your auction.
 
 Explore listings and place bids on items that interest you.
 
+### Searching and Filtering
+
+You can search and filter items to find specific auctions:
+
+1. Use the search bar at the top of the home page to search by title.
+2. Use the category dropdown to filter by specific categories.
+3. Use the auction status filter to view only Live Auctions, Ended Auctions, or All Auctions.
+4. Use the sort dropdown to filter by:
+    - Ending Soonest (default)
+    - Price: Low to High
+    - Price: High to Low
+    - Ending Latest
+    - Title: A to Z
+5. Use the "Only Show Authenticated Items" checkbox to toggle between all items and authenticated items only.
+
+![image](https://github.com/user-attachments/assets/2baa25d6-cfbd-4aa0-adf5-d3fb437825e9)
+
 ### Item View
 
 View detailed information about auctions.
 
-1. Browse listings from the homepage where you can search or filter items.
+1. Browse listings on the homepage.
 2. Click on any listing to open its detailed view.
 3. On the item page, you'll see:
    - Item name

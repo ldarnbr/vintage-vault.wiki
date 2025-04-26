@@ -40,7 +40,7 @@ STRIPE_WEBHOOK_SECRET=
 python3 -m venv myenv
 ```
 
-4. Activate your virtual environment (optional but recommended):
+2. Activate your virtual environment (optional but recommended):
 ```bash
 # For Linux/MacOS
 source myenv/bin/activate
@@ -52,12 +52,12 @@ myenv\Scripts\activate
 .\myenv\Scripts\Activate.ps1
 ```
 
-5. Install dependencies:
+3. Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-6. Run the Flask application in development mode:
+4. Run the Flask application in development mode:
 ```bash
 flask run --debug
 ```
@@ -74,7 +74,7 @@ set EMPTY_DB=1 && flask run --debug
 # For Windows PowerShell
 $env:EMPTY_DB=1; flask run --debug
 ```
-7. Set Up Stripe
+4. Set Up Stripe
 
 To accommodate payments, you will need to install Stripe CLI, instructions can be found [here](https://docs.stripe.com/stripe-cli). Once you have set up Stripe CLI and populated the `.env` file with your Stripe API keys, you will need to run the following command in a separate terminal window to forward Stripe events to your local server:
 
@@ -82,7 +82,7 @@ To accommodate payments, you will need to install Stripe CLI, instructions can b
 stripe listen --forward-to http://127.0.0.1:5000/item/stripe-webhook
 ```
 
-8. Access the application:
+5. Access the application:
 - Open the browser at: http://localhost:5000
 
 ## 3. Running tests

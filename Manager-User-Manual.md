@@ -121,9 +121,9 @@ You'll be automatically directed to the Management Dashboard, which serves as yo
 
 The manager dashboard contains four main tabs:
 - **Users:** View and manage user accounts and roles.
-- **Authentication Requests:** Manage pending authentication requests and expert assignments
-- **Statistics:** View platform performance metrics and revenue data
-- **Configuration:** Adjust platform settings such as fees and auction duration
+- **Authentication Requests:** Manage pending authentication requests and expert assignments.
+- **Statistics:** View platform performance metrics and revenue data.
+- **Configuration:** Adjust platform settings such as fees and auction duration.
 
 Each tab provides specialised tools for different aspects of platform management.
 

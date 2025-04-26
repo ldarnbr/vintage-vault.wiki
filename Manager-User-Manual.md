@@ -201,7 +201,7 @@ Both the expert and the seller will be notified of the assignment.
 
 Efficiently manage multiple authentication requests:
 
-1. Select multiple requests using the checkboxes on the left of each request.
+1. Select multiple requests using the checkboxes to the left of each request.
 2. Alternatively, use the "Select All" checkbox at the top to select all visible requests.
 3. Click the "Bulk Auto-Assign" button at the top of the table.
 4. Confirm the bulk assignment in the popup dialog.

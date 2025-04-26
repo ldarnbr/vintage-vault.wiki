@@ -1,6 +1,14 @@
 A version of the application is available [here](https://vintage-vault-aesv.onrender.com/). To run the project locally, follow the steps below.
 
-## Running the application
+## Table of Contents
+1. [Setting up your environment variables](#1-Setting-up-your-environment-variables)
+2. [Running the application](#2-running-the-application)
+
+### 1. Setting up your environment variables
+
+PLACEHOLDER
+
+### 2. Running the application
 
 1. Insert an environment variable file named `.env` in the project root directory.
    This should be in the following format with the key values filled in:

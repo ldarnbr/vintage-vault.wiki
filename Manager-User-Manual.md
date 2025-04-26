@@ -204,8 +204,7 @@ Efficiently manage multiple authentication requests:
 1. Select multiple requests using the checkboxes to the left of each request.
 2. Alternatively, use the "Select All" checkbox at the top to select all visible requests.
 3. Click the "Bulk Auto-Assign" button at the top of the table.
-4. Confirm the bulk assignment in the popup dialog.
-5. The system will assign each request to the best available expert based on the AI recommendation algorithm.
+4. The system will assign each request to the best available expert based on the AI recommendation algorithm. The system will display the number of requests assigned in a pop-up once complete.
 
 This feature saves time when dealing with many authentication requests. If no experts are available, the system will pop up "No available experts for the selected requests".
 

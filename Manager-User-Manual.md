@@ -190,7 +190,7 @@ Assign the most qualified expert to each authentication request:
 2. The system shows expertise relevance and availability status for each expert - "Expert" indicates that an expert has expertise in the selected item's category and "No Expertise" indicates that they do not. 
 3. Select an expert from the dropdown.
 4. Click the "Assign" button to assign the selected expert. If the assignment is successful, you will get a pop-up saying "Expert assigned successfully". If the assignment is unsuccessful because the expert is not available up to within 3 hours of the auction ending, you will get a pop-up saying "Expert is not available at any time before the last 3 hours of the auction". 
-5. Alternatively, click the "Auto-Assign" button next to the recommended expert to assign the expert selected by the AI recommendation algorithm. If there are no available experts, the system will display "No Available Experts".
+5. Alternatively, click the "Auto-Assign" button next to the recommended expert to assign the expert selected by the AI algorithm. If there are no available experts, the system will display "No Available Experts".
 
 Both the expert and the seller will be notified of the assignment.
 

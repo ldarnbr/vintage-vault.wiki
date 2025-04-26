@@ -1,4 +1,4 @@
-Welcome to Vintage Vault's Manager User Guide. As a manager on our platform, you play a crucial role in overseeing the auction marketplace operations. This guide will help you navigate the platform and understand your administrative responsibilities.
+Welcome to Vintage Vault's Manager User Guide. As a manager on our platform, you play a crucial role in overseeing the site's operations. This guide will help you navigate the platform and understand your administrative responsibilities.
 
 ## Table of Contents
 
@@ -28,37 +28,38 @@ Welcome to Vintage Vault's Manager User Guide. As a manager on our platform, you
    - [Filtering Experts](#filtering-experts)
 7. [Managing Notifications](#7-managing-notifications)
    - [Receiving Notifications](#receiving-notifications)
-   - [Notification Types](#notification-types)
 
 ## 1. Account Management
 
 ### Registration
 
-New managers are typically assigned by existing managers through the role update feature. If you're the first manager setting up the platform:
+To access the Vintage Vault platform as a manager, you'll need to first register for an account.
+
+**Note:** Standard registrations create general user accounts - manager status is assigned by existing platform managers.
 
 1. Click the "Register" button in the top-right corner.
 2. Fill in the required information:
+   - Username   
    - Email address
-   - Username
-   - Password (must be at least 8 characters with a mix of letters, numbers, and special characters)
+   - Password (must be 8 - 24 characters with a mix of uppercase letters, numbers, and special characters)
    - Confirm password
-3. Click the "Register" to complete your registration.
-4. Contact the system administrator to elevate your account to manager status.
+3. Click the orange "Register" button to complete your registration.
+4. Contact a system administrator to elevate your account to manager status.
 
 ![image](https://github.com/user-attachments/assets/caf98e2d-c3b8-44ee-af52-f64af7c44899)
 
 ### Login
 
-Once registered with manager privileges, you can log in to access your enhanced dashboard.
+Once registered, you can log in to access your account.
 
-1. Click the "Login" button in the top-right corner of the homepage.
+1. Click the "Login" button in the top-right corner of the page.
 2. Enter your registered email address and password.
-3. Click the "Log In" to access your account.
+3. Click the orange "Login" button to access your account.
 
 or
 
-1. Click the "Google" button to log in using your Google Account.
-2. Enter your Gmail address and password.
+1. Click the "Google" button to log in using your Google account.
+2. Enter your Google account details.
 
 ![image](https://github.com/user-attachments/assets/38ab9bae-3674-49c0-a360-2ce8f7d86fcd)
 
@@ -66,8 +67,8 @@ or
 
 To log out of your account:
 
-1. Click on your profile name icon in the top-right corner.
-2. Select the "Logout" from the dropdown menu.
+1. Click on your profile username in the top-right corner.
+2. Select "Logout" from the dropdown menu.
 3. You will be redirected to the homepage, fully logged out of your account.
 
 ![image](https://github.com/user-attachments/assets/99e71213-01f4-4dc6-abd5-601ed1b9cc68)
@@ -76,51 +77,53 @@ To log out of your account:
 
 Keep your profile information up-to-date:
 
-1. Click on your profile icon in the top-right corner.
-2. Select the "Update Profile" from the dropdown menu.
-3. On your profile page, you can update your username, email, and passwords.
-4a. Click the "Username" tab to update your username.
-   - Enter your new username
-   - Enter your current password
-   - Click the "Update Username" to confirm the changes
+1. Click on your profile username in the top-right corner.
+2. Select "Update Profile" from the dropdown menu.
+3. On your profile page, you can update your username, email address, and password.
 
 ![image](https://github.com/user-attachments/assets/8979c0fd-2169-4d56-8924-7a25542a00b8)
 
-4b. Click the "Email" to update your email address.
-   - Enter your new email address
-   - Enter your current password
-   - Click the "Update Email" to confirm the changes
+4a. Click the "Username" tab to update your username.
+   - Enter your new username.
+   - Enter your current password.
+   - Click "Update Username" to confirm the changes.
 
 ![image](https://github.com/user-attachments/assets/aede3a78-ef29-4992-872c-de235c7e523b)
 
-4c. Click the "Password" to update your current password.
-   - Enter your current password
-   - Enter your new password (must be at least 8 characters with a mix of letters, numbers, and special characters)
-   - Enter your confirm new password
-   - Click "Update Password" to confirm the changes.
+4b. Click the "Email" tab to update your email address.
+   - Enter your new email address.
+   - Enter your current password.
+   - Click "Update Email" to confirm the changes.
 
 ![image](https://github.com/user-attachments/assets/5edba47b-300b-40ed-9c6f-b49125090f64)
 
+4c. Click the "Password" tab to update your current password.
+   - Enter your current password.
+   - Enter your new password (must be at least 8 characters with a mix of uppercase letters, numbers, and special characters).
+   - Enter your new password confirmation.
+   - Click "Update Password" to confirm the changes.
+
 ## 2. Manager Dashboard
 
-As a manager, your dashboard provides specialised tools for overseeing the platform operations.
+As a manager, your dashboard provides specialised tools for overseeing the platform's operations.
 
 ### Navigating the Dashboard
 
 To access your dashboard:
 
-1. Log in to your manager account
-2. Click the "Dashboard" button on the homepage
+1. Log in to your manager account.
+2. Click the "View Your Dashboard" button on the homepage, or
+3. Click "Dashboard" in the navigation bar.
 
-You'll be automatically directed to the Management Dashboard, which serves as your command center for platform administration.
+You'll be automatically directed to the Management Dashboard, which serves as your command centre for platform administration.
 
 ### Dashboard Overview
 
 The manager dashboard contains four main tabs:
-- **Users**: View and manage user accounts and roles
-- **Authentication Requests**: Manage pending authentication requests and expert assignments
-- **Statistics**: View platform performance metrics and revenue data
-- **Configuration**: Adjust platform settings such as fees and auction duration
+- **Users:** View and manage user accounts and roles.
+- **Authentication Requests:** Manage pending authentication requests and expert assignments
+- **Statistics:** View platform performance metrics and revenue data
+- **Configuration:** Adjust platform settings such as fees and auction duration
 
 Each tab provides specialised tools for different aspects of platform management.
 
@@ -134,14 +137,14 @@ The Users tab allows you to manage all user accounts on the platform.
 
 Efficiently manage users with search and filtering tools:
 
-1. Navigate to your dashboard and ensure you're on the "Users" tab
-2. View a list of all users with their usernames, email addresses, roles, and join dates
-3. Use the search box at the top to find specific users by username or email
-4. Use the role filter dropdown to show only regular users or experts
+1. Navigate to your dashboard and ensure you're on the "Users" tab.
+2. View a list of all users with their usernames, email addresses, roles, join dates, and last role change dates.
+3. Use the search box at the top to find specific users by username or email address.
+4. Use the role filter dropdown to show only general users or experts.
 
 ![image](https://github.com/user-attachments/assets/7e89629f-e8cd-424b-847d-783d6d6be67a)
 
-5. Click on "Expert Availability Overview" to access the expert availability page
+5. Click on "Expert Availability Overview" to access the expert availability page.
 
 ![image](https://github.com/user-attachments/assets/b4dd2bd9-5527-4157-8e8c-235718babd42)
 
@@ -149,13 +152,13 @@ Efficiently manage users with search and filtering tools:
 
 Assign appropriate roles to users:
 
-1. Locate the user whose role you want to update
+1. Locate the user whose role you want to update.
 2. Select the desired role from the dropdown menu in the Actions column:
    - **User**: Standard platform user who can buy and sell items
    - **Expert**: User with authentication privileges for specific categories
    - **Manager**: User with administrative privileges (cannot be undone)
-3. Click the "Update" button to apply the change
-4. If promoting to manager, confirm your decision in the pop-up warning
+3. Click the "Update" button to apply the change.
+4. If promoting to manager, confirm your decision in the pop-up warning.
 
 The user will be notified automatically about their role change.
 
@@ -169,12 +172,13 @@ The Authentication Requests tab lets you manage pending authentication requests 
 
 Review and manage authentication requests:
 
-1. Click on the "Authentication Requests" tab in your dashboard
+1. Click on the "Authentication Requests" tab in your dashboard.
 2. View all pending authentication requests with details including:
    - Requester (seller) name
    - Item title and category
-   - Recommended expert (if available)
-3. Each request shows the system-recommended expert based on expertise match and availability
+   - AI recommended expert (if available)
+   - All assignable experts dropdown
+3. Each request shows the system-recommended expert based on expertise match, availability, and number of pending authentications assigned to them.
 
 ![image](https://github.com/user-attachments/assets/5b8f30fa-3011-4997-8977-ffb5193532a8)
 
@@ -182,11 +186,11 @@ Review and manage authentication requests:
 
 Assign the most qualified expert to each authentication request:
 
-1. For any pending request, view the dropdown list of available experts
-2. The system shows expertise relevance and availability status for each expert
-3. Select an expert from the dropdown
-4. Click the "Assign" button to assign the selected expert
-5. Alternatively, click the "Auto-Assign" button next to the recommended expert
+1. For any pending request, view the dropdown list of available experts.
+2. The system shows expertise relevance and availability status for each expert - "Expert" indicates that an expert has expertise in the selected item's category and "No Expertise" indicates that they do not. 
+3. Select an expert from the dropdown.
+4. Click the "Assign" button to assign the selected expert.
+5. Alternatively, click the "Auto-Assign" button next to the recommended expert to assign the expert selected by the AI recommendation algorithm. If there are no available experts, the system will display "No Available Experts".
 
 Both the expert and the seller will be notified of the assignment.
 
@@ -197,13 +201,13 @@ Both the expert and the seller will be notified of the assignment.
 
 Efficiently manage multiple authentication requests:
 
-1. Select multiple requests using the checkboxes on the left
-2. Use the "Select All" checkbox at the top to select all visible requests
-3. Click the "Bulk Auto-Assign" button at the top of the table
-4. Confirm the bulk assignment in the popup dialog
-5. The system will assign each request to the best available expert
+1. Select multiple requests using the checkboxes on the left of each request.
+2. Alternatively, use the "Select All" checkbox at the top to select all visible requests.
+3. Click the "Bulk Auto-Assign" button at the top of the table.
+4. Confirm the bulk assignment in the popup dialog.
+5. The system will assign each request to the best available expert based on the AI recommendation algorithm.
 
-This feature saves time when dealing with many authentication requests.
+This feature saves time when dealing with many authentication requests. If no experts are available, the system will pop up "No available experts for the selected requests".
 
 ![image](https://github.com/user-attachments/assets/1273cad1-b40e-44d2-ba9c-2a318b5ac80a)
 ![image](https://github.com/user-attachments/assets/097bef71-9a85-4c91-b9bb-0cd603b5bbd4)
@@ -212,21 +216,19 @@ This feature saves time when dealing with many authentication requests.
 
 As a manager, you have access to view the communication between experts and sellers during the authentication process:
 
-1. Navigate to any item that has requested authentication by either:
-   - Clicking on the item from the Authentication Requests tab in your dashboard
-   - Searching for the item directly through the platform
-2. On the item details page, locate and click the "Click to view authentication request" button
+1. Navigate to any item that has requested authentication by searching for the item on the home page.
+2. On the item details page, locate and click the "Click to view authentication request" button.
 3. View the complete chat history between the expert and seller, including:
    - All messages exchanged
-   - Images and documents shared for authentication
-   - Authentication decisions and reasoning
+   - Images shared for authentication
+   - The authentication decision
 
 While managers can view these chat logs for oversight and quality control purposes, note that you cannot participate in these conversations or make authentication decisions yourself. This view-only access helps you:
 
-- Monitor the quality of expert assessments
-- Resolve disputes between sellers and experts
-- Ensure authentication processes follow platform standards
-- Identify training opportunities for experts
+- Monitor the quality of expert assessments.
+- Resolve disputes between sellers and experts.
+- Ensure authentication processes follow platform standards.
+- Identify training opportunities for experts.
 
 ![image](https://github.com/user-attachments/assets/22942d0d-7aa4-42ac-8f10-007d260b331c)
 
@@ -240,12 +242,12 @@ View key platform metrics at a glance:
 
 1. Navigate to the "Statistics" tab on your dashboard
 2. View the summary cards showing:
-   - **Projected Revenue**: Total value of all completed auctions
-   - **Paid Revenue**: Actual revenue from paid transactions
-   - **Commission Income**: Platform earnings from fees (with percentage)
-   - **Active Auctions**: Number of currently running auctions
-   - **Total Users**: Count of all registered users
-   - **Paid Auctions**: Ratio of paid to completed auctions
+   - **Projected Revenue:** Total value of all completed auctions
+   - **Paid Revenue:** Actual revenue from paid transactions
+   - **Commission Income:** Platform earnings from fees (with percentage)
+   - **Active Auctions:** Number of currently running auctions
+   - **Total Users:** Count of all registered users
+   - **Paid Auctions:** Ratio of paid to completed auctions
 
 These metrics provide a quick overview of platform health and performance.
 
@@ -256,13 +258,13 @@ These metrics provide a quick overview of platform health and performance.
 Analyse revenue trends using the interactive chart:
 
 1. In the Statistics tab, scroll down to the revenue chart
-2. Set your preferred time period using the radio buttons:
-   - **1 Week**: Daily breakdown of the past 7 days
-   - **1 Month**: Weekly breakdown of the past 4 weeks
-   - **6 Months**: Monthly breakdown of the past 6 months
+2. Set your preferred timescale using the radio buttons:
+   - **1 Week:** Daily breakdown of the past 7 days.
+   - **1 Month:** Weekly breakdown of the past 4 weeks.
+   - **6 Months:** Monthly breakdown of the past 6 months.
 3. Toggle between revenue types:
-   - **Projected**: All completed auctions
-   - **Paid**: Only paid transactions
+   - **Projected:** All completed auctions.
+   - **Paid:** Only paid transactions.
 4. Hover over data points to see detailed figures
 
 Use these insights to track growth trends and identify areas for improvement.
@@ -274,16 +276,16 @@ Use these insights to track growth trends and identify areas for improvement.
 
 Adjust key platform parameters:
 
-1. Navigate to the "Configuration" tab on your dashboard
+1. Navigate to the "Configuration" tab on your dashboard.
 2. Update fee structures:
-   - **Base Platform Fee (%)**: Commission for standard, non-authenticated items
-   - **Authenticated Item Fee (%)**: Higher commission for authenticated items
+   - **Base Platform Fee (%):** Commission fee for standard, non-authenticated items. The default is 1%, with a minimum of 0% and maximum of 100%.
+   - **Authenticated Item Fee (%):** Higher commission fee for authenticated items. The default is 5%, with a minimum of 0% and maximum of 100%.
 3. Set auction parameters:
-   - **Maximum Auction Duration (Days)**: Limit on auction duration
+   - **Maximum Auction Duration (Days):** Limit on auction duration. The default is 5 days, with a minimum of 1 day and maximum of 365 days.
 4. To update any setting:
-   - Enter the new value in the input field
-   - Click the "Update" button
-   - Changes take effect immediately for all new auctions
+   - Enter the new value in the input field.
+   - Click the "Update" button.
+   - Changes take effect immediately for all new auctions and are displayed to the sellers on the auction creation page.
 
 These settings directly impact platform revenue and user experience.
 
@@ -297,18 +299,17 @@ Monitor and manage expert availability to ensure authentication requests are han
 
 View hour-by-hour expert availability for today:
 
-1. Click "Expert Availability Overview" on the Users tab
-2. On the Expert Availability page, ensure you're on the "Daily View" tab
-3. View the hourly grid (from 8:00 to 19:00) for all experts
-4. Current time slot is highlighted with "Now" and colored:
+1. Click "Expert Availability Overview" on the Users tab in the dashboard.
+2. On the Expert Availability page, ensure you're on the "Daily View" tab.
+3. View the hourly grid (from 8:00 to 20:00) for all experts.
+4. Current time slot is highlighted with "Now" and coloured:
    - Green: Expert is available now
    - Red: Expert is unavailable now
 5. Other time slots display:
    - ✔️ (green background): Available
    - ✘ (red background): Unavailable
-6. Click "Show Only Currently Available Experts" to filter the list
-
-This view helps with urgent authentication request assignments.
+6. Hovering over any time slot will also show whether the expert is available then as a tooltip for visually impaired users.
+7. Click "Show Only Currently Available Experts" to filter the list for urgent authentication request assignments.
 
 ![image](https://github.com/user-attachments/assets/b4dd2bd9-5527-4157-8e8c-235718babd42)
 
@@ -316,14 +317,13 @@ This view helps with urgent authentication request assignments.
 
 Plan ahead with the weekly availability overview:
 
-1. Click the "Weekly View" tab on the Expert Availability page
-2. View availability for all experts across the next 7 days
+1. Click the "Weekly View" tab on the Expert Availability page.
+2. View availability for all experts across the next 7 days.
 3. Each cell displays:
    - ✔️ (green background): Expert is available on that day
    - ✘ (red background): Expert is unavailable on that day
-4. Use this view for longer-term planning and assignments
-
-The weekly view is particularly useful for planning authentication workflows.
+4. Hovering over any time slot will also show whether the expert is available then as a tooltip for visually impaired users.
+5. Use this view for longer-term planning and assignments.
 
 ![image](https://github.com/user-attachments/assets/e6f17343-7803-470a-9d74-5bc84437cb03)
 
@@ -331,10 +331,9 @@ The weekly view is particularly useful for planning authentication workflows.
 
 Find the right expert quickly:
 
-1. Use the search box at the top to filter experts by name
-2. Use the category dropdown to filter experts by their expertise areas
-3. Combine both filters to find experts with specific qualifications
-4. This is particularly useful when manually assigning authentication requests
+1. Use the search box at the top to filter experts by username.
+2. Use the category dropdown to filter experts by their areas of expertise.
+3. Combine both filters to find experts with specific qualifications. These filters can be combined with the "Show Only Currently Available Experts" button which is particularly useful when manually assigning authentication requests
 
 Efficient filtering helps match requests with the most suitable experts.
 
@@ -350,27 +349,15 @@ Stay informed about important platform activities.
 
 Access your notifications:
 
-1. Click the bell icon in the top navigation bar
-2. View a list of your latest notifications
-3. Click on any notification to navigate to the relevant page
-4. Mark notifications as read by clicking the checkmark icon
+1. Click the bell icon in the top navigation bar.
+2. View a list of your latest notifications.
+3. Click on any notification to navigate to the relevant item's page.
+4. Mark notifications as read by clicking the checkmark icon.
 
 Checking notifications regularly helps you stay on top of platform events.
 
 ![image](https://github.com/user-attachments/assets/4d64a954-652a-4a90-aaff-52f7a96c86c4)
 
-### Notification Types
-
-As a manager, you'll receive notifications for:
-
-1. **Role Updates**: When users are assigned new roles
-2. **Authentication Requests**: New authentication requests needing assignment
-3. **Configuration Changes**: Changes to platform settings
-4. **System Alerts**: Important system messages and announcements
-5. **Expert Availability**: Significant changes in expert availability
-
-These notifications help you monitor and manage platform operations efficiently.
-
 ---
 
-Thank you for serving as a manager on the Vintage Vault platform. Your oversight and administration help ensure the platform operates smoothly for all users. If you have any questions about your role or encounter any issues, please contact our technical support team.
+Thank you for serving as a manager on the Vintage Vault platform. Your oversight and administration helps ensure the platform operates smoothly for all users. If you have any questions about your role or encounter any issues, please please don't hesitate to reach out to a team member [here](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Team-Members).

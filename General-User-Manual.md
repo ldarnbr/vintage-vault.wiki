@@ -301,12 +301,10 @@ Communicate directly with authenticators about your item and monitor the progres
    - Upload up to 5 1MB images per message in JPG, JPEG, or PNG format
    - View previous messages
 4. The logs display:
-   - Date and time of all authentication activities
-   - Messages between you and the authenticator
-   - Status updates
+   - Timestamped messages between you and the authenticator(s)
    - Final authentication decision
 5. Be responsive to any questions or requests for additional information.
-6. **Remember**: Any authentication not completed by the auction end will be automatically cancelled.
+6. **Remember**: Any authentication not completed by the end of the auction will be automatically cancelled, so ensure you leave enough time to account for this.
 
 ![image](https://github.com/user-attachments/assets/b158c2f1-2470-43d3-91f3-8247b9d80f9b)
 
@@ -330,23 +328,24 @@ The platform notifies you about various events:
 
 3. **Selling Notifications**:
    - Current price of your auction item after it ends
-   - When no one bids on your item after the auction ends
-   - When your auction ends
    - When a buyer pays for your item
 
 4. **Authentication Notifications**:
+   - When you're assigned an authenticator
    - When you receive a message from an authenticator
    - When authentication is completed
-   - When authentication is rejected
 
 5. **Payment Notifications**:
    - When your payment is successful
-   - The amount you have paid
 
 ![image](https://github.com/user-attachments/assets/4fc746e9-feb3-4581-812b-bc306423a2b9)
 
-6. **Clear All Button**:
-   - Clear all notification messages
+### Managing Notifications
+
+The platform allows you to deal with notifications.
+
+1. Click a notification to be taken to the relevant item page.
+2. Click the "Clear all" button (trash can icon) to delete all notification messages.
 
 ![image](https://github.com/user-attachments/assets/d10bfbc9-33c6-4fae-9218-8dda23bdb996)
 
@@ -362,76 +361,31 @@ Access important information about our platform through these links:
 
 #### About Us
 
-Learn about our company and mission.
-
-1. Click on "About Us" in the footer.
-2. Discover information about:
-   - Our company history
-   - Mission and values
-   - Leadership team
-   - Why choose us
+Learn about our company and mission by clicking "About Us" in the footer.
 
 ![image](https://github.com/user-attachments/assets/a13314a9-cf54-436f-8cef-e96431c96eb8)
 
 #### Terms & Conditions
 
-Review the legal agreement governing platform usage.
-
-1. Click on "Terms & Conditions" in the footer.
-2. Our terms cover:
-   - User responsibilities
-   - Listing guidelines
-   - Bidding and purchasing rules
-   - Payment requirements
-   - Authentication services
-   - Prohibited activities
-   - Dispute resolution procedures
-   - Termination policies
-   - Shipping and returns
+Review the legal agreement governing platform usage by clicking "Terms & Conditions" in the footer.
 
 ![image](https://github.com/user-attachments/assets/edf466f2-a51e-427b-88d5-d3088f4b491f)
 
 #### Privacy Policy
 
-Understand how we handle your personal information.
-
-1. Click on "Privacy Policy" in the footer.
-2. Review our comprehensive policy covering:
-   - What information we collect
-   - How we use your data
-   - Your privacy rights
-   - Data security measures
-   - Third-party sharing policies
-   - Cookie usage
+Understand how we handle your personal information by clicking "Privacy Policy" in the footer.
 
 ![image](https://github.com/user-attachments/assets/06dd0a12-6520-4b2b-9be2-3024676ce808)
 
 #### FAQs
 
-Our Frequently Asked Questions section answers common queries about using the platform.
+Our Frequently Asked Questions section answers common queries about using the platform, accessed by clicking "FAQs" in the footer.
 
-1. Click on "FAQs" in the footer menu.
-2. Browse questions by category or use the search function.
-3. Click on any question to expand and view the answer.
-4. Popular FAQs include:
-   - How bidding works
-   - Seller and buyer fees
-   - Authentication process
-
-![image](https://github.com/user-attachments/assets/7920ab43-fa1b-4512-943b-f42f2ea404bc)
+![image](https://i.imgur.com/su7BU0j.png)
 
 ### Contact Information
 
-Reach out to us when you need assistance.
-
-1. Find our contact information in the footer.
-2. Options for getting in touch include:
-   - **Email Support**: support@vintagevault.co.uk
-   - **Phone Support**: +44 1234567890 (Mon-Fri: 9am - 5pm)
-   - **Mailing Address**: 123 Auction Street, Leeds, UK
-
-3. For urgent matters, use the live chat or phone support.
-4. For detailed inquiries, use the contact form for proper routing to the appropriate department.
+Reach out to us when you need assistance by accessing our contact information in the footer.
 
 ![image](https://github.com/user-attachments/assets/dd641390-864c-4175-99ea-8106585a0373)
 
@@ -442,13 +396,6 @@ Stay updated with platform news and featured listings.
 1. Locate the newsletter subscription box in the footer.
 2. Enter your email address in the field provided.
 3. Click "Subscribe" to join our mailing list.
-4. You'll receive:
-   - Weekly featured auction highlights
-   - Platform updates and new features
-   - Special promotions
-   - Authentication tips
-   - Collecting guides
-   - Market trends
 
 ![image](https://github.com/user-attachments/assets/e6435bbc-58fe-4066-9295-1d67588c02f1)
 
@@ -458,8 +405,7 @@ Managing your cookie preferences on our platform.
 
 1. **First-Time Visit**:
    - When you first visit our site, a cookie consent banner will appear at the bottom of the screen.
-   - The banner explains what cookies we use and why.
-   - You'll have options to:
+   - You'll have the option to:
      - Accept
      - Deny
 
@@ -467,6 +413,6 @@ Managing your cookie preferences on our platform.
 
 ---
 
-We hope this guide helps you navigate our auction platform confidently. If you have any questions or need assistance, please don't hesitate to use one of our contact methods in the footer.
+We hope this guide helps you navigate our auction platform confidently. If you have any questions or need assistance, please don't hesitate to reach out to a team member [here](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Team-Members).
 
 Happy bidding!

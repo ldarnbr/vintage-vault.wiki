@@ -63,7 +63,7 @@ or
 
 To log out of your account:
 
-1. Click on your profile name icon in the top-right corner.
+1. Click on your profile name in the top-right corner.
 2. Select "Logout" from the dropdown menu.
 3. You will be redirected to the homepage, fully logged out of your account.
 

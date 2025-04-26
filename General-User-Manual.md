@@ -73,7 +73,7 @@ To log out of your account:
 
 Keep your profile information up-to-date:
 
-1. Click on your profile icon in the top-right corner.
+1. Click on your profile username in the top-right corner.
 2. Select "Update Profile" from the dropdown menu.
 3. On your profile page, you can update your username, email address, and password.
 

@@ -34,7 +34,7 @@ STRIPE_WEBHOOK_SECRET=
 
 ## 2. Running the application
 
-1. Create your virtual environment (optional but recommended) in the project's root:
+1. Create your virtual environment in the project's root (optional but recommended):
 
 ```bash
 python3 -m venv myenv

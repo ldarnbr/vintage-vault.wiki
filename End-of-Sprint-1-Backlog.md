@@ -1,5 +1,3 @@
-# End of Sprint 1 Backlog
-
 ## Completed Tasks
 
 | No. | ID | Description | Type | Priority | Assignee | Sprint |

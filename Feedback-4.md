@@ -2,11 +2,10 @@
 
 ## Participant Demographics
 
-**Participant Age Range:** 40-59 years old
-
-**Participant Gender:** Male
-
-**Primary Device Used for Testing:** Desktop
+- Participant Age Range: 40-59 years old
+- Participant Gender: Male
+- Primary Device Used for Testing: Desktop
+- Date: 27/03/25
 
 ## General Familiarity
 

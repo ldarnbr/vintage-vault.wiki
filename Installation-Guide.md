@@ -1,9 +1,9 @@
 A deployed version of the application is available [here](https://vintage-vault-aesv.onrender.com/). To run the project locally, follow the steps below.
 
 ## Table of Contents
-- [1. Setting up your environment variables](#1-setting-up-your-environment-variables)
-- [2. Running the application](#2-running-the-application)
-- [3. Running tests](#3-running-tests)
+1. [Setting up your environment variables](#1-setting-up-your-environment-variables)
+2. [Running the application](#2-running-the-application)
+3. [Running tests](#3-running-tests)
 
 ## 1. Setting up your environment variables
 

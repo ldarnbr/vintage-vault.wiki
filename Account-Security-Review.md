@@ -1,9 +1,7 @@
-# Security Documentation
-
 This document outlines the comprehensive security measures implemented in our application to protect user data and prevent common vulnerabilities.
 
 ## Table of Contents
-1. [Authentication and Authorization](#1-authentication-and-authorization)
+1. [Authentication and Authorisation](#1-authentication-and-authorisation)
    1. [User Roles](#11-user-roles)
    2. [Access Control Enforcement](#12-access-control-enforcement)
    3. [Expertise Management](#13-expertise-management)
@@ -11,26 +9,21 @@ This document outlines the comprehensive security measures implemented in our ap
    5. [Session Management](#15-session-management)
    6. [Secure Third-Party Integrations](#16-secure-third-party-integrations)
 2. [Data Protection](#2-data-protection)
-   1. [Input Validation and Sanitization](#21-input-validation-and-sanitization)
+   1. [Input Validation and Sanitisation](#21-input-validation-and-sanitisation)
    2. [Secure Actions Confirmation](#22-secure-actions-confirmation)
    3. [File Upload Security](#23-file-upload-security)
    4. [Database Security](#24-database-security)
 3. [Communication Security](#3-communication-security)
    1. [CSRF Protection](#31-csrf-protection)
    2. [WebSocket Security](#32-websocket-security)
-   3. [Secure Transaction Infrastructure](#33-secure-transaction-infrastructure)
-   4. [Rate Limiting](#34-rate-limiting)
-4. [Security Infrastructure](#4-security-infrastructure)
-   1. [Content Security Policy](#41-content-security-policy)
-   2. [Cookie Management](#42-cookie-management)
-   3. [Error Handling](#43-error-handling)
-5. [Security Monitoring](#5-security-monitoring)
-   1. [Security Logging](#51-security-logging)
-   2. [Security Testing](#52-security-testing)
+   3. [Rate Limiting](#33-rate-limiting)
+4. [Security Monitoring](#4-security-monitoring)
+   1. [Security Logging](#41-security-logging)
+   2. [Security Testing](#42-security-testing)
 
-## 1. Authentication and Authorization
+## 1. Authentication and Authorisation
 
-Authentication verifies user identity, while authorization controls what authenticated users can access. Our system employs a robust role-based access control mechanism.
+Authentication verifies user identity, while authorisation controls what authenticated users can access. Our system employs a robust role-based access control mechanism.
 
 ### 1.1. User Roles
 
@@ -38,13 +31,13 @@ The system implements role-based access control with specific user roles, each w
 
 | Role | Description |
 |------|-------------|
-| 1. Regular Users | Standard account holders who can bid on auctions, purchase items, and manage their own listings. |
-| 2. Experts | Users authorized to authenticate items for specific categories. They cannot bid on items and may only authenticate items they are assigned to, preventing conflicts of interest. |
-| 3. Managers | Administrators with privileged access to user roles, platform statistics, and site configuration options. These users can manage the entire platform but operate under strict audit logging. |
+| 1. General Users | Standard account holders who can bid on auctions, pay for items, and manage their own listings. |
+| 2. Experts | Users authorised to authenticate items, with particular areas of expertise. They cannot bid on items and may only authenticate items they are assigned to. |
+| 3. Managers | Administrators with privileged access to user roles, platform statistics, and site configuration options. |
 
 ### 1.2. Access Control Enforcement
 
-Access to protected pages is strictly enforced based on user roles. The system immediately redirects unauthorized access attempts with appropriate error messages:
+Access to protected pages is strictly enforced based on user roles. The system immediately redirects unauthorised access attempts with appropriate error messages:
 
 ```python
 @authenticate_item_page.route('/<url>')
@@ -90,58 +83,109 @@ This implementation ensures:
 4. Authentication state is verified on every request
 5. Specific resource ownership is validated when applicable
 
-The application handles redirecting unauthenticated users who try to access protected resources:
-
-```python
-def test_dashboard_access_logged_out(client, setup_database):
-    """Test that logged out users are redirected when trying to access the dashboard"""
-    response = client.get('/dashboard/', follow_redirects=False)
-    assert response.status_code == 302
-    
-    # Follow redirect to confirm we go to login page
-    response = client.get('/dashboard/', follow_redirects=True)
-    assert response.status_code == 200
-    assert b'Login' in response.data
-```
-
 ### 1.3. Expertise Management
 
-Expert user roles and permissions are securely managed through dedicated APIs with proper validation:
+Privileged user roles and permissions are securely managed through dedicated APIs with proper validation:
 
 ```javascript
-$('.update-auth-btn').on('click', async function() {
-    const row = $(this).closest('tr');
-    const newVal = row.find('.auth-input').val();
+// Client-side user role updating script
 
-    if (newVal < 0 || newVal > 100) {
-      row.find('.auth-input').val(row.find('.auth-cell').text());
-      alert('Invalid authentication fee: must be between 0 and 100');
-      return;
+$(document).ready(function() {
+  $('.update-role-btn').on('click', async function() {
+    const button = $(this);
+    const originalText = button.html();
+    const row = button.closest('tr');
+    const userId = row.data('user-id');
+    const select = row.find('.role-select');
+    const newRole = select.val();
+    
+    // Loading animation
+    button.html('<i class="fas fa-spinner fa-spin me-1"></i> Updating...');
+    button.prop('disabled', true);
+
+    if (newRole === '3') {
+      if (!confirm('Are you sure you want to make this user a manager? This action cannot be undone.')) {
+        // Restore button state
+        button.html(originalText);
+        button.prop('disabled', false);
+        return;
+      }
     }
       
     try {
-      const response = await csrfFetch(`/dashboard/api/update-auth`, {
-        method: 'PUT',
-        body: JSON.stringify({ fee: parseFloat(newVal) })
+      const response = await csrfFetch(`/dashboard/api/users/${userId}/role`, {
+        method: 'PATCH',
+        body: JSON.stringify({ role: parseInt(newRole) })
       });
           
       const data = await response.json();
       
-      if (data && data.config_key == 'authenticated_platform_fee' && data.config_value) {
-        row.find('.auth-cell').text(data.config_value);
+      if (data && data.new_role) {
+        const oldRoleValue = row.find('.role-cell .badge').hasClass('bg-success') ? 2 : 1;
+
+        // Cannot edit managers, remove from table
+        if (data.new_role === 3) {
+          row.fadeOut(300, function() {
+            row.remove();
+            // Re-apply filters after removing row
+            if (typeof window.filterDashboardUsers === 'function') {
+              window.filterDashboardUsers();
+            }
+          });
+        } else if (data.new_role === 2) {
+          row.find('.role-cell').html(`
+            <div class="badge bg-success authentication-status">
+              <i class="fas fa-user-graduate me-1"></i> EXPERT
+            </div>
+          `);
+        } else {
+          row.find('.role-cell').html(`
+            <div class="badge bg-primary authentication-status">
+              <i class="fas fa-user me-1"></i> USER
+            </div>
+          `);
+        }
+        
+        row.find('.updated-cell').html(`
+          <p>${data.updated_date}</p>
+          <p>${data.updated_time}</p>
+        `);
+        
+        // Hide row if appropriate
+        const roleFilter = parseInt($('#role-filter').val());
+        if (roleFilter !== 0 && roleFilter !== data.new_role) {
+          row.fadeOut(300);
+        }
+        
+        // Re-apply filters after updating the row
+        if (typeof window.filterDashboardUsers === 'function') {
+          window.filterDashboardUsers();
+        }
+      } else {
+        alert('Error: Unable to update user role. ' + data.error);
       }
+      
+      // Restore button
+      button.html(originalText);
+      button.prop('disabled', false);
     } catch (error) {
       console.log('Error:', error);
+      
+      // Restore button
+      button.html(originalText);
+      button.prop('disabled', false);
+      alert('There was an error updating the user role. Please try again.');
     }
+  });
 });
 ```
 
 The expertise management system ensures:
-1. Only authorized administrators can modify expert permissions
+1. Only authorised administrators can modify expert permissions
 2. All input is validated both client-side and server-side
 3. CSRF protection is applied to all requests
 4. Error handling provides appropriate feedback
-5. User interface stays synchronized with server state
+5. User interface stays synchronised with server state
 
 ### 1.4. Password Security
 
@@ -176,6 +220,19 @@ The password validation UI provides clear guidance to users:
 - Contain at least one number
 - Contain at least one special character (e.g. %*!&)">
 </i>
+```
+
+The password itself is hashed:
+```python
+def set_password(self, password):
+        # Set the password for the user
+        self.password_hash = generate_password_hash(password, method="pbkdf2")
+        
+        # Increment the password version
+        if self.password_version is None:
+            self.password_version = 1
+        else:
+            self.password_version += 1
 ```
 
 Account locking is implemented to prevent brute force attacks:
@@ -259,7 +316,7 @@ session['password_version'] = current_user.password_version
 
 flash('Password updated successfully.', 'success')
 
-# Force logout of all other sessions
+# Force logout of current session
 logout_user()
 flash('Please log in with your new password.', 'info')
 return redirect(url_for('auth_page.login'))
@@ -276,13 +333,35 @@ def logout():
     return redirect(url_for('home_page.index'))
 ```
 
+Password changes also log out all other sessions:
+```python
+# Checks if the password has been changed and forces a logout if so
+@app.before_request
+def check_password_version():
+    from flask_login import current_user, logout_user
+    from flask import session, redirect, url_for, flash
+
+    session.permanent = True
+
+    if current_user.is_authenticated:
+        password_version = session.get('password_version')
+        if password_version is None:
+            # Set initial version
+            session['password_version'] = current_user.password_version
+        elif password_version != current_user.password_version:
+            # Password changed, force logout
+            logout_user()
+            flash('Your password has been changed. Please log in again.', 'info')
+            return redirect(url_for('auth_page.login'))
+```
+
 ### 1.6. Secure Third-Party Integrations
 
 The application leverages industry-standard secure third-party services for critical functionality:
 
 #### Google OAuth for Secure Authentication
 
-The system uses Google OAuth 2.0 for secure authentication, providing users with a trusted login option that doesn't require storing additional passwords:
+The system uses Google OAuth 2.0 for secure authentication, providing users with a trusted login option that doesn't require using an additional password:
 
 ```python
 # page_auth/routes.py
@@ -329,11 +408,10 @@ The frontend implementation provides users with a clear Google login option:
 
 Google OAuth integration offers several security benefits:
 1. Leverages Google's robust authentication infrastructure
-2. Implements state parameter to prevent CSRF attacks
-3. Uses secure redirect URIs to prevent phishing
-4. Enforces rate limiting on OAuth endpoints
-5. Provides account recovery without storing sensitive security questions
-6. Supports multi-factor authentication if enabled on user's Google account
+2. Uses secure redirect URIs to prevent phishing
+3. Enforces rate limiting on OAuth endpoints
+4. Provides account recovery without storing sensitive security questions
+5. Supports multi-factor authentication if enabled on user's Google account
 
 #### Email Notifications for Secure Communications
 
@@ -389,10 +467,8 @@ Our email integration provides:
 1. TLS-encrypted email communication
 2. Authentication headers to prevent email spoofing
 3. Secure credential storage in environment variables
-4. HTML template rendering with context escaping to prevent XSS
-5. Proper error handling for failed email delivery
-6. Logging of all email activities for audit purposes
-7. Rate limiting to prevent mail server abuse
+4. Proper error handling for failed email delivery
+5. Logging of all email activities for audit purposes
 
 #### Stripe for Secure Payment Processing
 
@@ -614,7 +690,7 @@ def create_checkout_session(url):
                 'payment_method_save': 'enabled'
             },
             metadata={'item_id': str(item.item_id)},
-            idempotency_key=f'checkout_session_{current_user.id}_{item.item_id}'
+            idempotency_key=f'checkout_session_{current_user.secret_key}_{item.url}'
         )
 
         return jsonify({'checkoutUrl': session.url})
@@ -658,18 +734,18 @@ def stripe_webhook():
 
 Our Stripe integration provides:
 1. PCI-DSS compliant credit card processing
-2. Secure tokenization of payment details
+2. Secure tokenisation of payment details
 3. Webhook verification with signature validation
-4. Support for multiple payment methods (card and Revolut Pay)
+4. Support for multiple payment methods (card, Revolut Pay, Apple Pay, etc.)
 5. Comprehensive error handling and logging
-6. Idempotency keys to prevent duplicate charges
-7. Customer management for repeat purchases
+6. Idempotency keys to prevent duplicate charges across multiple sessions
+7. Customer management for repeat purchasers
 
 ## 2. Data Protection
 
-### 2.1. Input Validation and Sanitization
+### 2.1. Input Validation and Sanitisation
 
-Input validation is a critical defense against injection attacks. Our application implements multiple layers of defense for all user inputs.
+Input validation is a critical defence against injection attacks. Our application implements multiple layers of defence for all user inputs.
 
 ### 2.2. Secure Actions Confirmation
 
@@ -832,51 +908,53 @@ def new_message(url):
                 return jsonify({'error': 'Image file too large. Maximum size is 1MB.'}), 400
 ```
 
+Auction images are public, but message attachments are stored in a private S3 folder which requires a signed URL to access, generated by the application:
+```python
+# Get messages with their images
+messages = Message.query.options(
+    joinedload(Message.images)
+).filter(
+    Message.authentication_request_id == authentication.request_id
+).order_by(Message.sent_at.asc()).all()
+
+# Pre-compute image URLs for each message
+for message in messages:
+    setattr(message, 'image_urls', [image.get_url() for image in message.images])
+```
+
+The URL expires after 1 hour to prevent unauthorised sharing:
+```python
+# Get the URL for the image - only needed here because message attachments are private
+def get_url(self, expiry=3600):
+    s3_client = init_s3()
+    return s3_client.generate_presigned_url(
+        'get_object',
+        Params={'Bucket': current_app.config['AWS_BUCKET'], 'Key': self.image_key},
+        ExpiresIn=expiry
+    )
+```
+
 ### 2.4. Database Security
 
-The application uses parameterized queries and ORM techniques to prevent SQL injection:
+The application uses SQLAlchemy as the ORM to prevent SQL injection:
 
 ```python
-# Using SQLAlchemy ORM for safe database operations
-class UserRepository:
-    """Repository for user database operations with security focus"""
-    
-    @staticmethod
-    def get_user_by_id(user_id):
-        """Securely retrieve user by ID using ORM"""
-        try:
-            # Safe parameterized query via ORM
-            return User.query.filter_by(id=user_id).first()
-        except SQLAlchemyError as e:
-            # Log the error for security monitoring
-            current_app.logger.error(f"Database error in get_user_by_id: {str(e)}")
-            return None
-            
-    @staticmethod
-    def find_users_by_role(role_id, active_only=True):
-        """Find users with specific role using safe queries"""
-        query = User.query.filter_by(role=role_id)
-        
-        if active_only:
-            query = query.filter_by(is_active=True)
-            
-        return query.all()
+authentication = AuthenticationRequest.query.filter_by(url=url).first_or_404()
+item = Item.query.filter_by(item_id=authentication.item_id).first()
 ```
 
 This database security implementation provides:
-1. ORM usage to automatically parameterize queries
+1. ORM usage to automatically parameterise queries
 2. Protection against SQL injection attacks
 3. Consistent error handling for database operations
 4. Security-focused logging for suspicious errors
-5. Principle of least privilege in database access
-6. Separation of concerns with repository pattern
-7. Prevention of data leakage through errors
+5. Prevention of data leakage through error handling routines
 
 ## 3. Communication Security
 
 ### 3.1. CSRF Protection
 
-Cross-Site Request Forgery (CSRF) protection prevents malicious websites from making unauthorized requests on behalf of authenticated users:
+Cross-Site Request Forgery (CSRF) protection prevents malicious websites from making unauthorised requests on behalf of authenticated users:
 
 ```javascript
 // Global CSRF helper functions and socket
@@ -965,7 +1043,7 @@ $(document).ready(function() {
 });
 ```
 
-Server-side socket.io room authorization:
+Server-side socket.io room authorisation:
 
 ```python
 @socketio.on('join_chat')
@@ -997,59 +1075,7 @@ This WebSocket implementation ensures:
 5. Error handling for failed operations
 6. Resource efficiency through connection sharing
 
-### 3.3. Secure Transaction Infrastructure
-
-The application implements secure transaction processing through Stripe with multiple layers of protection:
-
-```javascript
-// Function to process secure payment
-document.querySelectorAll('.checkout-button').forEach(button => {
-    button.addEventListener('click', async () => {
-        // Get the item URL
-        const itemUrl = button.getAttribute('data-item-url');
-        
-        // Get the current page URL to return to after payment
-        const returnUrl = window.location.href;
-        
-        // Create cancel URL with parameter - ensure it's a full URL
-        const cancelUrl = new URL(window.location.href);
-        cancelUrl.searchParams.set('payment_status', 'canceled');
-        
-        // Show payment confirmation dialog
-        showPaymentConfirmation({itemUrl, returnUrl}, async () => {
-            try {
-                // Create a Checkout Session with explicit cancel URL
-                const response = await fetch(`/item/${itemUrl}/create-checkout-session`, {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                        'X-CSRFToken': csrfToken
-                    },
-                    body: JSON.stringify({
-                        'returnUrl': returnUrl,
-                        'cancelUrl': cancelUrl.toString()
-                    })
-                });
-
-                const data = await response.json();
-
-                if (data.error) {
-                    showErrorBanner(data.error);
-                    return;
-                }
-                
-                // Redirect to Stripe for secure payment processing
-                window.location.href = data.url;
-            } catch (error) {
-                console.error('Payment error:', error);
-                showErrorBanner('An error occurred while initiating payment. Please try again.');
-            }
-        });
-    });
-});
-```
-
-### 3.4. Rate Limiting
+### 3.3. Rate Limiting
 
 The application implements API rate limiting to prevent abuse:
 
@@ -1077,151 +1103,30 @@ def update_user():
     # User update logic...
 ```
 
-## 4. Security Infrastructure
+## 4. Security Monitoring
 
-### 4.1. Content Security Policy
+### 4.1. Security Logging
 
-The application implements a Content Security Policy (CSP) to prevent XSS and other injection attacks:
-
+The application implements comprehensive security audit logging across 3 rotating logfiles to track usage and record suspicious activity.
 ```python
-@app.after_request
-def add_security_headers(response):
-    """Add security headers to all responses"""
-    # Content Security Policy
-    response.headers['Content-Security-Policy'] = (
-        "default-src 'self'; "
-        "script-src 'self' https://cdnjs.cloudflare.com https://code.jquery.com https://cdn.jsdelivr.net https://cdn.socket.io; "
-        "style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; "
-        "font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; "
-        "img-src 'self' data: blob:; "
-        "connect-src 'self' wss: https://js.stripe.com; "
-        "frame-src https://js.stripe.com; "
-        "frame-ancestors 'none'; "
-        "form-action 'self'; "
-        "base-uri 'self'; "
-        "object-src 'none'"
-    )
-    
-    # Prevent browsers from MIME-sniffing
-    response.headers['X-Content-Type-Options'] = 'nosniff'
-    
-    # Prevent clickjacking
-    response.headers['X-Frame-Options'] = 'DENY'
-    
-    # Control referrer information
-    response.headers['Referrer-Policy'] = 'strict-origin-when-cross-origin'
-    
-    # Restrict browser features
-    response.headers['Permissions-Policy'] = 'camera=(), microphone=(), geolocation=()'
-    
-    return response
-```
-
-### 4.2. Cookie Management
-
-The application implements user-controlled cookie management:
-
-```javascript
-// Cookie Consent Popup Script
-document.addEventListener('DOMContentLoaded', function() {
-    // Check if user has already made a cookie choice
-    const cookieConsent = localStorage.getItem('cookieConsent');
-    const cookiePopup = document.getElementById('cookie-consent-popup');
-    
-    // Remove the popup element completely if user has already made a choice
-    if (cookieConsent && cookiePopup) {
-      cookiePopup.parentNode.removeChild(cookiePopup);
-    } else if (!cookieConsent && cookiePopup) {
-      // Show the popup after a short delay if no choice has been made yet
-      setTimeout(() => {
-        cookiePopup.classList.add('show');
-      }, 1000);
-      
-      // Handle Accept button click
-      document.getElementById('accept-cookies').addEventListener('click', function() {
-        acceptCookies(true);
-      });
-      
-      // Handle Reject button click
-      document.getElementById('reject-cookies').addEventListener('click', function() {
-        acceptCookies(false);
-      });
-    }
-    
-    function acceptCookies(accepted) {
-      // Save user's choice to localStorage
-      localStorage.setItem('cookieConsent', accepted ? 'accepted' : 'rejected');
-      
-      // Hide the popup with animation
-      cookiePopup.classList.remove('show');
-      
-      // Remove element completely from the DOM after animation completes
-      setTimeout(() => {
-        if (cookiePopup && cookiePopup.parentNode) {
-          cookiePopup.parentNode.removeChild(cookiePopup);
-        }
-      }, 300);
-    }
-});
-```
-
-### 4.3. Error Handling
-
-The application implements secure error handling to prevent information leakage:
-
-```javascript
-async function performAuthentication() {
-    try {
-      const response = await csrfFetch(`${window.location.pathname}/api/accept`, {
-        method: 'POST'
-      });
-          
-      const data = await response.json();
-      
-      if (data && data.success) {
-        alert('Item authenticated successfully!');
-        window.location = $('#item-link').attr('href');
-      } else {
-        alert('Failed to authenticate item.');
-      }
-    } catch (error) {
-      console.log('Error:', error);
-    }
-}
-```
-
-## 5. Security Monitoring
-
-### 5.1. Security Logging
-
-The application implements comprehensive security audit logging:
-
-```python
-def log_security_event(event_type, user_id, details):
-    """Log security events for audit purposes"""
-    try:
-        security_log = SecurityLog(
-            event_type=event_type,
-            user_id=user_id,
-            details=json.dumps(details),
-            ip_address=request.remote_addr,
-            user_agent=request.user_agent.string,
-            timestamp=datetime.now()
+# Configure logging
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
+    handlers=[
+        # Console handler
+        logging.StreamHandler(),
+        # Set max logfile size to 5MB and keep up to 3 backups
+        RotatingFileHandler(
+            "auction_system.log", 
+            maxBytes=1024 * 1024 * 5,
+            backupCount=3
         )
-        db.session.add(security_log)
-        db.session.commit()
-        
-        # For critical events, also send alert notification
-        if event_type in ['permission_change', 'admin_action', 'authentication_failure_repeated']:
-            send_security_alert(event_type, user_id, details)
-            
-    except Exception as e:
-        # Fallback logging if database logging fails
-        current_app.logger.error(f"Failed to log security event: {str(e)}")
-        current_app.logger.error(f"Event: {event_type}, User: {user_id}, Details: {details}")
+    ]
+)
 ```
 
-### 5.2. Security Testing
+### 4.2. Security Testing
 
 The application includes multiple layers of security testing to identify and address vulnerabilities:
 
@@ -1253,10 +1158,7 @@ output_file: security-report.json
 ```
 
 Our security testing approach includes:
-1. Automated Static Analysis: Regular code scans using Bandit for Python and ESLint for JavaScript
-2. Dependency Scanning: Weekly checks for vulnerable dependencies using tools like Safety and npm audit
-3. Manual Code Reviews: Security-focused code reviews for all changes to authentication, payment, or admin features
-4. Penetration Testing: Quarterly security assessments by qualified security professionals
-5. Vulnerability Disclosure Program: Public channel for reporting security vulnerabilities with defined response timeline
-6. Continuous Integration: Security checks integrated into CI/CD pipeline to catch issues before deployment
-7. Security Regression Testing: Specific test suite to prevent reintroduction of previously-fixed vulnerabilities
+1. Automated Static Analysis: Regular code scans using Bandit for Python
+2. Manual Code Reviews: Security-focused code reviews for all changes to authentication, payment, or admin features
+3. Penetration Testing: Manual requirement testing documented [here](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Functional-Tests)
+4. Unit Testing: Suite of 160 unit tests to check common security vulnerabilities

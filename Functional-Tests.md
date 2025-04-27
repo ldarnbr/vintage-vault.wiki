@@ -7,7 +7,6 @@ This document provides instructions for conducting functional testing of the auc
 2. [Test Case Development](#2-test-case-development)
 3. [Tester Assignments](#3-tester-assignments)
 4. [Testing Tables](#4-testing-tables)
-   - [ID1](#id1)
 
 ## 1. Testing Instructions
 
@@ -130,7 +129,7 @@ Test session persistence | 1. Login to the system<br>2. Navigate to different pa
 Test logout functionality | 1. Login to the system<br>2. Click on the "Logout" button<br>3. Try to access the dashboard without logging in again | The system should log the user out and redirect to the homepage. The dashboard and other protected pages or actions like bidding should be inaccessible when logged out. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
 Test logged out access | 1. Log out of the system<br>2. Visit a live auction page<br>3. Visit the dashboard (/dashboard)<br>4. Login | Visiting privileged pages like the dashboard without logging in should redirect the user to the login page. Upon logging in, the user should be redirected back to the page they requested. The user should be shown a login link when visiting any live auction page. | 28/03/25 | Jamil | **PARTIAL** | | 
 
-## ID2: Option to store customer's card details for quicker purchase process
+### ID2: Option to store customer's card details for quicker purchase process
 **Description**: This requirement enables users to securely save their payment information for future transactions, streamlining the checkout process.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -140,7 +139,7 @@ Test saving card details | 1. Login as a regular user with at least 2 unpaid auc
 Test overwriting saved card | 1. Login as a user with a saved card and at least 2 unpaid auctions<br>2. Navigate to the dashboard and select an unpaid auction<br>3. Pay for the auction using the ["Card" payment method](https://docs.stripe.com/testing?locale=en-GB), do not use the saved card, enter a different card number, and select "Save my payment information for future purchases"<br>4. Attempt to pay for another item using the newly saved card | The system should save the new card details, allowing you to use the new card to pay for the second auction instead of the initially saved card. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
 Test not overwriting saved card | 1. Login as a user with a saved card and at least 2 unpaid auctions<br>2. Navigate to the dashboard and select an unpaid auction<br>3. Pay for the auction using the ["Card" payment method](https://docs.stripe.com/testing?locale=en-GB), do not use the saved card, enter a different card number, and do not select "Save my payment information for future purchases"<br>4. Attempt to pay for another item | The system should retain the initially saved card details, allowing you to use the old card to pay for the second auction instead of the most recently used card. | 28/03/25 | Jamil | **PASSED** | N/A | N/A 
 
-## ID4: Upload item to be auctioned – allowing different duration options (maximum 5 days) and minimum price
+### ID4: Upload item to be auctioned – allowing different duration options (maximum 5 days) and minimum price
 **Description**: This requirement allows users to create new auction listings with configurable durations and reserve prices, enforcing business rules about auction timing and pricing.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
@@ -152,7 +151,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test auction ends after it starts | Create an auction with a start date later than the end date | The app should reject the auction with a validation error "Auction end must occur after auction start time." | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 | Test successful auction creation | Create an auction with valid data | The auction should be created successfully with the message "Auction created successfully!" | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
-## ID5: View the current items being auctioned and the time left
+### ID5: View the current items being auctioned and the time left
 **Description**: This requirement allows users to browse active auctions and view the remaining time for each auction item.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
@@ -160,7 +159,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test viewing active auctions | Navigate to the auction listing page and verify that only active auctions are displayed with a real-time countdown timer. | The system should display all active auctions with an accurately updating countdown timer. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 | Test countdown accuracy | Observe an auction’s countdown timer and verify that it decreases in real time. | The countdown should update accurately (in minutes and seconds) as the auction progresses. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
-## ID6: User can search for specific types of items
+### ID6: User can search for specific types of items
 **Description**: This requirement enables users to search and filter auction items by various criteria (e.g., category, title).
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
@@ -169,7 +168,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test search with no matching results | Enter a search term that does not match any auction items. | The system should display a message indicating no items were found. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 | Test search with partial matches | Enter a common keyword that partially matches multiple auction items. | The system should display all items that contain the keyword in their title or description. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
-## ID7: Handle card payment for successful bids (simulated)
+### ID7: Handle card payment for successful bids (simulated)
 **Description**: This requirement covers the payment processing functionality for winning bidders, simulating card transactions securely.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
@@ -178,7 +177,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test payment with invalid card details | Attempt to make a payment using invalid card details after winning an auction. | The system should reject the payment and display an error message. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 | Test retry payment after failure | After a payment failure, retry payment using valid card details. | The system should process the payment successfully on retry. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
-## ID8: Send confirmation via email if the user won the item
+### ID8: Send confirmation via email if the user won the item
 **Description**: This requirement ensures that winning bidders receive automated email notifications confirming their successful purchase.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
@@ -186,7 +185,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test email confirmation for winning bid | After successful payment, verify that a confirmation email is sent to the winning bidder. | The system should send a clear and detailed confirmation email to the winning bidder. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 | Test email content verification | Verify that the email contains auction details, the winning bid amount, and further instructions. | The email content should be clear, accurate, and contain all relevant auction details. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
-## ID9: Store winning bid confirmation and display on demand
+### ID9: Store winning bid confirmation and display on demand
 **Description**: This requirement allows the system to maintain records of successful bids and provides users with access to their auction win history.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
@@ -194,7 +193,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test retrieval of winning bid confirmation | Log in as the winning bidder and navigate to your auction win history. | The system should display a record of the winning bid along with auction details. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 | Test retrieval of multiple winning bids | Log in as a user with several auction wins and view the win history. | The system should display all winning bids with accurate details for each auction. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
-## ID10: Notify user if they have been outbid, if they won, or if the auction ended
+### ID10: Notify user if they have been outbid, if they won, or if the auction ended
 **Description**: This requirement covers the notification system for auction participants, alerting them of status changes in auctions they are involved in.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
@@ -203,7 +202,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test real-time outbid notification | Place consecutive bids from multiple users and verify that the previous highest bidder receives an immediate outbid notification. | The previous highest bidder should be notified immediately when outbid. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 | Test auction end notification | Allow an auction to conclude and verify that both the winning bidder and the losing bidders receive appropriate notifications. | The winning bidder should receive a win notification and losing bidders should receive an outbid/auction ended notification. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
-## ID11: Automatically update the countdown timer of the auction item in real time
+### ID11: Automatically update the countdown timer of the auction item in real time
 **Description**: This requirement ensures that the auction's remaining time displays update dynamically without page refreshes.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
@@ -211,7 +210,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test real-time countdown timer updates | View an auction page and verify that the countdown timer updates in real time. | The countdown timer should accurately display the remaining time and update without page refreshes. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 | Test countdown update under network delay | Simulate network latency and observe the countdown behavior. | The countdown should remain accurate even under simulated network delays. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
-## ID12: Be able to watch an auction and easily locate the auction later
+### ID12: Be able to watch an auction and easily locate the auction later
 **Description**: This requirement allows users to bookmark or follow specific auctions for quick access and monitoring.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
@@ -221,7 +220,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test watchlist details display | After adding an auction to the watchlist, navigate to the watchlist page and verify that each auction is displayed with correct details (e.g., title, remaining time, current bid, etc.). | The watchlist should display accurate and complete auction details for each bookmarked auction. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 | Test watchlist persistence across sessions | Add an auction to the watchlist, log out, and log back in. | The auction should remain in the watchlist after re-login. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
-## ID13: User can submit an 'Authenticate item request' before auctioning it
+### ID13: User can submit an 'Authenticate item request' before auctioning it
 **Description**: This requirement enables sellers to request professional authentication of their items prior to auctioning.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Notes | Retest Date |
@@ -231,7 +230,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test authentication request with invalid data | Submit an authentication request with missing required fields. | The system should display validation errors and prevent submission until corrected. | 30/03/25 | Yusuf | **PASSED** | N/A | N/A |
 
 
-## ID14: Manager can allocate an item to an expert (based on their expertise and the category)
+### ID14: Manager can allocate an item to an expert (based on their expertise and the category)
 **Description**: This requirement allows managers to assign authentication requests to appropriate subject matter experts based on item categories.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -240,14 +239,14 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test manager can select an expert to assign for authentication | 1. Login as a manager. <br>2. Navigate to the dashboard page and click the authentication requests tab. <br>3. Select an expert using the dropdown selector. <br>4. Attempt to assign the authentication request to the expert by clicking the assign button. | If the expert has any period of availability before the last 3 hours of the auction, they should be successfully assigned to the request. This will be indicated by a window alert stating "Expert assigned successfully". If they don't have availability, a window alert stating "Expert is not available at any time before the last 3 hours of the auction" will pop up and the assignment won't go through. | 28/03/25 | Laurence | PASSED | N/A | |
 | Test manager is shown the availability of the expert to be assigned | 1. Login as a manager. <br>2. Navigate to the dashboard page and click the authentication requests tab. <br>3. Select an expert under the assign expert column using the dropdown. | If the selected expert is available today, "Currently available" will be shown to the left of the assign button. If the expert is not available today, "Not available today" will be shown instead. | 28/03/25 | Laurence | PASSED | N/A | |
 
-## ID15: Manager can search the list of experts and filter them based on category/items/expertise of the item
+### ID15: Manager can search the list of experts and filter them based on category/items/expertise of the item
 **Description**: This requirement provides managers with tools to find appropriate experts using various search and filter criteria.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
 |--------|-------------|------------------|-----------|--------|--------|---------------|-------------|
 | Test manager can filter experts by expertise | 1. Log in with manager credentials. <br>2. Navigate to dashboard. <br>3. Under the Users tab, click the "Expert Availability Overview" button. <br>4. Use the dropdown to select an item category. | The availability calendar will only render the experts with the matching category expertise. | 28/03/25 | Laurence | PASSED | N/A | |
 
-## ID16: Optional: use an AI algorithm to choose the best suitable expert using the information provided
+### ID16: Optional: use an AI algorithm to choose the best suitable expert using the information provided
 **Description**: This requirement implements an intelligent system to automatically match authentication requests with the most qualified available experts.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -257,7 +256,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test AI chooses an expert who has some availability at least three hours before the auction end time when there are no experts available today | 1. Populate the site with experts who are not available today, but have some availability at least 3 hours before the auction end date of an outstanding authentication request. <br>2. Login using manager credentials. <br>3. Navigate to the dashboard and click the authentication requests tab. <br>4. Click auto assign under the recommended expert column. | The AI should recommend the expert who has availability at least three hours before the auction end date, despite no experts being available today. The system should prioritize this expert based on future availability. | 28/03/25 | Laurence | PASSED | N/A | |
 | Test AI makes no recommendation if no experts have any availability at least three hours before the auction end time | 1. Populate the site with experts who have no availability for the duration of the auction to be authenticated. <br>2. Login using manager credentials. <br>3. Navigate to the dashboard and click the authentication requests tab. <br>4. Observe the recommendation next to the relevant pending request. | The AI should not make any recommendation, and the system should display a message stating there are "No available experts" under the recommended expert column. | 28/03/25 | Laurence | FAILED |  | |
 
-## ID17: Expert is notified of an item to be reviewed
+### ID17: Expert is notified of an item to be reviewed
 **Description**: This requirement ensures that experts receive timely notifications when items are assigned to them for authentication.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -265,7 +264,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test expert receives a notification to authenticate an item | 1. Sign in with manager credentials. <br>2. Assign an outstanding authentication request to an expert. <br>3. Sign out, and sign in as the expert that has been assigned. <br>4. Click the bell icon at the top right of the page. | The notifications panel should open with a message stating "You have been assigned to authenticate <listing title>" | 28/03/25 | Laurence | PASSED | N/A | |
 | Test expert can review the listing to be authenticated from the notification | 1. Sign in with manager credentials. <br>2. Assign an outstanding authentication request to an expert. <br>3. Sign out, and sign in as the expert that has been assigned. <br>4. Click the bell icon at the top right of the page. <br>5. Click the notification text pertaining to the authentication assignment. | The site should load the page of the auction item that has been assigned to the expert | 28/03/25 | Laurence | PASSED | N/A | |
 
-## ID18: Expert can open a dialogue with the user to request further information/images/proof
+### ID18: Expert can open a dialogue with the user to request further information/images/proof
 **Description**: This requirement enables direct communication between authentication experts and item owners to gather additional documentation.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -275,7 +274,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test chat time ordering | 1. Sign in with expert credentials. <br>2. Navigate to the authentication request messages page. <br>3. Enter a message in the input box and click send message. <br>4. Sign in with the user credentials which requested authentication. <br>5. Navigate to the selling dashboard. <br>6. Click the "pending" label next to the relevant auction. <br>7. Enter a message in the input box and click send message. | The experts message should be shown at the top of the chat history, with the user message after it. Both should display a timestamp underneath the message pertaining to the minute/date the messages were sent. These should be ordered from oldest to newest. | 28/03/25 | Laurence | PASSED | N/A | |
 | Test images can be sent | 1. Sign in with expert credentials. <br>2. Navigate to the authentication request messages page. <br>3. Enter a message in the input box. <br>4. Click the dash bordered box and select up to 5 images from the file selector. <br>5. Click the send message button. <br>6. Repeat steps using user credentials. | In the chat history there should be a message from the expert with the attached images, followed by a message from the user with attached images. | 28/03/25 | Laurence | PASSED | N/A | |
 
-## ID19: Expert can approve or decline the items authenticity
+### ID19: Expert can approve or decline the items authenticity
 **Description**: This requirement allows experts to provide definitive authentication decisions on items and record their findings.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -283,7 +282,7 @@ Test not overwriting saved card | 1. Login as a user with a saved card and at le
 | Test expert can approve item authenticity | 1. Sign in with expert credentials with atleast one outstanding authentication request. <br>2. Navigate to the dashboard page. <br>3. Click the "Pending Authentications" tab. <br>4. Click on the "Review" button next to the item to be authenticated. <br>5. Click the green "Authenticate" button at the bottom of the page. <br>6. Click the green "Yes, authenticate" button in the window alert. | The site should redirect to the auction item page with a green "Authenticated" label below the auction title. The chat page will no longer accept messages between the expert and user. In the expert dashboard, the pending authentication item will be moved to the completed authentications tab with an "Authenticated" status label. | 28/03/25 | Laurence | PASSED | N/A | |
 | Test expert can decline item authenticity | 1. Sign in with expert credentials with atleast one outstanding authentication request. <br>2. Navigate to the dashboard page. <br>3. Click the "Pending Authentications" tab. <br>4. Click on the "Review" button next to the item to be authenticated. <br>5. Click the red "Decline" button at the bottom of the page. <br>6. Click the red "Yes, decline" button in the window alert. | The site should redirect to the auction item page with a red "Authentication Declined" label below the auction title. The chat page will no longer accept messages between the expert and user. In the expert dashboard, the pending authentication item will be moved to the completed authentications tab with an "Declined" status label. | 28/03/25 | Laurence | PASSED | N/A | |
 
-## ID20: Set a priority system: 1 - general user, 2 - expert, 3 - manager
+### ID20: Set a priority system: 1 - general user, 2 - expert, 3 - manager
 **Description**: This requirement establishes a role-based permission hierarchy to control system access and functionality.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -295,7 +294,7 @@ Test manager permissions | 1. Login as an expert (e.g. diana@example.com)<br>2. 
 Test manager view of authentication messages | 1. Login as a manager (e.g. diana@example.com)<br>2. Click on any item on the homepage with an "Authenticated", "Authentication Pending", or "Declined" tag<br>3. Click the "Click to view authentication request" button | Managers should be able to view any authentication message log, but should not be able to add messages or authenticate items themselves. | 29/03/25 | Jamil | **PASSED** | N/A | N/A
 Test expert view of authentication messages | 1. Login as an expert (e.g. charlie@example.com)<br>2. Click into any pending authentication in the dashboard<br>3. Return to the dashboard and click into any completed authentication<br>4. Go to the homepage and click on any item with an "Authenticated", "Authentication Pending", or "Declined" tag | Experts should only be able to view message logs for authentication requests that they have been assigned to, there should be no link to the authentication requests for other items. Clicking into a completed authentication should only show the message log. Clicking into a pending authentication should allow the expert to "Authenticate", "Decline", or "Reassign" an authentication request. | 29/03/25 | Jamil | **PASSED** | N/A | N/A
 
-## ID21: Expert: have a minimal version of the manager interface
+### ID21: Expert: have a minimal version of the manager interface
 **Description**: This requirement provides experts with a limited subset of management functionality needed for their specific responsibilities.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -304,7 +303,7 @@ Test expert view of authentication messages | 1. Login as an expert (e.g. charli
 | Test expert can see their pending authentications | 1. Sign in with expert credentials. <br>2. Click the dashboard button at the top right of the page. <br>3. Select the "Pending Authentications" tab. | A list of all outstanding authentication requests associated with the expert will be shown. | 28/03/25 | Laurence | PASSED | N/A | |
 | Test expert can see their authentication history | 1. Sign in with expert credentials. <br>2. Click the dashboard button at the top right of the page. <br>3. Select the "Completed Authentications" tab. | A list of all completed authentication requests associated with the expert will be shown. | 28/03/25 | Laurence | PASSED | N/A | |
 
-## ID22: Expert can choose time periods when they are available/unavailable
+### ID22: Expert can choose time periods when they are available/unavailable
 **Description**: This requirement allows authentication experts to set their availability schedule in the system.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -313,7 +312,7 @@ Test expert view of authentication messages | 1. Login as an expert (e.g. charli
 | Test expert can remove availability | 1. Sign in with expert credentials. <br>2. Click the username dropdown in the top right of the page. <br>3. Click "Update Availability". <br>4. Select "Unavailable" in the status dropdowns for some dates. <br>5. Click "Save Availability". | A success message stating "Availability updated successfully" will appear at the top of the page. For the updated date, the input boxes for the start and end times will be disabled and coloured dark grey. | 28/03/25 | Laurence | PASSED | N/A | |
 | Test expert cannot modify availability history | 1. Sign in with expert credentials. <br>2. Click the username dropdown in the top right of the page. <br>3. Click "Update Availability". <br>4. Attempt to alter dropdown inputs for past dates. | The inputs for past dates should be disabled, indicated by dark grey colouring which prevents any input. | 28/03/25 | Laurence | PASSED | N/A | |
 
-## ID23: Manager can view a list of currently available experts
+### ID23: Manager can view a list of currently available experts
 **Description**: This requirement enables managers to identify which experts are currently available for authentication requests.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -322,7 +321,7 @@ Test expert view of authentication messages | 1. Login as an expert (e.g. charli
 | Test manager can filter dashboard to show only expert users | 1. Sign in with manager credentials. <br>2. Navigate to the dashboard. <br>3. Select the Users tab. <br>4. Click the filter dropdown next to the search input field and select the "Experts" user role filter. | All experts should be listed under the User Roles Management section. Information such as email, sign up date and role should be shown for each expert. | 28/03/25 | Laurence | PASSED | N/A | |
 | Test manager can filter experts by availability | 1. Log in with manager credentials. <br>2. Navigate to dashboard. <br>3. Under the Users tab, click the "Expert Availability Overview" button. <br>4. Click the "Show only currently available experts" button. | The calendar will only render experts with same day availability. | 28/03/25 | Laurence | FAILED |  | |
 
-## ID24: Manager can configure the percentage costs for posting the items
+### ID24: Manager can configure the percentage costs for posting the items
 **Description**: This requirement allows managers to set and adjust fee structures for auction listings.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -335,7 +334,7 @@ Test non-numeric inputs | 1. Login as a manager (e.g. diana@example.com) and vis
 Test invalid fees | 1. Login as a manager (e.g. diana@example.com) and visit the configuration menu in the dashboard<br>2. Make note of the initial values on the page<br>3. Attempt to each of the fees to a negative number like -1 <br>4. Click "Update" on the modified field<br>5. Repeat for changing the fee to a number above 100<br>6. Refresh the page | The system should not allow any negative fees or fees over 100, displaying the error: "Invalid fee: must be between 0 and 100". | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test invalid durations | 1. Login as a manager (e.g. diana@example.com) and visit the configuration menu in the dashboard<br>2. Make note of the initial values on the page<br>3. Attempt to change the duration to 0 and -1 in turn <br>4. Click "Update" on the modified field<br>5. Repeat for changing the fee to a number above 365<br>6. Refresh the page | The system should not allow any non-positive durations or those above 365 days, displaying the error: "Invalid auction duration: must be between 1 and 365 days". | 13/04/25 | Jamil | **PARTIAL** | N/A | N/A
 
-## ID25: Manager has access to change priority setting of users
+### ID25: Manager has access to change priority setting of users
 **Description**: This requirement enables managers to modify user roles and permission levels within the system.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -351,7 +350,7 @@ Test role change applied (expert to general user) | 1. Login as an expert whose 
 Test role change applied (expert to manager) | 1. Login as an expert whose role has been changed to manager (e.g. oliver@example.com)<br>2. Check that a new notification is present: "Your role has been updated from Expert to Manager"<br>3. If possible, access the user's email account and check for a role modification email<br>4. Attempt to access the expert availability settings (/expert/availability)<br>5. Attempt to access the manager expert schedule (/manager/expert-availability)<br>6. Attempt to create an auction (/create) <br>7. Check the dashboard<br>8. Attempt to bid on an auction | The system should allow access to manager functions and deny access to general user and expert functions, redirecting to the homepage and displaying a message: "You are not authorised to access this page" or "Only general users can create auctions". The manager expert view should be unrestricted and the dashboard should be the manager dashboard with title "Management Dashboard". There should be no links to creating an auction throughout the site and no option to bid on auctions in this view. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test changing back roles | 1. Login as an expert (e.g. diana@example.com)<br>2. Go to the users dashboard view<br>3. Pick an expert and change them to a user (e.g. emma@example.com)<br>4. Change that same individual back to an expert again<br>4. Logout and log in as the expert you modified (emma@example.com)<br>5. Check the notifications<br>6. Attempt to access the expert availability settings (/expert/availability)<br>7. Attempt to access the manager expert schedule (/manager/expert-availability)<br>8. Attempt to create an auction (/create) <br>9. Check the dashboard<br>10. Attempt to bid on an auction<br>11. Repeat steps 1-10 by modifying a user's role to expert and back again in step 3 (e.g. kevin@example.com) | The net result to the user should be no change in their role. The user should receive 2 notifications with the final role change above the initial role change. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 
-## ID26: Manager: View weekly costs for auction site
+### ID26: Manager: View weekly costs for auction site
 **Description**: This requirement provides managers with reports on the income of the auction platform.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -359,7 +358,7 @@ Test changing back roles | 1. Login as an expert (e.g. diana@example.com)<br>2. 
 Test access statistics | 1. Login as a manager (e.g. diana@example.com)<br>2. Count the number of live auctions on the homepage<br>3. Change the homepage filter to "Ended Auctions" and sum up the total price for all complete auctions with at least 1 bid<br>4. Click on the dashboard and select the "Statistics" tab<br>5. Check the number of "Active Auctions" matches the number of live auctions<br>6. Check that the "Projected Revenue" matches the calculated revenue<br>7. Check that the number of ended auctions in the "Paid Auctions" pane matches what was seen on the homepage | The system should calculate revenue properly and display the correct number of active auctions. It should also display total users, number of paid auctions out of completed auctions, paid revenue, and commission income as well as average commission percentage. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test update statistics | 1. Login as a manager (e.g. diana@example.com)<br>2. Navigate to the "Statistics" tab in the dashboard<br>3. Take note of the current statistics values<br>4. Log out<br>5. Log in as a general user with at least 1 unpaid auction (e.g. alice@example.com)<br>6. Pay for an authenticated auction in the dashboard<br>7. Log out<br>8. Log back in as a manager and return to the statistics page<br>9. Check that the "Paid Auctions", "Paid Revenue", and "Commission Income" panes have updated appropriately<br>10. Repeat steps 4-9 for an unathenticated auction, ensuring that the commission income % changes as expected when paying for authenticated and unauthenticated items | The system should update the management statistics upon auction payment following a page refresh. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 
-## ID27: Manager: plot weekly income graphically
+### ID27: Manager: plot weekly income graphically
 **Description**: This requirement enables visual representation of auction site income through graphical reports.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -367,7 +366,7 @@ Test update statistics | 1. Login as a manager (e.g. diana@example.com)<br>2. Na
 Test access graphs | 1. Login as a manager (e.g. diana@example.com)<br>2. Click on the dashboard and select the "Statistics" tab<br>3. Check that a graph is visible on the bottom of the page<br>4. Try clicking each of the 3 checkboxes for "Time Period" in turn<br>5. Change the "Revenue Type" to "Paid"<br>6. Ensure that the graphical values match up with the statistics panes above | The system should display the revenue on a graph. There should be toggles for time period allowing filtering between the current week, current month, or last 6 months. The manager should be able to select between projected revenue and paid revenue which distinguishes between all revenue from completed auctions versus revenue from only auctions that have been paid for. The graph should match the statistics panels. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test update statistics | 1. Login as a manager (e.g. diana@example.com)<br>2. Navigate to the "Statistics" tab in the dashboard<br>3. Take note of the current statistics graph<br>4. Log out<br>5. Log in as a general user with at least 1 unpaid auction (e.g. alice@example.com)<br>6. Pay for an authenticated auction in the dashboard<br>7. Log out<br>8. Log back in as a manager and return to the statistics page<br>9. Check that the graph values have updated appropriately<br>10. Ensure the graphical values match up with the statistics panes above | The system should update the statistics graphs upon auction payment following a page refresh. The graph should match the statistics panels.  | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 
-## ID28: All users can update their information
+### ID28: All users can update their information
 **Description**: This requirement allows all system users to modify their account information.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -391,7 +390,7 @@ Test update invalid password |  1. Login as any user and navigate to the update 
 Test update password with wrong current password | 1. Login as any user and navigate to the update page<br>2. Enter the user's current password with an additional character<br>3. Change the "New Password" to a valid original password (e.g. Pass@123)<br>4. Confirm the new password<br>5. Click "Update Password" | The system should not modify the saved password and error banner: "Incorrect current password" | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test update password with wrong confirmation | 1. Login as any user and navigate to the update page<br>2. Enter the user's current password<br>3. Change the "New Password" to a valid original password (e.g. Pass@123)<br>4. Confirm the new password and add an additional character<br>5. Click "Update Password" | The system should not modify the saved password and warning message: "Passwords must match" | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 
-## ID29: Support usage by multiple clients simultaneously
+### ID29: Support usage by multiple clients simultaneously
 **Description**: This requirement ensures the system can handle concurrent users.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |
@@ -446,3 +445,4 @@ Test concurrent message delivery to managers with images | 1. Login as a manager
 Test concurrent payments for different auctions on different accounts | 1. Login as User1 (e.g. alice@example.com) with at least one unpaid auction in a regular tab<br>2. Login as User2 (e.g. robert@example.com) with at least one unpaid auction in an incognito tab<br>3. Navigate to the dashboard and select unpaid auctions in both tabs<br>4. In the regular tab, User1 initiates payment for their auction<br>5. Simultaneously in the incognito tab, User2 initiates payment for their auction<br>6. Complete both payment processes at the same time<br>7. Check the payment status in both dashboards | Both payments should be processed correctly without errors. After payment completion, both users should see their auctions marked as paid in their respective dashboards. The auction payment status should be updated in the database for both users. | 13/04/25 | Jamil | **PASSED** | N/A| N/A
 Test concurrent payments for different auctions on the same account | 1. Login as the same user (e.g. alice@example.com) with at least two unpaid auctions in both a regular tab and an incognito tab<br>2. Navigate to the dashboard in both tabs<br>3. In the regular tab, select and initiate payment for Auction1<br>4. Simultaneously in the incognito tab, select and initiate payment for Auction2<br>5. Complete both payment processes at the same time<br>6. Check the payment status for both auctions in the dashboard<br>7. Log out and log back in to verify payment status persists | Both payments should be processed correctly without errors. After payment completion, the user should see both auctions marked as paid in their dashboard. | 13/04/25 | Jamil | **PASSED** | N/A | N/A
 Test concurrent payments for the same auction | 1. Login as the same user (e.g. alice@example.com) with at least one unpaid auction in both a regular tab and an incognito tab<br>2. Navigate to the dashboard in both tabs<br>3. In both tabs, select and initiate payment for the same auction<br>4. Complete the payment process in one tab<br>5. Attempt to complete the payment in the second tab<br>6. Check the payment status in both tabs<br>7. Log out of the buyer's account and login as the seller<br>8. Check that you've only received a single payment notification as the seller | The first payment should be processed correctly and the auction should be marked as paid. The second payment should use the same checkout session and appear to go through without error, but will not take payment. Logging in as the seller, they should only receive a single payment notification. | 13/04/25 | Jamil | **FAILED** | |
+

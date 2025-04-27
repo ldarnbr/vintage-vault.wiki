@@ -3,10 +3,10 @@
 This document outlines the UI/UX, spelling, accessibility, and responsive design testing for our auction platform across different devices and browsers. Each tester is assigned a specific device and browser combination and is responsible for testing ALL pages of the site.
 
 ## Table of Contents
-- [1. Testing Instructions](#1-testing-instructions)
-- [2. Testing Criteria](#2-testing-criteria)
-- [3. Tester Assignments](#3-tester-assignments)
-- [4. Testing Tables](#4-testing-tables)
+1. [Testing Instructions](#1-testing-instructions)
+2. [Testing Criteria](#2-testing-criteria)
+3. [Tester Assignments](#3-tester-assignments)
+4. [Testing Tables](#4-testing-tables)
 
 ## 1. Testing Instructions
 

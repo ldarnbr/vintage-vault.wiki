@@ -1,8 +1,14 @@
-# UI/UX and Accessibility Testing Assignments
-
-## Testing Instructions
+# UI/UX and Accessibility Testing
 
 This document outlines the UI/UX, spelling, accessibility, and responsive design testing for our auction platform across different devices and browsers. Each tester is assigned a specific device and browser combination and is responsible for testing ALL pages of the site.
+
+## Table of Contents
+- [1. Testing Instructions](#1-testing-instructions)
+- [2. Testing Criteria](#2-testing-criteria)
+- [3. Tester Assignments](#3-tester-assignments)
+- [4. Testing Tables](#4-testing-tables)
+
+## 1. Testing Instructions
 
 ### How to Complete the Testing Table:
 1. For each page, assess all four aspects: UI/UX, Spelling/Grammar, Responsive Design, and Accessibility
@@ -29,7 +35,7 @@ This document outlines the UI/UX, spelling, accessibility, and responsive design
 5. Document all findings in the provided table
 6. Report any critical issues through Whatsapp
 
-## Testing Criteria
+## 2. Testing Criteria
 
 ### Accessibility Testing Checklist
 
@@ -90,20 +96,19 @@ This document outlines the UI/UX, spelling, accessibility, and responsive design
    - Navigation adapts appropriately (hamburger menu, etc.)
    - Images scale properly
 
-## Tester Assignments
+## 3. Tester Assignments
 
 | Tester   | Device           | Browser       | Screen Size        |
 |----------|------------------|---------------|---------------------|
-| Tester 1 | Windows Desktop  | MS Edge       | 15" – 1920x1080     |
-| Tester 2 | iPad Air         | Safari        | 10.9" – 2360x1640   |
-| Tester 3 | iPhone 12 Pro    | Safari        | 6.1" – 1170x2532    |
-| Tester 4 | iPad 10th Gen    | Safari        | 10.9" – 2360x1640   |
-| Tester 5 | iPad Pro M1 2022 | Google Chrome | 12.9" – 2732x2048   |
+| Muhammad | Windows Desktop  | MS Edge       | 15" – 1920x1080     |
+| Nadia    | iPhone 12 Pro    | Safari        | 6.1" – 1170x2532    |
+| Zak      | iPad 10th Gen    | Safari        | 10.9" – 2360x1640   |
+| Zak      | iPad Pro M1 2022 | Google Chrome | 12.9" – 2732x2048   |
 
 
-## Testing Tables
+## 4. Testing Tables
 
-### Tester 1: Windows Desktop (MS Edge)
+### Muhammad: Windows Desktop (MS Edge)
 
 | Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found |
 |------|-------|------------------|-------------------|---------------|--------------|
@@ -123,33 +128,10 @@ This document outlines the UI/UX, spelling, accessibility, and responsive design
 | FAQ | Pass | Pass | Pass | Pass | None |
 | Terms & Conditions | Pass | Pass | Pass | Pass | None |
 | Privacy Policy | Pass | Pass | Pass | Pass | None |
-| Notification | Minor | Pass | Pass | Pass | Double Scrollbar|
+| Notification | [Minor](https://github.com/COMP2913-24-25/comp2913-team17/issues/186) | Pass | Pass | Pass | Double Scrollbar|
 | 404 | Pass | Pass | Pass | Pass | None |
 
-### Tester 2: iPad Air (Safari)
-
-| Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found |
-|------|-------|------------------|-------------------|---------------|--------------|
-| Home | | | | | |
-| Item Page | | | | | |
-| Login | | | | | |
-| Register | | | | | |
-| User Dashboard | | | | | |
-| User Settings | | | | | |
-| Auction Creation | | | | | |
-| Expert Dashboard | | | | | |
-| Item Authentication | | | | | |
-| Expert Availability | | | | | |
-| Manager Dashboard | | | | | |
-| Manager Expert View | | | | | |
-| About Us | | | | | |
-| FAQ | | | | | |
-| Terms & Conditions | | | | | |
-| Privacy Policy | | | | | |
-| Notification | | | | | |
-| 404 | | | | | |
-
-### Tester 3: iPhone 12 Pro (Safari)
+### Nadia: iPhone 12 Pro (Safari)
 
 | Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found |
 |------|-------|------------------|-------------------|---------------|--------------|
@@ -173,7 +155,7 @@ This document outlines the UI/UX, spelling, accessibility, and responsive design
 | 404 | Pass | Pass | Pass | Pass | None |
 
 
-### Tester 4: iPad 10th Gen (Safari)</h3>
+### Zak: iPad 10th Gen (Safari)
 
 Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found
 -- | -- | -- | -- | -- | --
@@ -196,7 +178,7 @@ Privacy Policy | Pass | Pass | Pass | Pass | None
 Notification | Pass | Pass | Pass | Pass | None
 404 | Pass | Pass | Pass | Pass | None
 
-### Tester 5: iPad Pro M1 2022 (Google Chrome)</h3>
+### Zak: iPad Pro M1 2022 (Google Chrome)</h3>
 
 Page | UI/UX | Spelling/Grammar | Responsive Design | Accessibility | Issues Found
 -- | -- | -- | -- | -- | --

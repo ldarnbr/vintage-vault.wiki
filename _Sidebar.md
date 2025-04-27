@@ -43,7 +43,8 @@
    * [Account Security Review](./Account-Security-Review)
 
 ### [Routes](./Routes)
-  * [Template Route](./Template-Route)
+  * [[Standard Routes]]
+  * [[RESTful Routes]]
 
 ### [Sprint Records](./Sprint-Records)
   * [Sprint 1](./Sprint-1)

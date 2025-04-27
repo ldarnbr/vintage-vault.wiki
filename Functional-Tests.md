@@ -1,20 +1,25 @@
-# Functional Requirements Testing Tables
-
-## Overview
+# Functional Requirements Testing
 
 This document provides instructions for conducting functional testing of the auction platform. Functional testing focuses on verifying that each feature operates according to its requirements. Each tester is assigned specific functional requirements to test thoroughly.
 
-## How to Complete the Testing Tables
+## Table of Contents
+1. [Testing Instructions](#1-testing-instructions)
+2. [Test Case Development](#2-test-case-development)
+3. [Tester Assignments](#3-tester-assignments)
+4. [Testing Tables](#4-testing-tables)
+   - [ID1](#id1)
+
+## 1. Testing Instructions
 
 ### Table Structure
-Each functional requirement has its own testing table with the following columns - see ID1 for a sample table:
+Each functional requirement has its own testing table with the following columns:
 - **Method**: Name of the test case
 - **Description**: Steps to execute the test
 - **Expected Outcome**: What should happen if the system is working correctly
 - **Test Date**: When the test was performed
 - **Tester**: Name of person who conducted the test
 - **Status**: Current status of the test (see status values below)
-- **Retest Status**: Documentation of fixes and observations from retesting
+- **Retest Status**: Status of the test once changes have been pushed
 - **Retest Date**: When retesting was performed after a fix
 
 ### Status Values
@@ -26,22 +31,19 @@ Use the following values in the Status column:
 ### Testing Process
 
 1. **Test Execution**:
-   - Write out a brief sentence for what you are testing under **Method**, ideally you should try and test everything associated with a feature, really try and break it
+   - Write out a brief sentence for what you are testing under **Method**. You should try and test everything associated with a feature and really try to break it
    - Write out a detailed step-by-step sequence of instructions for how to go about your testing under **Description**
    - Write out how you would expect the system to behave under the **Expected Outcome**
    - Write out the date, your name and the observed test status from above in the **Test Date**, **Tester**, and **Status** columns respectively
-   - If a test fails or partially fails, create an issue for it and explicitly link to it like this: [Failed](https://github.com/COMP2913-24-25/comp2913-team17/issues/73). We can have multiple tests link to the same issue if they're closely related, but each should get their own link to the same issue. This should be in the **Status** column
-   - Document the actual results observed
-   - Compare actual results with expected outcomes
-   - Take screenshots of any issues encountered
-   - Record the exact error messages if applicable
+   - If a test fails or partially fails, create an issue for it and explicitly link to it like this: [**FAILED**](https://github.com/COMP2913-24-25/comp2913-team17/issues/73). We can have multiple tests link to the same issue if they're closely related, but each should get their own link to the same issue. This should be in the **Status** column
+   - If a test passes, fill the **Retest Status** and **Retest Date** columns with "N/A"
 
 2. **Retesting**:
    - After we fix reported issues (as reported through a meeting or Whatsapp), retest the functionality
    - Update the **Retest Status** with the new status
    - Record the **Retest Date**
 
-## Test Case Development Guidelines
+## 2. Test Case Development
 
 1. **Test Case Design**:
    - Include both positive tests (expected usage) and negative tests (error conditions)
@@ -53,14 +55,11 @@ Use the following values in the Status column:
    - Name the test method clearly to indicate what's being tested
    - Write clear, step-by-step descriptions that anyone could follow
    - Define specific expected outcomes with exact messages or behaviours
-   - Include test data values needed
+   - Include test data values where appropriate
 
+## 3. Tester Assignments
 
-## Assignments
-
-# Functional Testing Assignments (3 Testers)
-
-## Tester 1: User Management & Administration (Jamil)
+### Jamil: User Management & Administration
 **Focus Area**: User accounts, system performance, and administrative functions
 
 | ID | Requirement |
@@ -75,7 +74,7 @@ Use the following values in the Status column:
 | 28 | All users can update their information |
 | 29 | Support usage by multiple clients simultaneously |
 
-## Tester 2: Auction Core Functionality (Yusuf)
+### Yusuf: Auction Core Functionality
 **Focus Area**: Auction creation, bidding process, payments, and notifications
 
 | ID | Requirement |
@@ -91,7 +90,7 @@ Use the following values in the Status column:
 | 12 | Be able to watch an auction and easily locate the auction later |
 | 13 | User can submit an 'Authenticate item request' before auctioning it |
 
-## Tester 3: Authentication System (Laurence)
+### Laurence: Authentication System
 **Focus Area**: Complete authentication workflow for experts and managers
 
 | ID | Requirement |
@@ -106,7 +105,9 @@ Use the following values in the Status column:
 | 22 | Expert can choose time periods when they are available/unavailable |
 | 23 | Manager can view a list of currently available experts |
 
-## ID1: Support user accounts and user login
+## 4. Testing Tables
+
+### ID1: Support user accounts and user login
 **Description**: This requirement covers the functionality for users to create accounts, log in to the system, and manage their authentication state.
 
 | Method | Description | Expected Outcome | Test Date | Tester | Status | Retest Status | Retest Date |

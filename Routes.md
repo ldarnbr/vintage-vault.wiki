@@ -1,3 +1,4 @@
 ## Quick Links
 
-- [Template Route](https://github.com/COMP2913-24-25/comp2913-team17/wiki/Template-Route)
+- [[Standard Routes]]
+- [[RESTful Routes]]

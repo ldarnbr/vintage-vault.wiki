@@ -10,7 +10,7 @@
   * [Group Reflection](./Group-Reflection)
 
 ### [[Research]]
-  * [[SQIRO]]
+  * [[Requirements Capture]]
   * [[Use Cases]]
   * [[Activity Diagrams]]
 

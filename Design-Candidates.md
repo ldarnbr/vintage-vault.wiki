@@ -1,6 +1,11 @@
-# Design Candidates
+During sprint 3, we focused on giving our site a fresh look to make it more visually appealing, user-friendly, and accessible. To figure out the best styling, each team member had a go at redesigning the homepage with their own personal touch. After looking through everything, we decided to blend the best elements from Jamil and Muhammad's designs for our final look. All designs are presented below with some commentary from their authors.
 
-During sprint 3, we focused on transforming the site's visual design to enhance appeal, user experience, and accessibility. To determine the best aesthetic approach, team members created their own version of the homepage with their preferred styling, which you can see showcased below. After careful consideration, we decided to move forward with a design that blends the best elements from Jamil and Muhammad's concepts.
+## Table of Contents
+1. [Jamil](#1-jamil-khwarazmi)
+2. [Muhammad](#2-muhammad-nabil-bin-muhammad-saiful-wong)
+3. [Zak](#3-zakwan-malik)
+4. [Nadia](#4-nadia-rahman)
+5. [Yusuf](#5-yusuf-khan)
 
 ## 1. Jamil Khwarazmi
 
@@ -9,16 +14,16 @@ During sprint 3, we focused on transforming the site's visual design to enhance 
 ## Justification
 
 ### a) Brutalist Aesthetic
-The design embraces the previously explored brutalist principles through bold typography with stark colour contrasts. The layout features clean lines and minimal decoration, allowing content to command attention while using softer edges on auction tags as deliberate visual relief.
+The design leans into the brutalist principles the team discussed during earlier sprints with bold text and strong differentiation between the black and orange. I kept the layout clean with minimal decoration so the content really stands out, with softened edges on auction tags as deliberate visual contrast.
 
 ### b) Animated Hero
-The hero section incorporates a typing animation effect that dynamically showcases various auction categories, transforming a static homepage into an interactive experience. This animation, along with subtle entrance animations for page elements during initial loading, creates visual interest and guides the user's attention to key information without overwhelming the interface.
+I added a typing animation in the hero section that cycles through different auction categories to bring some life to what would otherwise be a static page.
 
 ### c) Iconography
-Strategic placement of icons throughout the interface creates visual anchors that enhance navigation and functionality recognition. The authentication status indicators, category tags, and search functionality all benefit from distinctive icons that reduce cognitive load and provide instant visual cues about content status and interaction options.
+I sprinkled icons throughout the interface to help with navigation and make features instantly recognisable. The login indicators, category tags, and search function all have distinct icons that make it easier to understand what's what at a glance.
 
 ### d) Storytelling Focus
-The interface emphasises the narrative value of auctioned items through the hero tagline. This storytelling approach elevates the transaction from mere purchasing to cultural participation, creating emotional connections that enhance user engagement and perceived value.
+The interface puts the stories behind auction items front and centre through the hero tagline. This approach makes the whole experience feel less transactional and more important.
 
 ## 2. Muhammad Nabil bin Muhammad Saiful Wong
 
@@ -27,19 +32,19 @@ The interface emphasises the narrative value of auctioned items through the hero
 ## Justification
 
 ### a) Gold and Black Theme
-This theme reflects a sophisticated and modern aesthetic. It combines elegance with a bold visual impact, ensuring a memorable user experience, and ideal for establishing a professional and luxurious identity.
+I went with a gold and black colour palette to create something that feels sophisticated and modern. It's a bit bold but elegant - perfect for making a memorable impression and giving the site that professional, luxury vibe.
 
 ### b) Slideshow
-A slideshow enhances visual engagement by showcasing key elements, announcements, or products in an interactive way. It provides an opportunity to feature content effectively and grab the audience's attention.
+I included a slideshow to make things more visually engaging. It's a great way to showcase featured items or announcements in an interactive way that grabs people's attention.
 
 ### c) About Us Section
-The "About Us" section is critical for introducing the organisation behind the project. It builds trust by sharing the mission, vision, and story, creating a personal connection with the audience.
+I think having an "About Us" section is super important for building trust. It gives us a chance to share our story and mission, and helps create a personal connection with visitors.
 
 ### d) Footer
-The footer serves as a section for additional resources and information, such as contact details, social media links, and site navigation. It ensures accessibility and supports user convenience.
+The footer's like a handy toolbox at the bottom with all the extra stuff users might need - contact info, social links, site navigation. It's all about making things more convenient.
 
 ### e) Top Contact Bar
-A top contact bar provides immediate access to essential contact information, ensuring users can quickly reach out. This feature is valuable for fostering communication and improving user experience.
+I added a contact bar at the top so users can easily reach out if they need to. It's a small touch but goes a long way in making the site feel more user-friendly and professional (even if the contact information doesn't actually work).
 
 ### 3. Zakwan Malik
 
@@ -48,16 +53,16 @@ A top contact bar provides immediate access to essential contact information, en
 ## Justification
 
 ### a) Elegant Warm Colour Palette
-This design pairs soft creams/beiges with light browns and hints of gold, to provide an elegant yet vintage ambiance. The colour palette is warm and cozy, but also symbolic of of aged parchment and antique frames, to enhance the 'vintage' aesthetics of the site.
+I combined soft creams and beiges with light browns and touches of gold to create an elegant but vintage feel. The colours are warm and cozy, but they also remind you of aged parchment and antique frames - really playing up that 'vintage' vibe we're going for.
 
 ### b) Interactive & Responsive Touch
-Subtle hover animations and responsive design elements add life into user interactions. Buttons and product cards respond gently when hovered or tapped, adding to the delicate, antique aesthetic without overwhelming the experience. This dynamic feature would make users potentially want to use and explore the site more.
+I added some subtle animations when you hover over buttons and product cards to make interactions feel more lively. Nothing too flashy - just enough to add a bit of life to the experience and make people want to click around and explore more.
 
 ### c) Brutalist Design Nuances
-Drawing on brutalist design principles, the page uses minimal elements with bold typography. Blocks of content have sharp outlines, and plenty of whitespace places attention on auction items. The design avoids unnecessary ornamentation, reinforcing clarity and highlighting key information at a glance.
+I borrowed some ideas from brutalist designs, using minimal elements and bold typography. Content blocks have clear outlines, and I left plenty of white space to make the auction items stand out. No unnecessary fluff - just clean, clear presentation that highlights what matters.
 
 ### d) Simple, Uncongested UI
-Concise layouts and well-spaced cards mean every page remains visually clean. User navigation is simple; essential functions—like search, notifications, and account actions—presented in an uncluttered top bar. Ensures focus remains on the discovering and bidding aspect of the platform
+I kept the layouts clean and gave the cards plenty of breathing room so pages don't feel cluttered. Navigation is straightforward with just the essentials of search, notifications, and account details in an uncluttered top bar. This keeps the focus on what the site's really about: discovering and bidding on important items.
 
 ## 4. Nadia Rahman
 
@@ -66,16 +71,16 @@ Concise layouts and well-spaced cards mean every page remains visually clean. Us
 ## Justification
 
 ### a) Cool-Toned Vintage Theme
-This design is inspired by traditional antique aesthetics, utilising a cool-toned brown colour scheme that enhances the nostalgic and luxurious feel of the platform. The muted earthy palette creates a sense of warmth and trust, appealing to collectors and vintage enthusiasts.
+My design draws inspiration from traditional antique aesthetics, with a cool-toned brown colour scheme that really brings out that nostalgic, luxurious feel. The earthy colours create a sense of warmth and trust that I think will really appeal to collectors and vintage lovers.
 
 ### b) Elegant Typography
-The interface features sophisticated, old-style typography, reminiscent of vintage auction houses and historical marketplaces. This font choice adds character while maintaining readability.
+I chose fonts that have that sophisticated, old-style look you'd expect to see in vintage auction houses. They add character while still being easy to read.
 
 ### c) Improved Homepage Structure
-The homepage layout has been designed to prioritise user experience, featuring an intuitive search bar, categorised auction listings, and a call-to-action section. The elements are structured for easy navigation and seamless interaction.
+I reorganised the homepage to make it more user-friendly, with an intuitive search bar, categorised auction listings, and a clear call-to-action. Everything's arranged to make navigation and interaction as smooth as possible.
 
 ### d) Subtle Visual Enhancements
-The design includes bordered sections, soft gradients, and vintage-inspired accents to subtly highlight key features without overwhelming the user. These touches reinforce the theme while keeping the interface clean and functional.
+I included some bordered sections, soft gradients, and vintage-inspired touches to highlight important features without overwhelming users. These little details reinforce the theme while keeping everything clean and functional.
 
 ## 5. Yusuf Khan
 
@@ -84,10 +89,10 @@ The design includes bordered sections, soft gradients, and vintage-inspired acce
 ## Justification
 
 ### a) Minimalistic Aesthetic
-This design embraces simplicity. The layout has clean colours and contrast. The page gets straight to the point and looks professional. Great inspiration was taken from the eBay and Amazon designs.
+My design keeps things really simple. The layout has clean colours and good contrast. The page doesn't mess around - it gets straight to the point and looks professional. I took a lot of cues from eBay and Amazon's designs.
 
 ### b) Reduced Structure
-The homepage layout has had unnecessary elements removed in the name of the minimalistic aesthetic. This is to simplify the functionality so users won't have any trouble figuring out the page.
+I stripped away unnecessary elements from the homepage to keep that minimalistic feel. It's all about simplifying the experience so users don't have to think too hard about how to use the page.
 
 ### c) White and Black Theme
-The theme emphasises the minimalism we were aiming for. The colours are inoffensive and give instant clarity so the user can distinguish what is what.
+The black and white theme really supports that minimalist approach we were going for. The colours are simple but effective - they make it super easy for users to tell what's what at a glance.

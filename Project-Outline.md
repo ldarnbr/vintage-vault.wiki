@@ -26,8 +26,8 @@ The application follows a three-tier architecture with a web-based interface, ba
 ### Project Management
 This project utilises GitHub's built-in tools for development tracking:
 
-- [Issues](https://github.com/COMP2913-24-25/comp2913-team17/issues) for task management
-- [Labels](https://github.com/COMP2913-24-25/comp2913-team17/labels) for releases
+- [Issues](https://github.com/COMP2913-24-25/comp2913-team17/issues) with [labels](https://github.com/COMP2913-24-25/comp2913-team17/labels) for task management
+- [Releases](https://github.com/COMP2913-24-25/comp2913-team17/releases) for milestones
 - [Wiki](https://github.com/COMP2913-24-25/comp2913-team17/wiki) for documentation
 - [Projects](https://github.com/orgs/COMP2913-24-25/projects/62) for sprint tracking
 - [Actions](https://github.com/COMP2913-24-25/comp2913-team17/actions) for continuous deployment

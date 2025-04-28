@@ -1,4 +1,4 @@
-The below ERD represents our database schema at the end of Sprint 1.
+The below ERD represents our database schema at the end of sprint 1.
 
 ## Database Schema
 <img width="598" alt="image" src="https://github.com/user-attachments/assets/96881eda-36b4-4199-935f-1d8e71e96ccb" />

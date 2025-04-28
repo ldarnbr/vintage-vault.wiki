@@ -19,15 +19,15 @@ Below are some key areas of documentation. For a full list of pages, please use 
 * **Project Overview:**
     * [[Project Outline]] - Understand the project's goals and scope.
     * [[Product Backlog Timeline]] - See our development roadmap.
+* **Using the Application:**
+    * [[Installation Guide]] - Instructions for running the project locally.
+    * [[User Manuals]] - Guides for different user roles.
 * **Technical Insights:**
     * [[Technical Architecture]] - Broad overview of the system's structure.
     * [[Final Database Design]] - Details on how data is stored.
     * [[API Documentation]] - Information on external APIs we use.
     * [[Account Security Review]] - Detailed security documentation.
     * [[Routes]] - A full list of application routes including standard and RESTful endpoints.
-* **Using the Application:**
-    * [[Installation Guide]] - Instructions for running the project locally.
-    * [[User Manuals]] - Guides for different user roles.
 * **Development Process:**
     * [[Agile Workflow]] - How we structured the project.
     * [[Sprint Records]] - Minutes from our development sprints.

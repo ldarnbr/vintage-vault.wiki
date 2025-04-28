@@ -1,12 +1,14 @@
+- **API Testing:** [Postman](https://www.postman.com/)
 - **Backend:** [Flask](https://flask.palletsprojects.com/en/stable/)
 - **Database:** [SQLite](https://www.sqlite.org/)
-- **Deployment:** ??? (Render, Fly, PythonAnywhere?)
+- **Deployment:** [Render](https://render.com/)
+- **Email:** [Gmail](https://mail.google.com/mail/u/0/#inbox)
 - **IDE:** [Visual Studio Code](https://code.visualstudio.com/)
-- **Image Storage:** ??? (Amazon S3?)
+- **Image Storage:** [Amazon S3](https://aws.amazon.com/s3/)
 - **JS Manipulation:** [jQuery](https://api.jquery.com/)
 - **ORM:** [SQLAlchemy](https://www.sqlalchemy.org/)
 - **Payment API**: [Stripe](https://docs.stripe.com/api)
-- **Styling:** ???
+- **Styling:** [Bootstrap](https://getbootstrap.com/)
 - **Testing:** [PyTest](https://docs.pytest.org/en/stable/)
 - **Version Control:** [GitHub Desktop](https://desktop.github.com/download/)
 

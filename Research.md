@@ -1,5 +1,5 @@
 ## Quick Links
 
-- [[SQIRO]]
+- [[Requirements Capture]]
 - [[Use Cases]]
 - [[Activity Diagrams]]

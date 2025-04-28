@@ -1,49 +1,55 @@
-## The below ERD represents our database schema at the end of Sprint 3.
+The below ERD represents our database schema at the end of sprint 3.
 
-<img width="735" alt="image" src="https://github.com/user-attachments/assets/b5698c6f-bb3e-4885-b4da-81c2d0c9fca3" />
+## Database Schema
+
+<img width="1033" alt="image" src="https://github.com/user-attachments/assets/fba1a754-849a-4860-a3e0-3574d370f24e" />
 
 ## Updated Database Schema – Explanation of Changes
 
-- **Message Images Table Added:**
-  - **Change:**  
-    - A new table named `message_images` has been added.
-  - **Reason:**  
-    - This table further normalises the data by isolating image attachment keys from the `messages` table.
-    - It allows each message to be associated with multiple images without bloating the main messages table.
+### New Tables and Relationships
 
-- **Notifications Table – Primary Key Renamed:**
-  - **Change:**  
-    - The primary key in the `notifications` table has been renamed from `id` to `notification_id`.
-  - **Reason:**  
-    - Renaming improves clarity and consistency when referencing notifications in code and during schema maintenance.
+#### Image Handling
+- **Change:** Separate `images` and `message_images` tables were added.
+- **Reason:** The initial design had a single `image` field in the `items` table, but the final implementation uses a one-to-many relationship allowing multiple images per item. Message images are also stored separately with S3 signed URLs to enforce message attachment privacy.
 
-- **Categories Table Added:**
-  - **Change:**  
-    - A new table named `categories` has been introduced.
-  - **Reason:**  
-    - This table centralises category information, avoiding redundancy in the `items` table and simplifying category management.
+#### Category System
+- **Change:** Added `categories` and `expert_categories` tables.
+- **Reason:** The application evolved to include a category system that organises items and connects them with experts specialised in those categories, improving item discovery and expert assignment.
 
-- **Expert Categories Table Added:**
-  - **Change:**  
-    - A join table named `expert_categories` has been added,
-  - **Reason:**  
-    - It normalises the many-to-many relationship between experts and categories.
-    - This avoids having to store multiple category entries directly in an expert record and ensures a single source of truth for each category.
+#### User Engagement
+- **Change:** Added `user_watched_items` join table.
+- **Reason:** This implements a "watch list" feature allowing users to follow auctions they're interested in without bidding, enhancing user engagement.
 
-- **Expert Assignments Table – Status Field Modified:**
-  - **Change:**  
-    - The `status` field in the `expert_assignments` table has been changed from an integer to a `varchar(20)`.
-    - Example values include: `notified`, `in_review`, `awaiting_info`, and `completed`.
-  - **Reason:**  
-    - Using descriptive text for the status increases clarity in the database, making it easier to understand and maintain the current state of assignments without referring to a numeric mapping.
+### Field and Structure Changes
 
-- **Expert Availability Table – Status Clarification:**
-  - **Change:**  
-    - The `status` field (a boolean) in the `expert_availability` table now explicitly represents:
-      - `true` = available
-      - `false` = unavailable
-  - **Reason:**  
-    - This clarification removes ambiguity about the meaning of the boolean value, making it easier for developers and maintainers to interpret the expert's availability status.
+#### Authentication System
+- **Change:** In the original ERD, `authentication_requests` had a `fee_percent` field, but in the final version, this was replaced with fixed fees in the `items` table (`base_fee` and `auth_fee`).
+- **Reason:** This way we can track historical fees for items even if the fee percent is modified, ensuring management graph integrity.
 
------------------------------------------------------
-Overall, these updates were introduced to improve normalisation, enhance schema clarity, and support additional features (e.g., handling multiple message attachments and flexible category management) in the auction platform.
+#### Payment Processing
+- **Change:** The original ERD had a dedicated `payments` table, but the final implementation handles payment status through the `items.status` field.
+- **Reason:** Payment processing was moved to an external system (Stripe) for more secure transaction management, with only the payment status tracked in the main database.
+
+#### Status Tracking
+- **Change:** Status fields evolved from varchar values to integer codes with documented meanings.
+- **Reason:** Using integer codes for status values is more efficient and allows for consistent status handling across the application.
+
+#### Security Enhancements
+- **Change:** Added user security features like `failed_login_attempts`, `locked_until`, and `password_version`.
+- **Reason:** These additions reflect improved security practices to prevent brute force attacks and log out of all sessions on password changes.
+
+#### Notification System
+- **Change:** Enhanced notification system with different notification types and related item information.
+- **Reason:** A comprehensive notification system was implemented to keep users informed about auction events (outbid, auction won/lost, payment received).
+
+## Overall Evolution
+
+The database schema evolution shows progression from a basic auction system to a feature-rich marketplace with:
+
+1. Enhanced user experience (watching items, notifications)
+2. Better security (account protection, secure image handling)
+3. More detailed business logic (auction statuses, category systems)
+4. Expert authentication workflow (requests, assignments, availability)
+5. Comprehensive messaging system with attachment support
+
+These changes reflect normal application growth as user needs became better understood and new features were prioritised based on business requirements.

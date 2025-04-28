@@ -16,20 +16,23 @@ Vintage Vault is an online auction platform designed for trading antiques and co
 
 Below are some key areas of documentation. For a full list of pages, please use the sidebar to the right.
 
-IMPROVE THE BELOW, ADD MORE RELEVANT PAGES LIKE REFLECTIONS ETC. AS THEY ARE COMPLETED
-
 * **Project Overview:**
     * [[Project Outline]] - Understand the project's goals and scope.
     * [[Product Backlog Timeline]] - See our development roadmap.
 * **Technical Insights:**
-    * [[Technical Architecture]] - Overview of the system's structure.
+    * [[Technical Architecture]] - Broad overview of the system's structure.
     * [[Final Database Design]] - Details on how data is stored.
-    * [[API Documentation]] - Information for interacting with our API.
+    * [[API Documentation]] - Information on external APIs we use.
+    * [[Account Security Review]] - Detailed security documentation.
+    * [[Routes]] - A full list of application routes including standard and RESTful endpoints.
 * **Using the Application:**
-    * [[Installation Guide]] - How to set up the project locally.
+    * [[Installation Guide]] - Instructions for running the project locally.
     * [[User Manuals]] - Guides for different user roles.
 * **Development Process:**
-    * [[Coding Style Guide]] - How we structured our code.
-    * [[Git Workflow]] - Our branching and merging strategy.
-    * [[Sprint Records]] - Access minutes from our development sprints.
+    * [[Agile Workflow]] - How we structured the project.
+    * [[Sprint Records]] - Minutes from our development sprints.
+    * [[Testing Plan]] - How we tested the application.
+* **Team Information:**
+    * [[Team Members]] - Our contact information
+    * [[Group Reflection]] - The team's final reflection on the project.
 

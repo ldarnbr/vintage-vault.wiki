@@ -14,19 +14,25 @@ Search results should display on the homepage if a specific item was searched fo
 
 ![Homepage wireframe](https://imgur.com/RbGiWI7.jpeg)
 
+## User Authentication
+
+Sign in page alongside Google sign in option.
+
+![Homepage wireframe](https://imgur.com/c2HwFs6.jpeg)
+
+Registration page if user does not have an account, as well as an option to reroute the user to the log in page if they do.
+
+![Homepage wireframe](https://imgur.com/ohH7DYZ.jpeg)
+
 ## Dashboard
-
-The authentication requests page provides experts the option to view which auctions need authenticating and which need reallocating to a second expert.
-
-![Homepage wireframe](https://imgur.com/sWSGKcA.jpeg)
-
-Manager dashboard to view metrics of the website and other key admin options.
-
-![Homepage wireframe](https://imgur.com/r2ogJAH.jpeg)
 
 User dashboard with more user options to navigate the site easier.
 
 ![Homepage wireframe](https://imgur.com/bF4khBu.jpeg)
+
+Manager dashboard to view metrics of the website and other key admin options.
+
+![Homepage wireframe](https://imgur.com/r2ogJAH.jpeg)
 
 ## Creating an Auction
 
@@ -40,12 +46,8 @@ Item listing page. Bids can be placed if logged in, bid history can be viewed, m
 
 ![Homepage wireframe](https://imgur.com/eTBKDOl.jpeg)
 
-## User Authentication
+## Item Authentication Page
 
-Sign in page alongside Google sign in option.
+The authentication requests page provides experts the option to view which auctions need authenticating and which need reallocating to a second expert.
 
-![Homepage wireframe](https://imgur.com/c2HwFs6.jpeg)
-
-Registration page if user does not have an account, as well as an option to reroute the user to the log in page if they do.
-
-![Homepage wireframe](https://imgur.com/ohH7DYZ.jpeg)
+![Homepage wireframe](https://imgur.com/sWSGKcA.jpeg)
